@@ -68,6 +68,10 @@ sources:
     publisher: "Ville de Paris"
     url: "https://www.paris.fr/zeropesticide"
     tier: T1
+  - title: "L'échinococcose alvéolaire, 24/08/2017 (opened 2026-12-18)"
+    publisher: "Ministère de l'Agriculture et de la Souveraineté alimentaire"
+    url: "https://agriculture.gouv.fr/lechinococcose-alveolaire"
+    tier: T1
 common_names:
   - Ail des ours
   - Ail sauvage
@@ -82,7 +86,7 @@ habitat: "Damp, shaded deciduous woodland, often in large carpets. Rated rare (R
 edibility_status: conditionally-edible
 hazard_severity: lethal
 confusability_level: deadly-lookalike-exists
-preparation_required: false
+preparation_required: true
 expert_id_required: true
 field_id_not_appropriate: true
 legal_status: regulated
@@ -97,7 +101,7 @@ review_status: draft
 > **Positive-ID checklist (ALL must hold):**
 > - **Crush one leaf from the single plant you mean to eat. A garlic smell must come from that leaf.** ANSES (relayed) and ARS Grand Est both say to check the garlic smell "en froissant chaque feuille" [1][2]. Tox Info Suisse warns that after the first leaf your fingers already smell strongly of garlic, so the test no longer works on the next leaves [3]. The smell can rule a leaf out. It cannot rule a leaf in.
 > - **Each leaf grows singly from the ground on its own thin leaf stalk (petiole), clearly separate from the blade.** ARS Grand Est: "Chaque feuille prolonge une tige plus ou moins longue" [1]. Tox Info Suisse: the stalk is thin and easy to see, triangular in cross-section, and clearly distinct from the blade [3][4].
-> - **Blade elliptic and pointed, glossy on top and matte underneath** [1][2][3][4].
+> - **Blade elliptic and pointed** [1][3][4], **matte underneath** [3][4]. ANSES (relayed) calls the leaves "plus ou moins brillantes" [2]; gloss on top is not a discriminator, because arum leaves are glossy on top too [4][6].
 > - **Identify the plant where it grows, before picking.** Tox Info Suisse: picked leaves look more alike than leaves in place [3].
 > - A person who knows ail des ours, colchique, muguet and arum by sight has confirmed the patch in person (this guide's judgment, because the official sources ask you to "bien connaître la plante" [1][2] and give no test a beginner can rely on).
 >
@@ -131,7 +135,7 @@ All four plants can grow in the same shaded woods and the same spring weeks [1][
 
 ### ☠ Muguet / lily of the valley (*Convallaria majalis*)
 
-- **In Île-de-France:** native, commun (C) [9]. The table marks its picking as regulated ("R. C.93") in Seine-Saint-Denis; the Ville de Paris notes explain that C93 marks species whose picking is regulated in that département [9][10]. The arrêté itself was not opened.
+- **In Île-de-France:** native, commun (C) [9]. The table marks it "R. C.93": the Ville de Paris notes explain that the codes C0 and C93 mark the 20 species whose picking is regulated nationally or regionally [9][10]. ("C93" is not the Seine-Saint-Denis département number.) The regulating text itself was not opened.
 - **Leaves:** two or three leaves joined to the same stem and wrapped around it, underside shiny, no garlic smell [3]. NC State and BfR describe white bell flowers and red berries [7][8].
 - **What it does:** cardiac glycosides and saponins [7][8]. NC State rates it low severity, toxic in larger quantities: slow irregular pulse, abdominal pain, diarrhoea, low blood pressure, disorientation, coma, seizures [7]. BfR: all parts toxic; heart rhythm trouble after large amounts; warns of confusion with wild garlic [8]. Tox Info Suisse recorded no severe case in its 2014 data; the main signs after several leaves are nausea, vomiting, diarrhoea and a slow irregular pulse [3].
 
@@ -171,9 +175,28 @@ No AI-generated or described image confirms an ID. Photographs in the ARS Grand 
 
 ---
 
+## ⚠ MANDATORY PREPARATION
+
+> **This section is never to be shortened.** Cooking does **not** make a wrong plant edible: colchicine, muguet glycosides
+> and arum oxalates are not removed by these steps. The gate above comes first, every time.
+>
+> 1. **Fox tapeworm: cook the leaves above 60 °C. No raw pesto, no raw salad.** The Ministry of Agriculture: "Le
+>    lavage même intensif ne peut pas garantir l'élimination totale des oeufs du parasite déposés en surface"; "Seule
+>    une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination"; home freezing
+>    does not inactivate the eggs [16]. Ail des ours leaves grow at ground level in woods. The tapeworm was found in
+>    foxes of Seine-et-Marne, Essonne and Seine-Saint-Denis (see
+>    [`../../hazards/entries/foraging-borne-parasites-idf.md`](../../hazards/entries/foraging-borne-parasites-idf.md)).
+>    The source gives no minimum time; this guide's rule: wilt the leaves fully in a pan or simmering dish.
+> 2. **Wash the leaves in drinking water before cooking** and **wash hands and utensils** afterwards [16]. Washing is
+>    not a substitute for step 1 [16].
+> 3. **Photograph the harvest before preparing it** (ANSES and ARS, for identification if someone falls ill [1][2]).
+> 4. **Stop eating at once at a bitter or unpleasant taste** [1][2].
+
+---
+
 ## Uses & Nutrition
 
-No ⚠ MANDATORY PREPARATION section: no cooking step makes a wrong plant safe, and the safety work is the gate above. ANSES (relayed) lists pesto, salad, sautéed leaves and quiche as the ways people ate the leaves in the poisoning cases [2]. No calorie figure was found in the sources opened. A wild-garlic patch is a seasoning, not a staple (this guide's judgment).
+ANSES (relayed) lists pesto, salad, sautéed leaves and quiche as the ways people ate the leaves in the poisoning cases [2]. No calorie figure was found in the sources opened. A wild-garlic patch is a seasoning, not a staple (this guide's judgment).
 
 Tox Info Suisse notes that ail des ours itself can cause digestive upset in some people (essential oils, individual intolerance, larger quantities) [3]. That does not make digestive symptoms after a wild-garlic meal harmless: colchique and muguet poisoning also start with digestive symptoms [3].
 
@@ -210,3 +233,4 @@ Tox Info Suisse notes that ail des ours itself can cause digestive upset in some
 13. Assemblée nationale. Question écrite n° 1328, réponse JO 11/09/2012. https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE1328.pdf (T1)
 14. INERIS, AIDA. Arrêté du 11 mars 1991, liste des espèces végétales protégées en Île-de-France. https://aida.ineris.fr/reglementation/arrete-110391-relatif-a-liste-especes-vegetales-protegees-region-ile-france (T1)
 15. Ville de Paris. Paris sans produits phytosanitaires, mis à jour le 18/11/2025. https://www.paris.fr/zeropesticide (T1)
+16. Ministère de l'Agriculture. L'échinococcose alvéolaire, 24/08/2017. https://agriculture.gouv.fr/lechinococcose-alveolaire (T1)
