@@ -65,17 +65,17 @@ Washing, even intensive, cannot guarantee total elimination of eggs deposited on
 
 Freezing does not inactivate eggs [2][3]. Alcohol, vinegar and bleach do not kill the parasite [3].
 
-The only domestic elimination method is cooking fruits and vegetables above 60°C [2]. The CNR gives: cook any wild plant picked near the ground for 1 minute at 100°C or 15 minutes at 70°C; heat destroys eggs [3].
+The Ministry gives cooking fruits and vegetables above 60 °C as the only domestic method that eliminates the risk [2]. The CNR page gives 1 minute at 100 °C or 15 minutes at 70 °C for any wild plant picked near the ground, and states that heat destroys the eggs; **this instruction appears in the "Echinococcose kystique" section of the CNR page, not in the "Echinococcose alvéolaire" section** [3]. The strictest figure is used here: cook above 60 °C, and for wild plants picked near the ground 1 minute at 100 °C or 15 minutes at 70 °C [2][3].
 
 ## Avoid
 
 - Avoid picking fruits close to the ground, likely to be contaminated by animal feces [2].
 - Fence the vegetable garden so foxes cannot enter [2][3].
-- Cook garden fruits and vegetables; freezing does not kill eggs [3]. Otherwise wash thoroughly with drinking water before eating raw [2][3].
-- Wash hands before preparing a meal and after contact with animals or soil (gardening); wash utensils regularly to avoid cross-contamination; wash fruits and vegetables carefully with drinking water before eating raw [2].
+- Cook garden fruits and vegetables; freezing does not kill eggs [2][3]. For wild harvest, cook (>60 °C; CNR: 1 min at 100 °C or 15 min at 70 °C); washing reduces but does not remove the risk [2][3].
+- Wash hands before preparing a meal and after contact with animals or soil (gardening); wash utensils regularly to avoid cross-contamination; wash fruits and vegetables carefully with drinking water before eating raw — washing reduces but does not guarantee elimination [2].
 - Deworm domestic dogs and cats regularly with praziquantel in endemic areas [2]. The CNR specifies: deworm a dog once a month with praziquantel if it is at risk (hunts and eats voles); do not compost dog feces [3].
 - Hunters: wear disposable gloves [2]. Wear disposable gloves when handling a fox carcass [3].
-- Do not eat raw wild plants picked near the ground without cooking or thorough washing [3].
+- Do not eat raw wild plants picked near the ground without cooking; washing reduces but does not remove the risk [2][3].
 
 ## If Exposed / Bitten / Stung
 

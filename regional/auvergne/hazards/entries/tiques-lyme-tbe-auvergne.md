@@ -24,6 +24,14 @@ sources:
     publisher: Association des centres antipoison et de toxicovigilance
     url: https://centres-antipoison.net/caplyon
     tier: T1
+  - title: "Encéphalite à tiques en Auvergne-Rhône-Alpes. Bilan 2025"
+    publisher: Santé publique France
+    url: https://www.santepubliquefrance.fr/regions-et-territoires/auvergne-rhone-alpes/bulletin-regional/encephalite-a-tiques-en-auvergne-rhone-alpes-bilan-2025
+    tier: T1
+  - title: "Maladies vectorielles à tique : bien se protéger pendant la saison d'activité des tiques"
+    publisher: Santé publique France (updated 2 August 2024)
+    url: https://www.santepubliquefrance.fr/les-actualites/maladies-vectorielles-a-tique-bien-se-proteger-pendant-la-saison-dactivite-des-tiques
+    tier: T1
 edibility_status: n/a
 hazard_severity: high
 confusability_level: none
@@ -48,12 +56,14 @@ Auvergne-Rhône-Alpes is one of the French regions most affected by Lyme disease
 | Disease | Agent and vector | Auvergne-Rhône-Alpes, 2024 |
 |---------|------------------|----------------------------|
 | Lyme disease (borréliose de Lyme) | *Borrelia burgdorferi* sensu lato, transmitted by *Ixodes ricinus* ticks [2] | Most frequent tick-borne disease in the region; more than 4,600 estimated cases and 96 hospitalizations [2] |
-| Tick-borne encephalitis (TBE) | Virus, transmitted by tick bite (most frequent) or food (raw milk or raw-milk cheese) [2] | 27 declared cases; increasing since mandatory reporting began in 2021; Haute-Savoie, historic focus, accounts for half the region's cases; farmers particularly exposed [2] |
+| Tick-borne encephalitis (TBE) | Virus, transmitted by tick bite (most frequent) or food (raw milk or raw-milk cheese) [2] | **27 declared cases in 2024** [2]; **40 cases in 2025** (+48% vs 2024), 90% hospitalised, meningitis 30%, encephalitis or meningo-encephalitis 50%, no deaths reported [5]. Haute-Savoie, historic focus, accounts for half the region's cases; other circulation zones: monts du Pilat, massif des Bois Noirs (north of Forez, Loire), Trièves (Isère) [5] |
 | Crimean-Congo hemorrhagic fever (FHCC) | Virus, transmitted by *Hyalomma marginatum* bite or, more rarely, contact with blood of an infected animal or person [1] | *Hyalomma marginatum* recently established in Drôme-Ardèche [2]; presence confirmed on the Mediterranean coast, notably Ardèche and Drôme [1]; no human case diagnosed in France as of the ARS page [1] |
 
 **Lyme disease.** About one tick in five carries *Borrelia* in France [1]. It starts with erythema migrans, a red circle a few centimetres around the bite [1]. Untreated or treated late, it can cause, months or years later, disabling disease affecting several systems and organs: persistent joint pain, partial limb paralysis, gastrointestinal problems [1]. Lyme disease is not contagious [1].
 
 **Tick-borne encephalitis (TBE).** Incubation is 1–2 weeks; onset is abrupt, like flu, with fever, headache and chills [1]. Encephalitis signs appear in 20–30% of patients: prostration or agitation, drowsiness, delirium, muscle tone disorders, loss of balance [1]. Death occurs in 2–3% and sequelae (paralysis) in 10–20% [1]. No specific antiviral drug exists; treatment relieves symptoms [1]. Convalescence is long; neurological or psychiatric sequelae can persist [1].
+
+**TBE in Auvergne-Rhône-Alpes, 2025.** The 2025 regional bulletin reports **40 cases** (vs 27 in 2024, +48%), with 90% hospitalised and no deaths reported [5]. By **department of exposure** in 2025 (N=40): **Allier 0, Cantal 0, Haute-Loire 2, Puy-de-Dôme 0**; the other cases were in Haute-Savoie 19, Loire 8, Isère 5, Ardèche 2, Rhône 2 and Savoie 2 [5]. So in 2025 there were **no cases exposed in Allier, Cantal or Puy-de-Dôme**, and **2 in Haute-Loire** [5]. The bulletin also names a cluster in the **massif des Bois Noirs** (north of Forez, Loire) [5]. Tick exposure was found in all cases, with 25 patients (63%) reporting a tick bite [5].
 
 **Crimean-Congo hemorrhagic fever.** The virus was detected for the first time in France in October 2023 in *Hyalomma* ticks collected from cattle in Pyrénées-Orientales and Corsica [1]. No human case had been diagnosed in France as of the ARS page [1].
 
@@ -73,17 +83,17 @@ Auvergne-Rhône-Alpes is one of the French regions most affected by Lyme disease
 
 **This is commonly taught field response, not medical advice.**
 
-Remove the tick as soon as possible with a tick remover. The longer removal waits, the higher the contamination risk [1].
+Remove the tick as soon as possible. The longer removal waits, the higher the contamination risk [1].
 
-1. Use a tick remover and only a tick remover; they are sold in pharmacies [1].
-2. Slide the hook under the tick without crushing it, as close to the skin as possible [1].
+1. **Use a tick remover first** [1][5]. If no tick remover is available, Santé publique France (2024) allows **fine tweezers as a fallback**: grasp the tick as close to the skin as possible without crushing it, and pull gently [6] (the France layer §3 also says tick remover or fine tweezers).
+2. With the tick remover, slide the hook under the tick without crushing it, as close to the skin as possible [1].
 3. Turn the hook gently until the tick detaches [1].
 4. Disinfect the bite area and wash hands [1].
 5. Check for other ticks on the body [1].
 6. Monitor the bitten area regularly for weeks [1].
 7. Photograph the tick to show a doctor if needed [1].
 
-**Do not:** wait for the tick to fall off; squeeze or crush it between the fingers (risk of regurgitating bacteria); pull on it or use tweezers (the head may remain in the skin, causing inflammation, infection or a cyst); use alcohol, ether, oil or varnish; try to burn it with a lighter [1].
+**Do not:** wait for the tick to fall off; squeeze or crush it between the fingers (risk of regurgitating bacteria); pull on it; use eyebrow tweezers — the 2025 regional bulletin warns that the head may remain in the skin [5]; use alcohol, ether, oil or varnish; try to burn it with a lighter [1]. The ARS advises against tweezers [1], while Santé publique France (2024) allows fine tweezers only as a fallback when no tick remover is available [6].
 
 **Consult a doctor preventively if:** pregnant; child under 8; immunocompromised; tick attached for more than 36 hours, or attachment time unknown, or tick engorged with blood at removal [1].
 
@@ -104,5 +114,7 @@ A tick bite can be reported through the CITIQUE research programme [1].
 2. Santé publique France. *Borréliose de Lyme, encéphalite à tiques, fièvre hémorragique de Crimée-Congo en Auvergne-Rhône-Alpes. Bilan 2024.* Published 5 May 2026. https://www.santepubliquefrance.fr/regions-et-territoires/auvergne-rhone-alpes/bulletin-regional/borreliose-de-lyme-encephalite-a-tiques-fievre-hemorragique-de-crimee-congo-en-auvergne-rhone-alpes (T1; opened 2026-12-18)
 3. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* Verified 3 December 2026. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 4. Association des centres antipoison et de toxicovigilance. *Centre antipoison de Lyon.* https://centres-antipoison.net/caplyon (T1; opened 2026-12-18)
+5. Santé publique France. *Encéphalite à tiques en Auvergne-Rhône-Alpes. Bilan 2025.* Published 10 November 2026. https://www.santepubliquefrance.fr/regions-et-territoires/auvergne-rhone-alpes/bulletin-regional/encephalite-a-tiques-en-auvergne-rhone-alpes-bilan-2025 (T1; opened 2026-12-18)
+6. Santé publique France. *Maladies vectorielles à tique : bien se protéger pendant la saison d'activité des tiques.* Updated 2 August 2024. https://www.santepubliquefrance.fr/les-actualites/maladies-vectorielles-a-tique-bien-se-proteger-pendant-la-saison-dactivite-des-tiques (T1; opened 2026-12-18)
 
 Related: [hazards index](../_index.md), [France layer](../../../_france/_index.md).

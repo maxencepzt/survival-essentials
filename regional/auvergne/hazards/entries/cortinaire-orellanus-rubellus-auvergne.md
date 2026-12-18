@@ -44,6 +44,10 @@ sources:
     publisher: Service-Public.fr (DILA)
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
     tier: T1
+  - title: "Prise en charge des intoxications par les champignons en Normandie — Fiche 6 : Syndrome orellanien"
+    publisher: ARS Normandie (édition janvier 2016)
+    url: https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf
+    tier: T1
 edibility_status: deadly-toxic
 hazard_severity: lethal
 confusability_level: deadly-lookalike-exists
@@ -80,7 +84,7 @@ review_status: draft
 >
 > **Confusable with:** the girolle (*Cantharellus cibarius*) → the girolle has thick, blunt, forked, decurrent folds, no true gills, white compact flesh and a fruity smell [3][1] → the cortinaire causes orellanine poisoning: gastrointestinal troubles 1–3 days after ingestion, then a remission, then acute kidney failure 1–3 weeks after ingestion; frequent progression to chronic or terminal renal failure; dialysis or transplant [5][2][1]. Other *Cortinarius* species: *C. orellanoides* (same toxicity), *C. semisanguineus* (toxic), *C. cinnamomeus* (toxic), *C. speciosissimus* = *C. rubellus* (toxic) [3].
 >
-> **Verdict:** Positive ID on every checklist item, confirmed by an expert who has the specimen in hand, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten one, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][6][9].
+> **Verdict:** never eat. If ANY of the cortinaire traits above is present, discard the whole collection. If anyone may have eaten one, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][6][9].
 
 This entry is not medical advice. It is commonly taught field guidance for when professional care is far away.
 
@@ -88,7 +92,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 
 ### The pattern to know
 
-The MNHN says *Cortinarius orellanus* and *Cortinarius speciosissimus* are "d'un brun-roux, avec un chapeau à l'apparence feutrée" and "très dangereux"; after consumption they attack the vital organs, especially the kidneys; survivors may need a kidney transplant or lifelong dialysis [1]. The SFMU says orellanine is demonstrated in both species [2][4].
+The MNHN says *Cortinarius orellanus* and *Cortinarius speciosissimus* are "d'un brun-roux, avec un chapeau à l'apparence feutrée" and "très dangereux"; after consumption they attack the vital organs, especially the kidneys; survivors may need a kidney transplant or lifelong dialysis [1]. The SFMU says orellanine is demonstrated in both species [2][4]. The ARS Normandie classifies the orellanian syndrome among the long-latency poisonings, **3 to 20 days**, with a first symptom-free phase lasting "de 12 heures à 17 jours" [10].
 
 ### *Cortinarius orellanus* (Cortinaire couleur de rocou)
 
@@ -139,8 +143,8 @@ The MNHN says *Cortinarius orellanus* and *Cortinarius speciosissimus* are "d'un
 3. **Do not make the person vomit, and do not give food or drink.** Rinse and clean the mouth. Milk is not an antidote [1].
 4. **Keep the evidence.** Keep the leftovers of the harvest for identification; take a photo of the harvest before cooking; note the times of the last meals and the first symptoms [1][6].
 5. **Give the poison centre or emergency services:** phone number and address of the victim, condition, time of ingestion, age, weight, allergies, medical history and current treatments, and first aid already given [1].
-6. **Expect a delay.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [6]. For *C. orellanus* and *C. rubellus*, the SFMU says gastrointestinal troubles appear 1–3 days after ingestion and can pass unnoticed, followed by a remission, then acute kidney failure 1–3 weeks after ingestion [5].
-7. **The course:** asthenia, anorexia, headache, oliguria; frequent progression to chronic, frequently terminal renal failure [5]. Management: digestive purification is useless when symptoms appear; hospitalisation with monitoring of kidney function; symptomatic treatment of acute renal failure (extrarenal purification); treatment of chronic renal failure (haemodialysis, transplantation) [5].
+6. **Expect a long delay — a meal in the previous week or 2–3 weeks can be the cause.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [6]. For *C. orellanus* and *C. rubellus*, the SFMU says gastrointestinal troubles appear 1–3 days after ingestion and can pass unnoticed, followed by a remission, then acute kidney failure 1–3 weeks after ingestion [5]. The ARS Normandie gives a latency of **3 to 20 days**, with a first symptom-free phase lasting "de 12 heures à 17 jours" [10]. The digestive phase is **inconstant**: "cette phase est inconstante et l'atteinte rénale est alors le signe inaugural" [10]. **A mushroom meal in the week or the 2–3 weeks before can explain kidney signs even with no digestive episode** [10].
+7. **The course:** the ARS Normandie describes a pre-renal phase 12–36 hours after ingestion (vomiting, nausea, diarrhoea, abdominal pain, anorexia; constipation may replace diarrhoea), then a renal phase in which acute kidney failure appears **2 to 20 days after ingestion** with burning mouth, intense thirst, polydipsia and polyuria, lumbar pain, and sometimes neuromuscular signs (paresthesia, spasms, muscle weakness, myalgia); sequelae include chronic renal failure requiring chronic haemodialysis or kidney transplant, and death can occur during the renal phase or from chronic renal failure [10]. The SFMU lists asthenia, anorexia, headache and oliguria, with frequent progression to chronic, frequently terminal renal failure [5]. Management: digestive purification is useless when symptoms appear; hospitalisation with monitoring of kidney function; symptomatic treatment of acute renal failure (extrarenal purification); treatment of chronic renal failure (haemodialysis, transplantation) [5].
 8. **Dose:** 2 to 10 fresh caps are enough to cause irreversible kidney damage in an adult [2].
 
 ## ⚠ WHEN IT'S AN EMERGENCY
@@ -148,7 +152,8 @@ The MNHN says *Cortinarius orellanus* and *Cortinarius speciosissimus* are "d'un
 - **Any suspected ingestion of a *Cortinarius*, or of any unidentified mushroom, is an emergency from the first call, even with no symptoms.** Call 15 or the Lyon centre antipoison (04 72 11 69 11) immediately [1][6].
 - **Call 15 (SAMU) if the person is not breathing or is unconscious** [1]. Call 15 or 112 for collapse, seizure or trouble breathing [9] (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 - **Vomiting, diarrhoea or other symptoms after a mushroom meal:** call the centre antipoison or 15 immediately, and mention the mushroom consumption [6]. The ARS lists diarrhoea, vomiting, nausea, trembling, dizziness and visual disturbances among the warning symptoms [6].
-- **Late or persistent symptoms, or signs of kidney failure (reduced urine output, fatigue, loss of appetite, headache) days or weeks later:** go to an emergency room [5]. The SFMU lists asthenia, anorexia, headache and oliguria as signs of acute kidney failure 1–3 weeks after ingestion [5].
+- **Late or persistent symptoms, or signs of kidney failure (reduced urine output, fatigue, loss of appetite, headache) days or weeks later:** go to an emergency room [5]. The SFMU lists asthenia, anorexia, headache and oliguria as signs of acute kidney failure 1–3 weeks after ingestion [5]. The ARS Normandie gives a latency of **3 to 20 days** and acute kidney failure **2 to 20 days** after ingestion, with burning mouth, intense thirst, polydipsia, polyuria and lumbar pain [10].
+- **A mushroom meal in the week or the 2–3 weeks before can explain kidney signs even with no digestive episode:** the ARS Normandie says the digestive phase is inconstant and kidney damage is then the first sign ("l'atteinte rénale est alors le signe inaugural") [10].
 - **Feeling fine is not a reason to wait or to cancel the call** [1][6]. The SFMU says the gastrointestinal phase can pass unnoticed and is followed by a remission before kidney failure appears [5].
 
 ## Sources
@@ -162,5 +167,6 @@ The MNHN says *Cortinarius orellanus* and *Cortinarius speciosissimus* are "d'un
 7. Biodiv'AURA Atlas — SINP Auvergne-Rhône-Alpes. *Cortinaire couleur de rocou — Cortinarius orellanus Fr., 1838.* https://atlas.biodiversite-auvergne-rhone-alpes.fr/espece/35315 (T1; opened 2026-12-18)
 8. Biodiv'AURA Atlas — SINP Auvergne-Rhône-Alpes. *Cortinaire très joli — Cortinarius rubellus Cooke, 1887.* https://atlas.biodiversite-auvergne-rhone-alpes.fr/espece/35633 (T1; opened 2026-12-18)
 9. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* Verified 3 December 2026. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
+10. ARS Normandie. *Prise en charge des intoxications par les champignons en Normandie — Fiche 6 : Syndrome orellanien.* Édition janvier 2016. https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf (T1; opened 2026-12-18)
 
 Related: [hazards index](../_index.md), [mushroom doctrine and deadly-look-alike matrix](../../mushrooms/_index.md), [France layer](../../../_france/_index.md).

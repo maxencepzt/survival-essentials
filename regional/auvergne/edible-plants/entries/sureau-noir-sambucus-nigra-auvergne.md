@@ -32,6 +32,10 @@ sources:
     publisher: "Association des centres antipoison et de toxicovigilance"
     url: "https://centres-antipoison.net/caplyon"
     tier: T1
+  - title: "Sambucus ebulus (Adoxaceae) — Flore du département du Puy-de-Dôme"
+    publisher: "Herbiers universitaires de Clermont-Ferrand (UniVegE, UCA)"
+    url: "https://e-flore-puydedome.herbiers.uca.fr/items/show/39834"
+    tier: T2
 common_names:
   - Sureau noir
   - Black elder
@@ -50,7 +54,7 @@ confusability_level: deadly-lookalike-exists
 preparation_required: true
 expert_id_required: true
 field_id_not_appropriate: true
-legal_status: unrestricted
+legal_status: regulated
 last_reviewed: draft
 sources_checked: 2026-12-18
 review_status: draft
@@ -69,13 +73,13 @@ review_status: draft
 > - **Habitat and season match:** fresh woods, hedges, rubble, ruins, nitrogen-rich soils; common in France but little present at altitude [2]; flowers May–June/July, ripe berries September–October [2].
 >
 > **Do NOT use if ANY of these are present (disqualifying traits):**
-> - **Plant herbaceous 0.7–1.3 m; stems grooved with white pith; leaves 7–11 narrow leaflets; flowers in erect corymbs 10–15 cm with wine-red anthers, July–September; berries black, shiny, 6–7 mm, in erect corymbs, bitter even after cooking** — sureau yèble (*Sambucus ebulus*) [2][3].
+> - **Plant herbaceous perennial with a rhizome, 0.7–1.3 m; stems grooved with white pith; leaves 7–11 narrow leaflets; flowers in erect corymbs 10–15 cm with wine-red anthers, July–September; berries black, shiny, 6–7 mm, in erect corymbs, bitter even after cooking** — sureau yèble (*Sambucus ebulus*) [2][3][7].
 > - **Berries red or coral, in erect clusters; raw berries vomitive; seeds cyanogenic** — sureau à grappes (*Sambucus racemosa*) [2].
 > - **Berries not fully ripe (green or purplish-red), or a mix of green and ripe berries** [2].
 > - **Leaves, stems or bark used in the preparation** [2].
 > - **Any doubt about the species** [2][3].
 >
-> **Confusable with:** Sureau yèble (*Sambucus ebulus*) → herbaceous 0.7–1.3 m, erect black berry corymbs, bitter taste even after cooking, very emetic and purgative; not considered edible; severe digestive disorders, including severe diarrhoea [2][3]; Wartel names the unripe fruits as toxic and calls the toxicity fairly low with minor digestive disorders [4]. Sureau à grappes (*Sambucus racemosa*) → shrub 2–4 m, coral-red berries in erect clusters; raw berries vomitive; seeds contain cyanogenic glycosides [2].
+> **Confusable with:** Sureau yèble (*Sambucus ebulus*) → herbaceous perennial with a rhizome 0.7–1.3 m, erect black berry corymbs, bitter taste even after cooking, very emetic and purgative; not considered edible; severe digestive disorders, including severe diarrhoea [2][3][7]; Wartel names the unripe fruits as toxic and calls the toxicity fairly low with minor digestive disorders [4]. Sureau à grappes (*Sambucus racemosa*) → shrub 2–4 m, coral-red berries in erect clusters; raw berries vomitive; seeds contain cyanogenic glycosides [2].
 >
 > **Verdict:** Positive ID on every checklist item, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten yèble or *Sambucus racemosa*, call 15 or 112 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [3][5][6].
 
@@ -85,7 +89,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 
 ### ☠ Sureau yèble (*Sambucus ebulus*)
 
-- **Plant.** Herbaceous annual 70 cm–1.30 m; grooved stems with white pith; leaves opposite, compound, with 7–11 narrow, elongated, finely toothed leaflets and persistent stipules; leaves give an unpleasant smell when crushed [2].
+- **Plant.** Herbaceous perennial with a rhizome, 70 cm–1.30 m; grooved stems with white pith; leaves opposite, compound, with 7–11 narrow, elongated, finely toothed leaflets and persistent stipules; leaves give an unpleasant smell when crushed [2][7]. The e-flore describes it as « G à rhizome – 1-1,5 m – Herbe robuste »; Rabetokotany calls it « une plante herbacée annuelle » but describes the genus *Sambucus* as « arbustes ou de plantes herbacées vivaces » [2][7].
 - **Flowers.** In erect corymbs 10–15 cm across; white petals, sometimes reddish outside; wine-red anthers; bitter-almond smell; flowering July–September [2].
 - **Fruit.** Small shiny black berries 6–7 mm in diameter, in a corymb that stays erect even at maturity, on purplish-red peduncles; taste bitter even after cooking; very emetic and purgative [2].
 - **Toxicity.** Not considered edible; can cause major digestive disorders, including severe diarrhoea [2]. The Conversation says the berries are toxic and can cause severe digestive disorders (abdominal pain, diarrhoea, vomiting) [3]. Wartel names the unripe fruits as the toxic part, describes the toxicity as fairly low, and lists minor digestive disorders [4].
@@ -127,7 +131,7 @@ Ripe berries are cooked into jam, jelly, syrup and liqueur [2][3]. Flowers are h
 1. **If anyone may have eaten yèble, *Sambucus racemosa* or an unknown berry:** call **15** or **112** or the **Lyon centre antipoison (04 72 11 69 11)** now; do not wait for symptoms [3][5][6]. Keep a piece of the plant and a photograph of the harvest [3]. This is commonly taught first aid, not medical advice.
 2. **Raw elderberries are laxative** [3]. Immature berries, seeds, leaves and bark contain cyanogenic glycosides; small doses can cause nausea, vomiting and diarrhoea, especially in children; cooking reduces the cyanogenic glycosides [2]. Yèble berries are not considered edible and can cause severe digestive disorders [2][3]; Wartel describes the toxicity as fairly low with minor digestive disorders and names the unripe fruits as toxic [4]. *Sambucus racemosa* raw berries are vomitive and its seeds contain cyanogenic glycosides [2].
 3. **Harvest practice.** Pick only fully ripe black berries in drooping corymbs; discard green or red berries; do not use leaves, stems or bark; cook or dry before eating [2][3]. Do not use a phone recognition app as the only identification method [3].
-4. **Law and land (not legal advice).** `legal_status: unrestricted`. No specific species regulation for *Sambucus nigra* was opened for this entry. On private land, the owner's permission is needed; local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
+4. **Law and land (not legal advice).** `legal_status: regulated`. No specific species regulation for *Sambucus nigra* was opened for this entry, but wild produce belongs to the landowner (Code civil art. 547); in woods and forests, picking without the owner's permission is a 4th-class contravention under 10 L (Code forestier R163-5) and a délit over 10 L (L163-11); in public forests under the régime forestier permission is presumed up to 5 L unless a local rule says otherwise (France layer §7a–7b). Local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
 5. **Universal Edibility Test.** It is a last resort and does not replace the positive-ID checklist; do not use it on a plant with a toxic look-alike (general practice).
 
 ## Sources
@@ -138,5 +142,6 @@ Ripe berries are cooked into jam, jelly, syrup and liqueur [2][3]. Flowers are h
 4. F. Wartel, Université Clermont Auvergne. *Les végétaux toxiques à l'officine.* Thesis, 2019. https://dumas.ccsd.cnrs.fr/dumas-02329325/document (T2; opened 2026-12-18)
 5. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 6. Association des centres antipoison et de toxicovigilance. *Centre antipoison de Lyon.* https://centres-antipoison.net/caplyon (T1; opened 2026-12-18)
+7. Herbiers universitaires de Clermont-Ferrand (UniVegE, UCA). *Sambucus ebulus (Adoxaceae) — Flore du département du Puy-de-Dôme.* https://e-flore-puydedome.herbiers.uca.fr/items/show/39834 (T2; opened 2026-12-18)
 
 Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

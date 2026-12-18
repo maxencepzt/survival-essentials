@@ -48,12 +48,16 @@ sources:
     publisher: Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central), 2022
     url: https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf
     tier: T2
+  - title: "Produire des semences de chou dans un itinéraire agrobiologique"
+    publisher: FNAMS / ITAB (orgprints)
+    url: https://orgprints.org/id/eprint/38102/1/38102%20fichechou.pdf
+    tier: T2
 common_names: [chou pommé, chou frisé, chou kale, chou de Bruxelles, poireau, cabbage, kale, Brussels sprouts, leek]
 scientific_name: "Brassica oleracea (cabbage, kale, Brussels sprouts); Allium ampeloprasum var. porrum (leek)"
 zone_fit: "Winter brassicas and leeks. Frost tolerance: leek very resistant but watch young plants; Brussels sprouts and kale tolerant or little sensitive; cauliflower and cabbage sensitive at −3/−5 °C, with good tolerance depending on stage. Cabbage zero of vegetation 3–5 °C. Field storage is possible for leeks, cabbages and root vegetables with protection. Above 1,000 m there are 102.7–121.2 frost days/year, 1.7–3.6 in May and 3.8–4.7 in October: protect or store."
 planting_window: "Calendar: chou frisé, blanc, rouge planted March–July, harvested August–December; leek sown April–May, planted May–July, harvested August–February. Brussels sprouts are not listed separately."
 days_to_maturity: "Not stated in days. Calendar harvest windows: cabbage August–December; leek August–February."
-seed_saving: "The sources opened give no seed-saving protocol. Cabbage/kale and leek are biennials and cross within their groups [NON SOURCÉ]; plan to buy seed or overwinter healthy plants."
+seed_saving: "The sources opened give no seed-saving protocol for leek. For choux (Brassica oleracea), the FNAMS/ITAB sheet states that seed plants need a cold period for vernalisation and gives isolation distances (1000 m between populations, 2000 m between hybrids) [11]."
 edibility_status: edible-raw
 hazard_severity: none
 confusability_level: none
@@ -84,7 +88,7 @@ This entry covers the winter brassicas—cabbage (*chou pommé*), kale (*chou fr
 | Chou-fleur, brocoli, choux de printemps | — | March–July | August–December | CIVAM/DRAAF calendar [3] |
 | Poireau | April–May | May–July | August–February | CIVAM/DRAAF calendar [3] |
 
-- **Brussels sprouts.** The calendar does not list Brussels sprouts separately; treat them with the cabbage group and check the seed packet (general practice) [NON SOURCÉ].
+- **Brussels sprouts.** The calendar does not list Brussels sprouts separately [3]; the FNAMS/ITAB sheet classifies chou de Bruxelles with *Brassica oleracea* [11].
 - **Altitude.** The calendar is not altitude-specific. Above 1,000 m, the frost normals are May 1.7–3.6 frost days, October 3.8–4.7 days and 102.7–121.2 frost days/year [6][7][8][9]; expect a shorter autumn window and later spring planting (reading of the normals). Protect or plan to store [2].
 - **Young plants.** The Memo GEL specifically warns that young leek plants are more sensitive than mature plants [2]. Harden plants before setting out and watch late spring frost [2][10].
 
@@ -101,12 +105,12 @@ This entry covers the winter brassicas—cabbage (*chou pommé*), kale (*chou fr
 - **Harvest windows.** Cabbage (frisé, blanc, rouge): **August–December**; leek: **August–February** [3].
 - **Field storage.** Possible for leeks, cabbages and root vegetables in low-frost situations with adapted protection (mulch, P17), checking humidity and airing during the day [2]. Winter cabbages not in shade were harvested after −7 °C [2].
 - **Market season.** Kale is on stalls **October–March**; leek is a winter vegetable, with primeur leek until September [5].
-- **Kitchen note.** Leeks hold soil and grit; split and wash them thoroughly. Cabbage and kale can be eaten raw after washing or cooked; leeks are usually cooked [NON SOURCÉ].
+- **Storage note.** A whole leek keeps about ten days in the refrigerator; cooked and drained, its conservation is extended by three days, and it can be frozen [5]. Kale keeps up to three days in the vegetable drawer [5].
 - **Emergency.** In an emergency call **15** or **112**; for poisoning call the Centre antipoison de Lyon at **04 72 11 69 11** (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 
 ## Seed Saving
 
-The sources opened do not give a seed-saving protocol for cabbage, kale, Brussels sprouts or leek. Cabbage, kale and Brussels sprouts are *Brassica oleracea* biennials and cross with each other; leek is a biennial and crosses with other leeks [NON SOURCÉ]. For a self-sufficient garden, either buy seed each year or overwinter healthy, true-to-type plants for seed (general practice) [NON SOURCÉ]. Keep seed dry and cool [NON SOURCÉ].
+The sources opened do not give a seed-saving protocol for leek. For choux, the FNAMS/ITAB technical sheet states that all choux seed plants must undergo a cold period for vernalisation to induce flowering; it gives isolation distances of **1000 m between populations** and **2000 m between hybrids** (and between hybrid and population) [11]. The sheet lists chou pommé, chou de Bruxelles, brocoli and chou-fleur under *Brassica oleracea* [11].
 
 ## Sources
 
@@ -120,5 +124,6 @@ The sources opened do not give a seed-saving protocol for cabbage, kale, Brussel
 8. Météo-France. *Fiche climatologique — Le Mont-Dore BG (63), indicatif 63236002, statistiques 1991–2020.* https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63236002.pdf (T1; opened 2026-12-18)
 9. Météo-France. *Fiche climatologique — Chastreix (63), indicatif 63098001, statistiques 1991–2020.* https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63098001.pdf (T1; opened 2026-12-18)
 10. Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central). *Les céréales d'hiver en Haute-Loire : quelles conséquences agro-climatiques sur mon département ?* 2022. https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf (T2; opened 2026-12-18)
+11. FNAMS / ITAB. *Produire des semences de chou dans un itinéraire agrobiologique.* https://orgprints.org/id/eprint/38102/1/38102%20fichechou.pdf (T2; opened 2026-12-18)
 
 Related: [crops index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

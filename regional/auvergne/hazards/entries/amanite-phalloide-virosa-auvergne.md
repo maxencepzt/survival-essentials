@@ -77,7 +77,7 @@ review_status: draft
 >
 > **Confusable with:** meadow mushroom (*Agaricus campestris*) and other white agarics → pink to black-brown gills, no volva [4] → the same deadly amatoxin syndrome if confused. Lepiote pudique (*Leucoagaricus leucothites*) → no volva, pinkish gills at maturity [4]. Tricholome colombette (*Tricholoma columbetta*) → stem and cap not separable, no volva, no ring, rooting stem, floury smell [4]. Other *Amanita* species with whitish or greenish caps, russules, volvaires, ringless amanitas [2]. *Amanita verna* has the same toxicity [4].
 >
-> **Verdict:** Positive ID on every checklist item, confirmed by an expert who has the specimen in hand, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten one, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][5].
+> **Verdict:** never eat. If ANY of the *Amanita* traits above is present, discard the whole collection. If anyone may have eaten one, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][5].
 
 This entry is not medical advice. It is commonly taught field guidance for when professional care is far away.
 
@@ -85,7 +85,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 
 ### The pattern to know
 
-The SFMU summary for *Amanita phalloides* is: **"volve blanche + anneau blanc + lamelles blanches = risque mortel"** [2]. The MNHN says *A. phalloides* is responsible for the very large majority of mushroom poisonings each year, notably because it resembles many edible European species [1]. It destroys the liver irreversibly after vomiting, severe dehydration and sometimes a change in heart rhythm; symptoms often appear several days after ingestion, leaving time for the organs to be severely damaged [1].
+The SFMU summary for *Amanita phalloides* is: **"volve blanche + anneau blanc + lamelles blanches = risque mortel"** [2]. The MNHN says *A. phalloides* is responsible for the very large majority of mushroom poisonings each year, notably because it resembles many edible European species [1]. It destroys the liver irreversibly after vomiting, severe dehydration and sometimes a change in heart rhythm [1]. The ARS Normandie describes four phases: a symptom-free latency of 6 to 24 hours (median 12 hours); severe gastro-enteritis lasting 12 to 24 hours; a **clinical remission of 12 to 24 hours during which the liver keeps failing** (transaminases rise); then clinical hepatitis from day 2 to day 4, lasting 4 to 7 days [9]. Death occurs between the 6th and 10th day in the absence of treatment [9].
 
 ### Amanite phalloïde (*Amanita phalloides*)
 
@@ -136,14 +136,16 @@ The SFMU summary for *Amanita phalloides* is: **"volve blanche + anneau blanc + 
 3. **Do not make the person vomit, and do not give food or drink.** Rinse and clean the mouth [1]. Milk is not an antidote [1].
 4. **Keep the evidence.** Keep the leftovers of the harvest for identification; take a photo of the harvest before cooking; note the times of the last meals and the first symptoms [1][5].
 5. **Give the poison centre or emergency services:** phone number and address of the victim, condition, time of ingestion, age, weight, allergies, medical history and current treatments, and first aid already given [1].
-6. **Expect a delay.** The MNHN says symptoms often appear several days after ingestion [1]; the ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [5]. For *A. verna* and *A. virosa*, the MNHN says the first symptoms can appear as early as 4 hours after ingestion [1].
-7. **The course:** vomiting, severe dehydration, sometimes a change in heart rhythm; liver destruction; acute hepatitis on days 3–5 after consumption; death of most people who ingested *A. verna* or *A. virosa* about 6 days after ingestion [1][2].
+6. **Expect a delay — and know the 6-hour rule.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [5]. The ARS Normandie gives a symptom-free latency of 6 to 24 hours (median 12 hours), then severe gastro-enteritis for 12 to 24 hours, then a clinical remission of 12 to 24 hours during which the liver keeps failing, then hepatitis from day 2 to day 4 [9]. **A delay of more than 6 hours between the meal and the first digestive signs means a potentially serious poisoning and requires hospitalisation** [9]. For *A. verna* and *A. virosa*, the MNHN says the first symptoms can appear as early as 4 hours after ingestion [1].
+7. **The course — an improvement does not mean recovery.** Vomiting, severe dehydration, sometimes a change in heart rhythm; liver destruction; acute hepatitis on days 3–5 after consumption [1][2]. After the digestive phase, a **clinical remission of 12 to 24 hours can look like recovery while the liver is still being damaged** [9]. Death occurs between the 6th and 10th day in the absence of treatment; early management — calling the centre antipoison at the first doubt and the urinary amanitin assay at admission (ARS Normandie) — changes the prognosis [9]. The MNHN says most people who ingested *A. verna* or *A. virosa* died about 6 days after ingestion [1].
 
 ## ⚠ WHEN IT'S AN EMERGENCY
 
 - **Any suspected ingestion of a white-gilled *Amanita*, or of any unidentified mushroom, is an emergency from the first call, even with no symptoms.** Call 15 or the Lyon centre antipoison (04 72 11 69 11) immediately [1][5].
 - **Call 15 (SAMU) if the person is not breathing or is unconscious** [1]. Call 15 or 112 for collapse, seizure or trouble breathing [1][8] (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 - **Vomiting, diarrhoea or other symptoms after a mushroom meal:** call the centre antipoison or 15 immediately, and mention the mushroom consumption [5]. The ARS lists diarrhoea, vomiting, nausea, trembling, dizziness and visual disturbances among the warning symptoms [5].
+- **A delay of more than 6 hours between the meal and the first digestive signs = potentially serious poisoning, hospitalisation necessary** [9].
+- **An improvement does not mean recovery.** After the digestive phase, a clinical remission of 12 to 24 hours can occur while the liver keeps failing; hepatitis appears from day 2 to day 4, and death can occur between the 6th and 10th day in the absence of treatment [9].
 - **Late or persistent symptoms, or jaundice, confusion, bleeding or drowsiness days later:** go to an emergency room — these are signs of liver failure [1][2].
 - **Feeling fine is not a reason to wait or to cancel the call** [1][5].
 

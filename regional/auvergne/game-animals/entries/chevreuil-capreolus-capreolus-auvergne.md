@@ -60,6 +60,22 @@ sources:
     publisher: Préfet du Cantal
     url: https://www.cantal.gouv.fr/actualites/novembre-2026/trichinella-britovi-recommandations
     tier: T1
+  - title: "Instruction technique DGAL/SDSSA/2024-609 du 06/11/2024 — prélèvements pour la recherche de larves de Trichinella spp. (porcins domestiques, sangliers, équidés)"
+    publisher: Direction générale de l'alimentation (DGAL), Ministère de l'Agriculture
+    url: https://info.agriculture.gouv.fr/boagri/instruction-2024-609/telechargement
+    tier: T1
+  - title: "Fiche n°7 — Produits de la chasse, gibier sauvage (mise à jour septembre 2012)"
+    publisher: DRAAF Auvergne-Rhône-Alpes (Ministère de l'Agriculture)
+    url: https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf
+    tier: T1
+  - title: "Hépatite E : la maladie"
+    publisher: Santé publique France
+    url: https://www.santepubliquefrance.fr/hepatite-e/la-maladie
+    tier: T1
+  - title: "Hépatite E"
+    publisher: Santé.fr (Ministère de la Santé)
+    url: https://www.sante.fr/hepatite-e
+    tier: T1
 common_names:
   - Roe deer
   - Chevreuil
@@ -69,9 +85,9 @@ common_names:
 scientific_name: Capreolus capreolus
 legal_status: regulated
 season_normal: "2026-2027, informational only. Allier: 1 June 2026 to 28 February 2027; Cantal: 1 July to 12 September 2026 (approche/affût on authorisation), 13 September 2026 to 28 February 2027 (battue/individual), 1 to 30 June 2027 (approche/affût); Haute-Loire: 1 June 2026 to 28 February 2027; Puy-de-Dôme: 1 July to 12 September 2026 (summer roe buck), general opening (13 September 2026) to 28 February 2027, 1 to 30 June 2027. Plan de chasse obligatory."
-internal_cook_temp: "[NON SOURCÉ] — cook game meat through ('cuire à cœur') as recommended by Santé publique France; no French numeric target for roe deer was found in the sources opened. For wild boar the French target is 71 °C (Préfet du Cantal; Ministère de l'Agriculture)."
+internal_cook_temp: "74 °C at the core, measured with a thermometer at the thickest point. Pack rule for wild mammals; DGAL 2024-609 floor: 71 °C at the core at every point; DRAAF fiche n°7 (2012). Santé publique France and Santé.fr: cook game meat through ('cuire à cœur'). Never raw or pink; never raw liver or offal."
 edibility_status: edible-when-prepared
-hazard_severity: moderate
+hazard_severity: high
 confusability_level: moderate
 preparation_required: true
 expert_id_required: false
@@ -109,13 +125,13 @@ In France it is present everywhere except Corsica, with very dense populations i
 
 ## Harvest
 
-Use only the weapon and method allowed by the current prefectural order and the plan de chasse allocation. The OFB lists battue, approche, affût, courre (October to March) and bow [1]. The 2026-2027 orders specify the allowed methods and periods [5][6][7][8]. Aim for the heart/lung area for a quick kill [NON SOURCÉ — general practice]. Do not shoot a chevrette with a dependent fawn [NON SOURCÉ — general practice].
+Use only the weapon and method allowed by the current prefectural order and the plan de chasse allocation. The OFB lists battue, approche, affût, courre (October to March) and bow [1]. The 2026-2027 orders specify the allowed methods and periods [5][6][7][8].
 
 **Battue safety.** Follow the departmental battue rules: orange high-visibility clothing, safety instructions, register, 30° safety angles, no alcohol or drugs [11]. Other departments may differ.
 
 ## Field Dressing
 
-1. **Wear gloves and keep the knife clean.** Use disposable gloves and clean the knife between cuts [NON SOURCÉ — general hygiene].
+1. **Wear gloves and keep the knife clean.** Use disposable gloves and clean the knife between cuts; wash hands after contact with roe deer meat [16][17].
 2. **Eviscerate immediately.** The DGAL says evisceration is carried out as soon as possible after death, and strongly recommends within 2 hours of death [9]. The CGAAER report says at the latest within 2 hours [10].
 3. **Do not contaminate the meat.** Open the abdomen carefully so as not to pierce the stomach or bowel; the DGAL says the douchage (hosing) of eviscerated carcasses is prohibited [9]. If the animal is very soiled, external washing before evisceration is necessary; rinsing the inside of the carcass is prohibited [10].
 4. **Cool fast.** The CGAAER says rapid refrigeration of the carcass in skin at 0–7 °C for large game must be implemented quickly [10]. The DGAL says rapid refrigeration and the cold chain are essential, especially in summer or hot weather [9].
@@ -124,23 +140,23 @@ Use only the weapon and method allowed by the current prefectural order and the 
 
 ## Skinning
 
-Hang the carcass by the hind legs and skin it down, keeping hair and dirt off the meat [NON SOURCÉ — general practice]. Remove the head and lower legs [NON SOURCÉ — general practice]. If the carcass is destined for an approved processing establishment, the DGAL says the carcass must arrive whole, eviscerated and not skinned or cut, unless the current DGAL experiment or authorisation for skinning/cutting applies [9]. For home use, skinning is done after cooling or before butchering [NON SOURCÉ — general practice].
+If the carcass is destined for an approved processing establishment, the DGAL says the carcass must arrive whole, eviscerated and not skinned or cut, unless the current DGAL experiment or authorisation for skinning/cutting applies [9]. For home use, work on a clean surface, skin the carcass, and clean the knife, surfaces and hands afterwards; wash hands after contact with roe deer meat [16][17].
 
 ## Butchering
 
-Quarter and bone out the animal; trim away soiled parts and tissue damaged by the bullet [10]. The CGAAER says that when venaison is shared between hunters, soiled parts and parts damaged by the bullet must be trimmed widely during skinning and cutting [10]. Use a clean knife and board; wash hands and tools afterwards [NON SOURCÉ — general hygiene]. Keep raw meat away from cooked meat [NON SOURCÉ — general hygiene].
+Quarter and bone out the animal; trim away soiled parts and tissue damaged by the bullet [10]. The CGAAER says that when venaison is shared between hunters, soiled parts and parts damaged by the bullet must be trimmed widely during skinning and cutting [10]. Wash hands, knives and boards after handling raw meat [16][17]. Clean surfaces and utensils to avoid cross-contamination [16].
 
 ## Preserving
 
-- **Cold chain:** refrigerate the carcass rapidly at 0–7 °C for large game [10]; keep the cold chain during transport [9]. Use the meat promptly; no specific shelf-life figure was found in the French sources opened [NON SOURCÉ].
-- **Freezing:** freezing is storage, not cooking [NON SOURCÉ — general principle]. No French source opened here gives a freezing time or temperature that guarantees destruction of roe deer parasites; cooking through is the reliable step [10].
-- **Cooked products:** cook game meat through before eating [12]. For raw or cured preparations, no French source opened here gives a validated parasite-inactivation step; treat them with caution [NON SOURCÉ].
+- **Cold chain:** refrigerate the carcass rapidly at 0–7 °C for large game [10]; keep the cold chain during transport [9].
+- **Freezing:** freezing does not replace cooking; cook the meat through before eating [16][17]. No French source opened here gives a freezing time or temperature that guarantees destruction of roe deer parasites; cooking through is the reliable step [15][16][17].
+- **Cooked products:** cook game meat through before eating [12][16][17]. For raw or cured preparations, no French source opened here gives a validated parasite-inactivation step; cook the meat through and do not eat raw liver or offal [16][17].
 
 ## ⚠ DISEASE & PARASITE
 
-> ⚠ **STRONGYLOSES AND PARASITES (lungworm, blood-feeding worms) — parasites in roe deer; cooking through is the reliable step**
+> ⚠ **HEPATITIS E AND PARASITES (lungworm, blood-feeding worms) — hepatitis E is a known risk from roe deer meat and offal; cooking through is the reliable step**
 >
-> **Screening checklist (ALL must hold; appearance does NOT rule out parasites):**
+> **Screening checklist (ALL must hold; appearance does NOT rule out parasites or hepatitis E):**
 > - The animal was shot alive and looked healthy; it was not found dead [3][10]
 > - No abnormal thinness, no intense parasitism, no nodules, no abnormal smell [10]
 > - The carcass and viscera passed the initial examination [3]
@@ -149,28 +165,32 @@ Quarter and bone out the animal; trim away soiled parts and tissue damaged by th
 > - The animal was found dead or looked weak/sick [10]
 > - Major abnormalities: abnormal thinness, intense parasitism, nodules, abnormal smells [10]
 > - Heavy parasite burden in the lungs or viscera [1][3][10]
+> - The meat or offal is to be eaten raw [16][17]
 >
 > **Confusable with:** red deer female or young → much larger (red deer female 80–130 kg, male 160–250 kg), 15 cm tawny tail on a pale yellow rump patch, fawn spotted until about 4 months; roe deer is 17–34 kg with a heart-shaped rump patch in the female and short antlers up to 30 cm in the male [1][2] → misidentification can lead to shooting the wrong animal or exceeding the plan de chasse.
 >
-> **Verdict:** Inspect the carcass and viscera, discard sick or heavily parasitised animals, and cook the meat through. If someone may have eaten suspect meat, call 15 or the Lyon centre antipoison (04 72 11 69 11); 112 reaches the emergency services (see [`../../../_france/_index.md`](../../../_france/_index.md)).
+> **Verdict:** Inspect the carcass and viscera, discard sick or heavily parasitised animals, cook the meat to 74 °C at the core, never eat raw liver or offal, and wash hands after handling. If someone may have eaten suspect meat, call 15 or the Lyon centre antipoison (04 72 11 69 11); 112 reaches the emergency services (see [`../../../_france/_index.md`](../../../_france/_index.md)).
+
+**Hepatitis E.** Santé publique France says hepatitis E is a zoonosis caused by a virus; in France the main animal reservoir is the pig and more generally suids, but the list of foods implicated includes **meat and offal of wild boar and red deer, especially the fressure (heart, spleen, liver, lungs)** [16]. Hand-to-mouth transmission through direct or indirect contact with reservoir animals is suspected in certain populations such as hunters [16]. Prevention includes washing hands after contact with animals or animal products, cleaning utensils and surfaces after handling raw boar or deer meat, and cooking food through; in particular, products based on wild boar or deer (meat and offal), especially the fressure, must be cooked through [16]. Santé publique France advises against consuming these products **even cooked** in people at risk of severe hepatitis E: immunocompromised patients, people with pre-existing chronic liver disease, and pregnant women [16]. Santé.fr says contamination in France is largely associated with handling and eating raw or undercooked meat of pork, wild boar, **roe deer and red deer**, but also rabbits and hares; foods containing raw pork, wild boar or roe deer liver must be cooked through; everyone who has been in contact with pork, wild boar, roe deer or red deer meat must wash their hands [17]. Severe forms ("hépatites fulminantes") can occur in people with another liver disease or in pregnant women and are fatal in 3 to 10% of cases [17]. **This entry's rule: never eat raw roe deer liver or offal; wash hands after handling; cook meat and offal through; and do not serve roe deer meat or offal to pregnant women, immunocompromised people or people with liver disease.**
 
 **Parasites.** The OFB lists "strongle pulmonaire et vers hématophages" as diseases of the roe deer [1]. The FDC 63 says passive surveillance finances autopsies of game carcasses found during the year, which detects "strongyloses et autres maladies parasitaires chez les chevreuils" [3].
 
 **Battue risk.** Driven hunts with rifles are the main risk context; the FDC 63 rules require orange high-visibility clothing, a battue register, safety instructions, a minimum of three participants, and 30° safety angles [11].
 
-**CWD/prion note.** The OFB fiche for roe deer does not mention chronic wasting disease (CWD) [1]. No claim is made here about CWD in Auvergne [NON SOURCÉ].
+**CWD/prion note.** The OFB fiche for roe deer does not mention chronic wasting disease (CWD) [1]. No opened source in this session states a CWD status for Auvergne; this entry makes no claim either way.
 
 ## ⚠ MANDATORY PREPARATION
 
-**Cooking temperature:** no French numeric target for roe deer was found in the sources opened. Santé publique France recommends cooking game meat through ("cuire à cœur la viande de gibier avant de la consommer") [12]. For wild boar the French target is 71 °C at the centre [13]. **Use a thermometer and cook the meat through; do not eat it raw or pink [NON SOURCÉ — general practice].**
+**Cooking temperature:** **74 °C at the core**, measured with a thermometer at the thickest point. The DGAL 2024-609 floor is **71 °C at the core at every point** [14]; the DRAAF fiche n°7 (2012) gives 74 °C / 5 min for trichinella [15]. Santé publique France says to cook game meat through ("cuire à cœur la viande de gibier avant de la consommer") [12]; the hepatitis E sources also require cooking through [16][17]. The Cantal prefecture gives 71 °C ("viande grise au centre") and says freezing, smoking and salting do not reduce the risk sufficiently [13]. **Never raw or pink; never raw liver or offal** [16][17].
 
 **Mandatory steps:**
-1. **Cook through.** Cook game meat through before eating [12].
+1. **Cook through to 74 °C at the core** before eating [12][14][15][16][17].
 2. **Inspect and trim.** Check the carcass and viscera; discard sick or heavily parasitised animals; trim shot-damaged and soiled tissue [3][10].
-3. **Clean.** Wash hands, knives and boards after handling raw meat [NON SOURCÉ — general hygiene].
-4. **Keep raw and cooked meat separate** [NON SOURCÉ — general hygiene].
+3. **Clean.** Wash hands, knives and boards after handling raw meat [16][17].
+4. **Keep raw and cooked meat separate** and clean surfaces to avoid cross-contamination [16].
+5. **No raw liver or offal.** Never eat raw roe deer liver or other offal; wash hands after handling [16][17].
 
-**Never eat:** raw or undercooked roe deer meat; meat from a sick, found-dead or heavily parasitised animal; meat with an abnormal smell or major abnormalities [10][12].
+**Never eat:** raw or undercooked roe deer meat; raw liver or offal; meat from a sick, found-dead or heavily parasitised animal; meat with an abnormal smell or major abnormalities [10][12][16][17]. **Never serve** roe deer meat or offal to pregnant women, immunocompromised people or people with liver disease [16][17].
 
 ## Sources
 
@@ -187,5 +207,9 @@ Quarter and bone out the animal; trim away soiled parts and tissue damaged by th
 11. Fédération départementale des chasseurs du Puy-de-Dôme (FDC 63). *Sécurité à la chasse.* https://www.fdc63.chasseauvergnerhonealpes.com/la-reglementation/securite-a-la-chasse/ (T2; opened 2026-12-18)
 12. Santé publique France. *Tularémie — La maladie.* Updated 1 October 2019. https://www.santepubliquefrance.fr/tularemie/la-maladie (T1; opened 2026-12-18)
 13. Préfet du Cantal. *TRICHINELLA BRITOVI : Recommandations.* Published 4 December 2026, updated 10 December 2026. https://www.cantal.gouv.fr/actualites/novembre-2026/trichinella-britovi-recommandations (T1; opened 2026-12-18)
+14. Direction générale de l'alimentation (DGAL), Ministère de l'Agriculture. *Instruction technique DGAL/SDSSA/2024-609 du 06/11/2024 — prélèvements pour la recherche de larves de Trichinella spp. (porcins domestiques, sangliers, équidés).* https://info.agriculture.gouv.fr/boagri/instruction-2024-609/telechargement (T1; opened 2026-12-18)
+15. DRAAF Auvergne-Rhône-Alpes (Ministère de l'Agriculture). *Fiche n°7 — Produits de la chasse, gibier sauvage.* Updated September 2012. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf (T1; opened 2026-12-18)
+16. Santé publique France. *Hépatite E : la maladie.* Updated 24 July 2025. https://www.santepubliquefrance.fr/hepatite-e/la-maladie (T1; opened 2026-12-18)
+17. Santé.fr (Ministère de la Santé). *Hépatite E.* Published 13 August 2026. https://www.sante.fr/hepatite-e (T1; opened 2026-12-18)
 
 Related: [game-animals index](../_index.md), [hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

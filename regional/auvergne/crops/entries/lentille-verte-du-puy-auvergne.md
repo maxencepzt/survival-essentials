@@ -98,12 +98,12 @@ The AOP area is strictly in Haute-Loire. The INAO describes two natural regions:
 
 - **Harvest window.** 20 July–15 September [2]. The 1996 decree reproduced on the INAO page sets the harvest declaration for 30 September, or within eight days of a later harvest [1].
 - **Harvest method.** Grain is now threshed mechanically; formerly flails were used [2]. Collectors are responsible for the harvested lentils and act as intermediaries between growers and traders [2].
-- **Storage.** Dry legumes are easy to store in a cupboard and are economical [2]. The sources opened give no humidity or temperature setpoint for lentil storage; keep them dry and check for insects (general practice) [NON SOURCÉ].
+- **Storage.** Dry legumes are very easy to store in a cupboard and are economical [2]. The sources opened give no humidity or temperature setpoint for lentil storage [2].
 - **AOP quality.** The AOP lentil is 3.25–5.75 mm, pale green with dark blue-green marbling, thin-skinned and non-floury, with quick cooking [2].
 
 ## Seed Saving
 
-Anicia is the only seed allowed under the AOP [2]. The 1996 decree reproduced on the INAO page requires a sowing declaration recording the quantity and origin of the seed used and the variety [1]. The sources opened do not give a farm-saved seed protocol for lentil, so keep seed only from healthy, AOP-compliant plots and test germination before sowing (general practice) [NON SOURCÉ]. Do not introduce another lentil variety into an AOP plot [2].
+Anicia is the only seed allowed under the AOP [2]. The 1996 decree reproduced on the INAO page requires a sowing declaration recording the quantity and origin of the seed used and the variety [1]. The sources opened do not give a farm-saved seed protocol for lentil. Do not introduce another lentil variety into an AOP plot [2].
 
 ## ⚠ MANDATORY PREPARATION
 
@@ -111,7 +111,7 @@ Anicia is the only seed allowed under the AOP [2]. The 1996 decree reproduced on
 
 - **Cooking method given by the DRAAF:** put the lentils in **cold unsalted water**, then bring to the boil [2]. Add herbs such as savory, sage or chervil to the cooking water if wanted; serve hot or mixed with other vegetables, in purée or soup, or cold as a salad with parsley [2].
 - **Digestion.** If pulses cause bloating, start with lentils and introduce other pulses gradually [2].
-- **Salt.** The DRAAF specifies unsalted cold water at the start [2]; salt after cooking if you want to keep the lentils tender (general practice) [NON SOURCÉ].
+- **Salt.** The DRAAF specifies unsalted cold water at the start [2].
 - **Emergency.** If someone becomes ill after eating, call **15** or **112**; for poisoning call the Centre antipoison de Lyon at **04 72 11 69 11** (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 
 ## Sources

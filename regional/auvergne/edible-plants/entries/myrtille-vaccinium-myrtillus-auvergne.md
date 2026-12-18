@@ -60,6 +60,14 @@ sources:
     publisher: "Association des centres antipoison et de toxicovigilance"
     url: "https://centres-antipoison.net/caplyon"
     tier: T1
+  - title: "L'échinococcose alvéolaire"
+    publisher: "Ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire"
+    url: "https://agriculture.gouv.fr/lechinococcose-alveolaire"
+    tier: T1
+  - title: "Information / Prévention"
+    publisher: "Centre national de référence Échinococcoses (CNR Echinococcoses)"
+    url: "https://cnr-echinococcoses.fr/information-prevention"
+    tier: T1
 common_names:
   - Myrtille
   - Bilberry
@@ -75,7 +83,7 @@ habitat: "Understory, mountain to subalpine heath; widespread in mountains, very
 edibility_status: conditionally-edible
 hazard_severity: lethal
 confusability_level: deadly-lookalike-exists
-preparation_required: false
+preparation_required: true
 expert_id_required: true
 field_id_not_appropriate: true
 legal_status: regulated
@@ -145,9 +153,20 @@ Laucoin (CBN Massif central, 2012) gives **577 5×5 km meshes** for *Vaccinium m
 
 **Prefectural orders (2026).** The Allier order authorises comb picking and transfer from **Saturday 4 July 2026 at 8:00**; it prohibits uprooting or mutilating the plant, tolerates leaves and young shoots on the first 5 cm, requires the owner's permission, and recalls the 10 L / 5 L forest rules [8]. The Haute-Loire order authorises picking by derogation for 2026 from **6 July to the end of the year**; the 2020 order remains in force for 2027 and following years [9]. The Puy-de-Dôme 2010 order set an annual opening on **1 August at 7:00** and reserved the comb to owners, tenants, rights holders or written authorization holders; the 2026 modification opened the season on **4 July 2026 at 7:00** [10]. A 2024 report says the **Cantal (15)** had no specific regulation; only the property regime of the soil applies there [11]. These are normal harvest rules, not legal advice; check the current orders and see [`../../../_france/_index.md`](../../../_france/_index.md).
 
+## ⚠ MANDATORY PREPARATION
+
+> **In Auvergne, cook the berries above 60 °C before eating them — alveolar echinococcosis is endemic here.**
+>
+> Auvergne is in the endemic zone of alveolar echinococcosis (*Echinococcus multilocularis*) [14][15]. Foxes, dogs and cats shed microscopic eggs that contaminate low wild berries; contamination is oral [14][15]. See the hazard entry [`echinococcose-alveolaire-auvergne`](../../hazards/entries/echinococcose-alveolaire-auvergne.md).
+>
+> - **Ministry of Agriculture:** « Seule une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination et demeure l'unique mode d'élimination domestique du parasite. » « Le lavage même intensif ne peut pas garantir l'élimination totale des œufs du parasite déposés en surface. » « La congélation domestique ne permet pas une inactivation des œufs du parasite. » [14]
+> - **CNR Echinococcoses:** « Cuire les fruits et légumes du jardin, la congélation ne tue pas les œufs du parasite. » [15] The same CNR page gives, in its **cystic echinococcosis** section (not the alveolar section): « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l'alcool, le vinaigre ou l'eau de javel ne tuent pas le parasite. » [15] The alveolar section itself does not give those times; the alveolar reference is the Ministry's **> 60 °C** [14]. Use **> 60 °C** as the alveolar rule, and the CNR time/temperature (1 min at 100 °C or 15 min at 70 °C) as a conservative margin.
+> - **Washing does not suffice, and domestic freezing does not kill the eggs** [14][15].
+> - **Cook** the berries above 60 °C (jam, jelly, syrup, cooked dishes) [14][15]. Do not rely on raw berries picked near the ground, and do not rely on washing or freezing alone [14][15].
+
 ## Uses & Nutrition
 
-No ⚠ MANDATORY PREPARATION block: ripe berries are eaten raw; the safety work is the ID gate above.
+Ripe berries are eaten raw or cooked; in Auvergne, cook them above 60 °C to eliminate the risk of alveolar echinococcosis (see `## ⚠ MANDATORY PREPARATION` above) [14][15].
 
 Laucoin says the plant is collected for its fruit and leaf; the berry is used by the food, pharmaceutical and dye industries, and is described as rich in vitamin A and C; the leaves produce a violet dye and were historically used to colour wine [1]. The Conversation says ripe berries are used in jam, jelly or syrup [4]. No calorie figure was opened for this entry.
 
@@ -155,11 +174,12 @@ Laucoin says the plant is collected for its fruit and leaf; the berry is used by
 
 1. **If anyone may have eaten belladone, *Lonicera nigra* or an unknown berry:** call **15** or **112** or the **Lyon centre antipoison (04 72 11 69 11)** now; do not wait for symptoms [3][4][12][13]. Keep a piece of the plant and a photograph of the harvest [4]. For a child who put berries in the mouth, wipe the mouth with a damp cloth, wash the hands, and call a poison centre or doctor [4]. This is commonly taught first aid, not medical advice.
 2. **The belladone dose is small.** 2–5 berries are dangerous for a child; 10–15 berries can kill an adult [2]. 6 symptomatic belladone cases and 2 severe cases were recorded in 2012–2018 [3]. *Lonicera nigra* berries are fused in pairs and can cause severe digestive disorders [4][7].
-3. **Harvest practice.** Check the plant, not just the berry; pick only fully ripe blue-black berries; discard green or red berries [4]. Do not use a phone recognition app as the only identification method [4].
-4. **Comb picking and sustainability.** Inappropriate use of the myrtille comb mutilates leaves and stems and limits the plant's ability to reproduce [11]. The Allier and Puy-de-Dôme orders prohibit uprooting or mutilating the plant; leaves and young shoots are tolerated only on the first 5 cm [8][10]. The Haute-Loire 2026 order is a derogation from the 2020 order [9].
-5. **Law and land (not legal advice).** `legal_status: regulated`. Prefectural orders set opening dates and comb rules in Allier, Haute-Loire and Puy-de-Dôme; the Cantal had no specific regulation in the 2024 report [8][9][10][11]. The owner's permission is required; local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
-6. **Leaves.** Laucoin says the leaf is also collected [1]; the sources opened do not give a dose or contraindications for leaf infusions. Use the berries as the primary food and treat leaf use with caution.
-7. **Universal Edibility Test.** It is a last resort and does not replace the positive-ID checklist; do not use it on a plant with a deadly look-alike (general practice).
+3. **Alveolar echinococcosis.** Auvergne is an endemic zone; eggs can be on low berries; washing does not guarantee elimination, domestic freezing does not kill eggs, and cooking above 60 °C is the only domestic elimination method [14][15]. See [`../../hazards/entries/echinococcose-alveolaire-auvergne.md`](../../hazards/entries/echinococcose-alveolaire-auvergne.md).
+4. **Harvest practice.** Check the plant, not just the berry; pick only fully ripe blue-black berries; discard green or red berries [4]. Do not use a phone recognition app as the only identification method [4].
+5. **Comb picking and sustainability.** Inappropriate use of the myrtille comb mutilates leaves and stems and limits the plant's ability to reproduce [11]. The Allier and Puy-de-Dôme orders prohibit uprooting or mutilating the plant; leaves and young shoots are tolerated only on the first 5 cm [8][10]. The Haute-Loire 2026 order is a derogation from the 2020 order [9].
+6. **Law and land (not legal advice).** `legal_status: regulated`. Prefectural orders set opening dates and comb rules in Allier, Haute-Loire and Puy-de-Dôme; the Cantal had no specific regulation in the 2024 report [8][9][10][11]. The owner's permission is required; local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
+7. **Leaves.** Laucoin says the leaf is also collected [1]; the sources opened do not give a dose or contraindications for leaf infusions. Use the berries as the primary food and treat leaf use with caution.
+8. **Universal Edibility Test.** It is a last resort and does not replace the positive-ID checklist; do not use it on a plant with a deadly look-alike (general practice).
 
 ## Sources
 
@@ -176,5 +196,7 @@ Laucoin says the plant is collected for its fruit and leaf; the berry is used by
 11. Interprogentiane (Z. Aliane). *Assurer la pérennité des espèces cueillies du Cantal et de leur exploitation commerciale (synthèse).* 25 October 2024. https://www.interprogentiane.org/wp-content/uploads/2026/02/Synthese_cueillette-plantes-sauvages.pdf (T3; opened 2026-12-18)
 12. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 13. Association des centres antipoison et de toxicovigilance. *Centre antipoison de Lyon.* https://centres-antipoison.net/caplyon (T1; opened 2026-12-18)
+14. Ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire. *L'échinococcose alvéolaire.* 24 August 2017. https://agriculture.gouv.fr/lechinococcose-alveolaire (T1; opened 2026-12-18)
+15. Centre national de référence Échinococcoses (CNR Echinococcoses). *Information / Prévention.* https://cnr-echinococcoses.fr/information-prevention (T1; opened 2026-12-18)
 
-Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).
+Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [echinococcosis hazard entry](../../hazards/entries/echinococcose-alveolaire-auvergne.md), [France layer](../../../_france/_index.md).

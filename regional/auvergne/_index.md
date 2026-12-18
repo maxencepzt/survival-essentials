@@ -1,6 +1,6 @@
 # Auvergne: Biome Profile
 
-> The first French regional pack. Allier (03), Cantal (15), Haute-Loire (43) and Puy-de-Dôme (63),
+> The second French regional pack (after Île-de-France). Allier (03), Cantal (15), Haute-Loire (43) and Puy-de-Dôme (63),
 > referenced to **Clermont-Ferrand**. This profile is the doorway to the biome's biology; for a food
 > or consumption question go to [`food_hub.md`](food_hub.md), and for the calendar go to
 > [`seasonality.md`](seasonality.md).
@@ -10,7 +10,7 @@
 > [`../../AGENTS.md`](../../AGENTS.md).
 
 This is life-safety content. Every consumption answer leads with the positive-ID gate and the uncertainty,
-never a verdict (`../../CONVENTIONS.md` §9). **Positive ID or do not consume.** All 25 entries in this
+never a verdict (`../../CONVENTIONS.md` §9). **Positive ID or do not consume.** All 26 entries in this
 pack are `review_status: draft`: written by an AI from opened agency and institutional sources, not yet
 read by a human reviewer.
 
@@ -79,15 +79,17 @@ AP3C also publishes late-frost dates for the Cantal: last spring frost **1 year 
 | **Mushrooms (3)** | [`mushrooms/_index.md`](mushrooms/_index.md) | MUSHROOM entries. **9-point doctrine and deadly-look-alike matrix lead the index**: cèpe (Bolet Satan), girolle (Omphalotus illudens), morille (Gyromitra esculenta) |
 | **Game animals (5)** | [`game-animals/_index.md`](game-animals/_index.md) | GAME-ANIMAL entries. **Disease, look-alike and legal surface leads**: sanglier (trichinellose, Aujeszky), chevreuil (strongyloses), cerf élaphe (tuberculose/brucellose), lièvre (tularémie), renard (échinococcose alvéolaire) |
 | **Crops (5)** | [`crops/_index.md`](crops/_index.md) | CROP entries for Auvergne altitudes: lentille verte du Puy, sarrasin, seigle, pomme de terre, choux et poireau d'hiver |
-| **Hazards (7)** | [`hazards/_index.md`](hazards/_index.md) | HAZARD entries: amanite phalloïde et vireuse, cortinaire orellanus/rubellus, tiques (Lyme, TBE), vipères, échinococcose alvéolaire, colchique et muguet, radon |
+| **Hazards (8)** | [`hazards/_index.md`](hazards/_index.md) | HAZARD entries: amanite phalloïde et vireuse, cortinaire orellanus/rubellus, tiques (Lyme, TBE), vipères, échinococcose alvéolaire, colchique et muguet, radon, froid/brouillard/neige/foudre en montagne |
 
-**Total: 25 entries** (edible plants 5, mushrooms 3, game animals 5, crops 5, hazards 7).
+**Total: 26 entries** (edible plants 5, mushrooms 3, game animals 5, crops 5, hazards 8).
 
 **Not yet written for this region:** forest fire as a dedicated hazard entry, tularémie as a dedicated
 hazard entry, processionary caterpillars, Asian hornet, livestock guardian dogs, water-borne disease
-from streams (see [`../../substrate/02_water/_index.md`](../../substrate/02_water/_index.md)), cold and
-hypothermia (see [`../../substrate/06_first_aid/_index.md`](../../substrate/06_first_aid/_index.md)),
-and many wild plants, mushrooms and game species. An absent entry is missing data, not a green light.
+from streams (see [`../../substrate/02_water/_index.md`](../../substrate/02_water/_index.md)), general
+first aid (see [`../../substrate/06_first_aid/_index.md`](../../substrate/06_first_aid/_index.md)),
+and many wild plants, mushrooms and game species. Mountain cold, fog, snow and lightning are covered by
+[`hazards/entries/froid-brouillard-neige-foudre-montagne-auvergne.md`](hazards/entries/froid-brouillard-neige-foudre-montagne-auvergne.md).
+An absent entry is missing data, not a green light.
 
 ---
 
@@ -106,7 +108,7 @@ If someone may already have eaten something unknown: call 15 or the Lyon centre 
 ## `check_manifests` (biome level)
 
 - [ ] `food_hub.md` and `seasonality.md` both exist and link the five biology subfolders.
-- [ ] Each biology subfolder has an `_index.md` and an `entries/` dir (25 entries in all: 5 + 3 + 5 + 5 + 7).
+- [ ] Each biology subfolder has an `_index.md` and an `entries/` dir (26 entries in all: 5 + 3 + 5 + 5 + 8).
 - [ ] `mushrooms/_index.md` leads with the doctrine and the deadly-look-alike matrix; `edible-plants/_index.md`
       leads with the look-alike matrix.
 - [ ] Season windows trace to a linked entry; frost figures cite the sources below and give the altitude band.

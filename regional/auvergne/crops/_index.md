@@ -21,8 +21,11 @@
   400–900 m, medium above 1,000 m.
 - **Seigle** (*Secale cereale*): the most rustic cereal, tolerates acid and poor soils, resists winter
   and spring frosts, lower nitrogen need; limits are lodging with excess nitrogen and **ergot**
-  (sclerotia ≤ 0.5 g/kg for human food, 1 g/kg for animals). Autumn sowing; in mountain zones
-  (Haute-Loire plateaus, Cantal) sow from early October; AURA trials at 600 m and 850 m.
+  (ergot alkaloids can cause convulsions, paralyses and death after respiratory or cardiac arrest;
+  for unprocessed rye, sclerotia ≤ 0.5 g/kg until 30 June 2025 and ≤ 0.2 g/kg from 1 July 2025 for
+  human food, 1 g/kg for animals; cleaning does not guarantee removal and cooking does not make
+  contaminated grain edible). Autumn sowing; in mountain zones (Haute-Loire plateaus, Cantal) sow
+  from early October; AURA trials at 600 m and 850 m.
 - **Pomme de terre** (*Solanum tuberosum*): calorie base and storable; Limagne and lowlands, medium
   above 1,000 m; planting 21 March–1 June (soil at 10 cm > 8 °C); foliage damaged around −2 °C;
   **mildiou** favoured by humidity, fog and 12–25 °C; Colorado beetle from week 19; harvest primeurs
@@ -48,10 +51,10 @@
 | entry_id | path | type | region | season | edibility_status | hazard_severity | confusability_level | expert_id_required | source_tier | source_count | review_status |
 |----------|------|------|--------|--------|------------------|-----------------|---------------------|--------------------|-------------|--------------|---------------|
 | lentille-verte-du-puy-auvergne | entries/lentille-verte-du-puy-auvergne.md | CROP | auvergne | sow 15 Feb–31 May; harvest 20 Jul–15 Sep | edible-when-prepared | none | none | false | T1 | 8 | draft |
-| sarrasin-auvergne | entries/sarrasin-auvergne.md | CROP | auvergne | sow late Apr–mid-Jun; harvest Sep–Oct | edible-when-prepared | none | none | false | T1 | 8 | draft |
-| seigle-auvergne | entries/seigle-auvergne.md | CROP | auvergne | autumn sowing (from early Oct in mountain zones); harvest Jul–Aug | edible-when-prepared | low | low | false | T1 | 10 | draft |
-| pomme-de-terre-auvergne | entries/pomme-de-terre-auvergne.md | CROP | auvergne | plant 21 Mar–1 Jun; harvest Jul–Sep | edible-when-prepared | low | none | false | T1 | 14 | draft |
-| choux-et-poireau-d-hiver-auvergne | entries/choux-et-poireau-d-hiver-auvergne.md | CROP | auvergne | cabbages planted Mar–Jul, harvested Aug–Dec; leeks sown Apr–May, harvested Aug–Feb | edible-raw | none | none | false | T1 | 10 | draft |
+| sarrasin-auvergne | entries/sarrasin-auvergne.md | CROP | auvergne | sow late Apr–mid-Jun; harvest Sep–Oct | edible-when-prepared | none | none | false | T1 | 9 | draft |
+| seigle-auvergne | entries/seigle-auvergne.md | CROP | auvergne | autumn sowing (from early Oct in mountain zones); harvest Jul–Aug | edible-when-prepared | high | low | false | T1 | 13 | draft |
+| pomme-de-terre-auvergne | entries/pomme-de-terre-auvergne.md | CROP | auvergne | plant 21 Mar–1 Jun; harvest Jul–Sep | edible-when-prepared | low | none | false | T1 | 15 | draft |
+| choux-et-poireau-d-hiver-auvergne | entries/choux-et-poireau-d-hiver-auvergne.md | CROP | auvergne | cabbages planted Mar–Jul, harvested Aug–Dec; leeks sown Apr–May, harvested Aug–Feb | edible-raw | none | none | false | T1 | 11 | draft |
 
 All rows are `review_status: draft`, `legal_status: n/a`, `expert_id_required: false` and
 `field_id_not_appropriate: false`.

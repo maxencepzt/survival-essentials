@@ -69,9 +69,9 @@ review_status: draft
 > - **Bitter or unpleasant taste** → stop eating immediately [1][2]
 > - **Any doubt about identification** → do not consume [1][2]
 >
-> **Confusable with:** colchique (*Colchicum autumnale*) and muguet (*Convallaria majalis*) → colchique: rigid fleshy leaves, rounded tip, no stalk; mauve flowers only in autumn; colchicine in all parts, thermostable, resists cooking and freezing → intense abdominal pain, vomiting, profuse diarrhoea, severe dehydration, drop in blood pressure, risk of cardiorespiratory arrest, medullary aplasia, possible death [1][2][3][5]. Muguet: two (sometimes three) rigid leaves on one stem; white bell-shaped flowers; red berries; all parts toxic, cardiotonic heterosides (convallatoxin, convallatoxol) → gastrointestinal irritation, then beyond 3–5 berries in an adult or 1–2 in a child, weak pulse, hypertension, arrhythmia [4][5].
+> **Confusable with:** colchique (*Colchicum autumnale*) and muguet (*Convallaria majalis*) → colchique: rigid fleshy leaves, rounded tip, no stalk; mauve flowers only in autumn; colchicine in all parts, thermostable, resists cooking and freezing → intense abdominal pain, vomiting, profuse diarrhoea, severe dehydration, drop in blood pressure, risk of cardiorespiratory arrest, medullary aplasia, possible death [1][2][3][5]. Muguet: two (sometimes three) rigid leaves on one stem; white bell-shaped flowers; red berries; all parts toxic, cardiotonic heterosides (convallatoxin, convallatoxol) → gastrointestinal irritation, then beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects: « Pouls faible, Hypertension, Arythmie » (weak pulse, hypertension, arrhythmia, quoted as published) [4][5].
 >
-> **Verdict:** Positive ID on every checklist item, confirmed by an expert who has the plant in hand, or do not consume. These plants must never be eaten on field identification alone.
+> **Verdict:** never eat colchique or muguet. If ANY disqualifying trait above is present, discard the whole collection. If anyone may have eaten colchique or muguet, call 15 or 112 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][3][4][6][7].
 
 This entry is not medical advice. It is commonly taught field guidance for when professional care is far away.
 
@@ -98,7 +98,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 - **Toxins:** cardiotonic heterosides — convallatoxin, convallatoxol (0.2% in leaves, 0.5% in flowers and seeds, traces in berry pulp); steroidal saponosides [5].
 - **Description:** wild or cultivated plant, common in forest areas; radical leaves, elongated, dark green, in pairs; white bell-shaped flowers; globular red berry [5]. Plantes Risque: two (sometimes three) rigid leaves on the same stem; the flower stem does not exceed the leaves in height [4].
 - **Confusion:** with wild garlic [5][4].
-- **Symptoms:** gastrointestinal irritation — nausea, vomiting, diarrhoea, hypersalivation; then, beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects: weak pulse, hypertension, arrhythmia [5].
+- **Symptoms:** gastrointestinal irritation — nausea, vomiting, diarrhoea, hypersalivation; then, beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects: « Pouls faible, Hypertension, Arythmie » (weak pulse, hypertension, arrhythmia, quoted as published) [5].
 - **Circumstances:** accidental consumption of berries by children; confusion with wild garlic; suicidal use in adults; absorption of vase water [5].
 
 ### Ail des ours (*Allium ursinum*) for comparison
@@ -128,7 +128,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 3. **In all other cases, even without symptoms, contact a poison centre without delay.** CAP Lyon is reachable 24/7 at 04 72 11 69 11 [3][7]. Do not wait for symptoms: the first digestive signs appear a few hours after ingestion [2].
 4. **Keep the leftovers and the photograph of the harvest** for identification [1][2].
 5. **Digestive symptoms in the hours after eating a dish with wild garlic:** contact a poison centre without delay [1][4]. In the 2020–2022 cases, digestive signs were present in 93% of the 28 colchique-poisoned people: diarrhoea 79%, vomiting 68%, abdominal pain 46%, nausea 18% [2].
-6. **Muguet:** beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects can appear: weak pulse, hypertension, arrhythmia [5]. Seek urgent medical care.
+6. **Muguet:** beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects can appear: « Pouls faible, Hypertension, Arythmie » (weak pulse, hypertension, arrhythmia, quoted as published) [5]. Seek urgent medical care.
 7. **If an animal has ingested the plant, contact a veterinary poison centre** [3].
 
 ## ⚠ WHEN IT'S AN EMERGENCY

@@ -1,12 +1,12 @@
 # Auvergne — Claims to verify
 
-> Compiled from the five domain claim files on 2026-12-18. Each table maps a claim in an entry to the source opened in this session and the exact passage (French, as published). `TODO-SOURCE` marks a claim whose source was not opened; `[NON SOURCÉ]` marks general practice from memory. The CA 71 seigle sowing window marked TODO below was opened on 2026-12-18 and is now cited as source [10] in `seigle-auvergne`.
+> Compiled from the five domain claim files on 2026-12-18. Each table maps a claim in an entry to the source opened in this session and the exact passage (French, as published). `OPEN-ITEM` marks a claim whose source was not opened; `[UNSOURCED]` marks general practice from memory. The CA 71 seigle sowing window marked TODO below was opened on 2026-12-18 and is now cited as source [10] in `seigle-auvergne`.
 
 ---
 
 # Claims check — Auvergne CROP entries
 
-Date of check: 2026-12-18. Each table maps a claim in the entry to the source opened in this session and the exact passage (French, as published). Source URLs are in the entry front-matter and Sources sections. `TODO-SOURCE` marks a claim whose source was not opened; `[NON SOURCÉ]` marks general practice from memory.
+Date of check: 2026-12-18. Each table maps a claim in the entry to the source opened in this session and the exact passage (French, as published). Source URLs are in the entry front-matter and Sources sections. `OPEN-ITEM` marks a claim whose source was not opened; `[UNSOURCED]` marks general practice from memory.
 
 ---
 
@@ -34,7 +34,7 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 | Frost normals: Aurillac 4.3 April, 0.5 May, 70.6/year; Le Puy-Loudes 9.0 April, 1.6 May, 104.1/year; Le Mont-Dore BG 102.7/year, 1.7 May, 3.9 Oct; Chastreix 121.2/year, 3.6 May, 4.7 Oct | Météo-France fiches 15014004, 43062001, 63236002, 63098001 | « Tn <= 0°C 15.6 15.1 10.4 4.3 0.5 . . . 0.1 2.3 8.1 14.1 70.6 » (Aurillac); « Tn <= 0°C 21.6 19.8 16.4 9.0 1.6 0.1 . . 0.5 3.8 12.2 19.1 104.1 » (Le Puy-Loudes); « Tn <= 0°C 21.8 20.1 15.1 8.2 1.7 0.0 . . 0.4 3.9 12.4 19.2 102.7 » (Le Mont-Dore BG); « Tn <= 0°C 24.1 22.3 18.7 12.6 3.6 0.2 . . 0.5 4.7 14.5 20.1 121.2 » (Chastreix). Columns Jan–Dec then year. |
 | AP3C last spring frost 2020: Fontannes 27 April, Le Puy-Loudes 1 May, Landos 7 May; exposure matters more than altitude | Chambre d'agriculture Haute-Loire / AP3C, *Les céréales d'hiver en Haute-Loire* | « Date de la dernière gelée de printemps : Tmin< 0°C. Fontannes 2000 27/04 2020 27/04 2050 01/05; Le Puy-Loudes 2000 03/05 2020 01/05 2050 28/04; Landos 2000 08/05 2020 07/05 2050 04/05 » / « Plus que l'altitude, c'est l'exposition de la parcelle qui détermine le risque de gelées tardives. Une parcelle située en fond de vallée sera plus sujette aux gelées tardives qu'une parcelle située sur un dôme. » |
 | AOP sowing declaration records seed quantity, origin, variety; harvest declaration due 30 September or 8 days after later harvest | INAO, *Lentille verte du Puy* (decree text on page) | « déclaration de semis indiquant pour chaque parcelle : ... la quantité et la provenance des semences utilisées ; la variété (lignée) utilisée » / « avant le 30 septembre de l'année de la récolte une déclaration de récolte... Dans le cas d'une récolte postérieure au 30 septembre, la déclaration de récolte doit être envoyée... dans les huit jours suivant la récolte. » |
-| Salt after cooking / keep dry / check insects / seed germination test | General practice | `[NON SOURCÉ]` |
+| Salt after cooking / keep dry / check insects / seed germination test | General practice | `[UNSOURCED]` |
 
 ---
 
@@ -56,7 +56,7 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 | Already cultivated in AURA with rye, epeautre, sorghum; 5,777 ha in 2023 | DRAAF / Cluster Bio AURA, *Livre blanc 2024 — Céréales alternatives* | « Le seigle, le sarrasin, le grand et petit épeautre et le sorgho sont des cultures déjà cultivées en Auvergne-Rhône-Alpes... On dénombrait 5777ha de ces cultures en 2023 en Auvergne-Rhône-Alpes. » |
 | Protein ~13%, lysine, gluten-free; B vitamins, iron, magnesium, zinc | Chambre d'agriculture de l'Aveyron; DRAAF / Cluster Bio AURA | « Riche en protéines de bonne qualité (environ 13%) et en lysine... la filière est sans gluten » / « Certaines céréales alternatives sont sans gluten comme le sarrasin... sources notables en fibres et micronutriments comme les vitamines B1, B6, B9, et les minéraux tels que le fer, le magnésium et le zinc. » |
 | Frost normals and AP3C | Météo-France fiches; Chambre d'agriculture Haute-Loire / AP3C | Same full rows as lentil entry: « Tn <= 0°C 15.6 15.1 10.4 4.3 0.5 . . . 0.1 2.3 8.1 14.1 70.6 »; « Tn <= 0°C 21.6 19.8 16.4 9.0 1.6 0.1 . . 0.5 3.8 12.2 19.1 104.1 »; « Tn <= 0°C 21.8 20.1 15.1 8.2 1.7 0.0 . . 0.4 3.9 12.4 19.2 102.7 »; « Tn <= 0°C 24.1 22.3 18.7 12.6 3.6 0.2 . . 0.5 4.7 14.5 20.1 121.2 »; AP3C « Fontannes 2000 27/04 2020 27/04 2050 01/05; Le Puy-Loudes 2000 03/05 2020 01/05 2050 28/04; Landos 2000 08/05 2020 07/05 2050 04/05 ». |
-| Cooking groats/flour | General practice | `[NON SOURCÉ]` |
+| Cooking groats/flour | General practice | `[UNSOURCED]` |
 
 ---
 
@@ -74,9 +74,9 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 | Rye straw almost 10 t/ha despite lodging at 850 m; 150 U N/ha not adapted and caused lodging | Chambre d'agriculture Puy-de-Dôme / AURA, *Céréales en montagne 2023* | « A noter la performance dus seigle qui malgré la verse, produit presque 10 T/ha de paille. » / « La fertilisation non adaptée au seigle et aux triticales a engendré pas mal de verse juste avant récolte. » |
 | Grain maturity 14.5% moisture | Chambres d'agriculture AURA, *Céréales à paille — Fiches techniques AB* | « La maturité du grain est atteinte lorsque celui-ci est à 14,5 % d'humidité. » |
 | Already cultivated in AURA with buckwheat, epeautre, sorghum; 5,777 ha in 2023 | DRAAF / Cluster Bio AURA, *Livre blanc 2024* | « Le seigle, le sarrasin, le grand et petit épeautre et le sorgho sont des cultures déjà cultivées en Auvergne-Rhône-Alpes... On dénombrait 5777ha de ces cultures en 2023 en Auvergne-Rhône-Alpes. » |
-| CA 71 window 20 September–mid-October | CA 71 | `TODO-SOURCE` — sheet not opened in this session |
+| CA 71 window 20 September–mid-October | CA 71 | `OPEN-ITEM` — sheet not opened in this session |
 | Frost normals and AP3C | Météo-France fiches; Chambre d'agriculture Haute-Loire / AP3C | « Tn <= 0°C 15.6 15.1 10.4 4.3 0.5 . . . 0.1 2.3 8.1 14.1 70.6 » (Aurillac); « Tn <= 0°C 21.6 19.8 16.4 9.0 1.6 0.1 . . 0.5 3.8 12.2 19.1 104.1 » (Le Puy-Loudes); « Tn <= 0°C 21.8 20.1 15.1 8.2 1.7 0.0 . . 0.4 3.9 12.4 19.2 102.7 » (Le Mont-Dore BG); « Tn <= 0°C 24.1 22.3 18.7 12.6 3.6 0.2 . . 0.5 4.7 14.5 20.1 121.2 » (Chastreix); AP3C « Fontannes 2000 27/04 2020 27/04 2050 01/05; Le Puy-Loudes 2000 03/05 2020 01/05 2050 28/04; Landos 2000 08/05 2020 07/05 2050 04/05 ». |
-| Cooking/baking rye | General practice | `[NON SOURCÉ]` |
+| Cooking/baking rye | General practice | `[UNSOURCED]` |
 
 ---
 
@@ -100,7 +100,7 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 | Green tubers should be discarded; sprouts/other parts toxic; bitter/burning taste | Académie d'Agriculture de France, *Les toxines de la pomme de terre font-elles courir un risque au consommateur ?* | « La présence d'une couleur verte sur les tubercules témoigne d'une teneur anormale en toxine, et doit également conduire à écarter de telles pommes de terre. » / « se méfier de la consommation d'autres parties, très riches en glycoalcaloïdes (donc toxiques) telles le germe. » / « à concentration supérieure des sensations de brûlures apparaissent sur la langue et les muqueuses... » |
 | Potato foliage damaged around −2 °C | Chambre d'agriculture de la Haute-Garonne, *Mémo GEL 2026* | « Tomate et Pomme de terre résistent jusqu'à -2°C. » |
 | Frost normals and AP3C | Météo-France fiches; Chambre d'agriculture Haute-Loire / AP3C | « Tn <= 0°C 15.6 15.1 10.4 4.3 0.5 . . . 0.1 2.3 8.1 14.1 70.6 » (Aurillac); « Tn <= 0°C 21.6 19.8 16.4 9.0 1.6 0.1 . . 0.5 3.8 12.2 19.1 104.1 » (Le Puy-Loudes); « Tn <= 0°C 21.8 20.1 15.1 8.2 1.7 0.0 . . 0.4 3.9 12.4 19.2 102.7 » (Le Mont-Dore BG); « Tn <= 0°C 24.1 22.3 18.7 12.6 3.6 0.2 . . 0.5 4.7 14.5 20.1 121.2 » (Chastreix); AP3C « Fontannes 2000 27/04 2020 27/04 2050 01/05; Le Puy-Loudes 2000 03/05 2020 01/05 2050 28/04; Landos 2000 08/05 2020 07/05 2050 04/05 ». |
-| Storage temperature/humidity; cut damaged areas; discard damaged/rotten tubers; do not keep blighted tubers | General practice | `[NON SOURCÉ]` |
+| Storage temperature/humidity; cut damaged areas; discard damaged/rotten tubers; do not keep blighted tubers | General practice | `[UNSOURCED]` |
 
 ---
 
@@ -119,14 +119,14 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 | 2025 drought hit leek and cabbage plantings; first frosts caused open-field damage | Chambre régionale AURA / DRAAF, *BSV n°15 — Bilan 2025* | « Des re-semis nécessaires (ex : carotte) et des plantations (ex : poireaux, choux) qui ont souffert du manque d'eau et des fortes chaleurs. » / « Des producteurs pris de court par les premières gelées qui ont occasionné des dégâts en plein champ » |
 | Market: kale October–March; leek winter vegetable, primeur until September | Ministère de l'Agriculture, *Panier de saison : les produits de l'hiver* | « Le chou kale... est sur les étals d'octobre à mars. » / « Le poireau est un légume incontournable de l'hiver, mais vous pourrez prolonger le plaisir avec le poireau primeur jusqu'en septembre. » |
 | Frost normals and AP3C | Météo-France fiches; Chambre d'agriculture Haute-Loire / AP3C | « Tn <= 0°C 15.6 15.1 10.4 4.3 0.5 . . . 0.1 2.3 8.1 14.1 70.6 » (Aurillac); « Tn <= 0°C 21.6 19.8 16.4 9.0 1.6 0.1 . . 0.5 3.8 12.2 19.1 104.1 » (Le Puy-Loudes); « Tn <= 0°C 21.8 20.1 15.1 8.2 1.7 0.0 . . 0.4 3.9 12.4 19.2 102.7 » (Le Mont-Dore BG); « Tn <= 0°C 24.1 22.3 18.7 12.6 3.6 0.2 . . 0.5 4.7 14.5 20.1 121.2 » (Chastreix); AP3C « Fontannes 2000 27/04 2020 27/04 2050 01/05; Le Puy-Loudes 2000 03/05 2020 01/05 2050 28/04; Landos 2000 08/05 2020 07/05 2050 04/05 ». |
-| Brussels sprouts treated with cabbage group; kitchen washing/cooking; biennial seed saving; keep seed dry/cool | General practice | `[NON SOURCÉ]` |
+| Brussels sprouts treated with cabbage group; kitchen washing/cooking; biennial seed saving; keep seed dry/cool | General practice | `[UNSOURCED]` |
 
 ---
 
-## Remaining TODO-SOURCE / [NON SOURCÉ]
+## Remaining OPEN-ITEM / [UNSOURCED]
 
-- **TODO-SOURCE:** `seigle-auvergne` — CA 71 autumn rye sowing window 20 September–mid-October. The CA 71 sheet was not opened in this session; the window is marked TODO-SOURCE in the entry and here.
-- **[NON SOURCÉ]:** cooking/baking requirements for buckwheat and rye; lentil salt-after-cooking, storage insect check and seed germination test; potato storage temperature/humidity, cutting damaged areas, discarding damaged/rotten tubers, not keeping blighted tubers; choux/poireau Brussels sprouts grouping, kitchen washing/cooking, biennial seed-saving and seed storage.
+- **OPEN-ITEM:** `seigle-auvergne` — CA 71 autumn rye sowing window 20 September–mid-October. The CA 71 sheet was not opened in this session; the window is marked OPEN-ITEM in the entry and here.
+- **[UNSOURCED]:** cooking/baking requirements for buckwheat and rye; lentil salt-after-cooking, storage insect check and seed germination test; potato storage temperature/humidity, cutting damaged areas, discarding damaged/rotten tubers, not keeping blighted tubers; choux/poireau Brussels sprouts grouping, kitchen washing/cooking, biennial seed-saving and seed storage.
 
 ---
 
@@ -241,7 +241,7 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 > Companion to the five entries in `regional/auvergne/game-animals/entries/`.
 > Each row gives the claim, the source actually opened on 2026-12-18, and the exact passage
 > (French original) supporting it. Sources marked `[aperçu]` were blocked in this session
-> (CrowdSec or access denied); no claim rests on them alone. `[NON SOURCÉ]` items are listed
+> (CrowdSec or access denied); no claim rests on them alone. `[UNSOURCED]` items are listed
 > at the end.
 
 ---
@@ -402,7 +402,7 @@ Date of check: 2026-12-18. Each table maps a claim in the entry to the source op
 
 ---
 
-## Unsourced items marked [NON SOURCÉ] in the entries
+## Unsourced items marked [UNSOURCED] in the entries
 
 - General field signs (tracks, rooting, wallows) and aiming at the heart/lung area.
 - Not shooting a female with dependent young.
@@ -668,6 +668,411 @@ Source-check log for the five HAZARD entries written on 2026-12-18. Every URL be
 | ARS: call centre antipoison or 15 on symptoms; delay variable, can exceed 12 h; condition can worsen quickly; keep leftovers; note meal/symptom times; general picking precautions; no phone app; check by pharmacist/mycological association; the entry's "cooking does not replace identification" paraphrases the ARS rule to have the harvest checked before consumption | ARS Auvergne-Rhône-Alpes (source 6) | "En cas d'apparition de un ou plusieurs symptômes tels que diarrhée, vomissements, nausées, tremblements, vertiges, troubles de la vue, etc.) suite à une consommation de champignons de cueillette, Appelez immédiatement le centre antipoison ou le centre 15 en mentionnant cette consommation." "Le délai d'apparition des symptômes est variable, le plus souvent de quelques heures après la consommation, mais il peut être plus long et dépasser 12 heures. L'état de la personne intoxiquée peut s'aggraver rapidement." "Il est utile de noter les heures du ou des derniers repas, l'heure de survenue des premiers signes et de conserver les restes de la cueillette pour identification." "Au moindre doute sur l'état ou l'identification d'un des champignons récoltés, ne pas consommer la récolte avant de l'avoir fait contrôler par un pharmacien ou une association de mycologie." "Cueillir uniquement les spécimens en bon état et prélever la totalité du champignon (pied et chapeau)." "Eviter de ramasser les jeunes spécimens ... et les vieux spécimens." "Séparez les espèces connues de celles que vous ne connaissez pas." "Prévoir un panier en osier, une caisse ou un carton ... n'utilisez jamais de sacs en plastique." "Choisir un lieu de cueillette loin des sites pollués." "Informez vos proches de votre destination." "Ne pas consommer de champignons identifiés au moyen d'une application de reconnaissance de champignons sur smartphone, en raison du risque élevé d'erreur." "Des champignons vénéneux peuvent pousser à l'endroit où vous avez cueilli des champignons comestibles les années précédentes." |
 | MNHN emergency: call professionals; SAMU 15 if not breathing/unconscious; rinse mouth, do not make vomit, no food/drink; milk not antidote; do not wait for symptoms; keep photos/specimen; give victim details | MNHN *Attention aux champignons dangereux !* (source 1) | Same passage as in cep entry: "Les centres antipoison vous encouragent vivement à appeler avant tout des professionnels. Si la personne ayant ingéré des champignons toxiques ne respire plus ou n'est plus consciente, il faut impérativement appeler le SAMU (15). Si la victime a ingéré le champignon : rincez et nettoyez la bouche, mais ne le faites pas vomir, ni manger, ni boire. Inutile de lui donner du lait, ce n'est pas un antidote." "N'attendez pas les premiers symptômes pour agir." "partagez vos photos ... ou détaillez les champignons si vous avez pensé à en garder un exemplaire. Fournissez également : le numéro de téléphone et l'adresse de la victime, son état, l'heure de l'ingestion, l'âge de la victime, son poids, ses allergies, antécédents médicaux et éventuels traitements, ainsi que les premiers soins qui lui ont été dispensés." |
 | 15 = SAMU, 112 = European emergency number | Service-Public.fr (source 9) | "Urgence médicale : le 15 (Samu)"; "Dans tous les cas, vous pouvez aussi composer le 112." |
+
+---
+
+
+
+---
+
+# Claims added after the PR #1 review (2026-12-18)
+
+# Auvergne — Claims review: crops and hazards (PR #1 corrections)
+
+> Date of check: 2026-12-18. This file records the claims added or changed in the PR #1 review corrections for the five CROP entries, the four edited HAZARD entries, the new mountain-weather HAZARD entry, and the two indexes. Each table pairs a claim in the entry with the source opened in this session and the exact passage (French or English, as published). Source numbers match the entry's `## Sources` list. No unsourced marker remains in the edited crops/hazards files.
+
+---
+
+## seigle-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Ergot alkaloids can cause convulsions, paralyses and death after respiratory or cardiac arrest; children, pregnant women, unborn children and newborns are vulnerable | BfR, *Questions and answers on ergot alkaloids in cereal products*, 27 July 2024 [11] | « The symptoms can be accompanied by hallucinations, convulsions, sensory disturbances and paralyses and can lead to death after respiratory or cardiac arrest. » / « Children are considered as a vulnerable consumer group due to their lower body weight compared to the amount consumed. In addition, pregnant women, unborn children and newborns are also considered particularly vulnerable consumer groups. » |
+| Cleaning does not guarantee removal: contamination can occur after cleaning through fragments or dust; drought can change ergot shape/colour so routine cleaning misses it; consumers cannot recognise ergot alkaloids | BfR FAQ [11] | « Inadequate removal of ergot before processing of the grain can result in ergot alkaloids ending up in the grain products when the grain is milled. However, contamination with ergot alkaloids can also occur after the grain has been cleaned, e.g. through fragments or dust from the ergot containing ergot alkaloids. » / « under certain circumstances, e.g. due to climatic conditions such as periods of drought, the shape or colour of the ergot can change. Due to these changes, the ergot is not detected by routine cleaning techniques. » / « Consumers cannot recognise the presence of ergot alkaloids in cereal products. Ergot alkaloids can only be detected in cereal products using chemical analytical methods. » |
+| Unprocessed rye limit: 0.5 g/kg until 30 June 2025, 0.2 g/kg from 1 July 2025 (Regulation (EU) 2024/1808); animal feed 1 g/kg | BfR FAQ [11]; Regulation (EU) 2024/1808 [12] | BfR: « A maximum level of 0.5 g/kg still applies to unprocessed rye. From 1 July 2025, a lowering to 0.2 g/kg is also planned here (Regulation (EU) 2024/1808). » — Regulation (EU) 2024/1808, Annex I point 1.8.1.2: « Unprocessed rye grains | 0,5 0,2 as from 1 July 2025 » (quoted in BfR [11]; ELI: https://eur-lex.europa.eu/eli/reg/2024/1808/oj) |
+| Cooking does not make contaminated grain edible: ergot alkaloids are not totally eliminated by processing and only partly destroyed by cooking | Chambre d'agriculture du Rhône, *Les vrai-faux de l'ergot*, 2025 [13] | « Les alcaloïdes d'ergot ne sont pas totalement éliminés par les procédés de transformation mais fortement réduits car moins concentrés dans la farine puis en partie détruits par la cuisson. » / « -60% de concentration en alcaloïdes entre la farine et le pain quel que soit le taux de contamination initial. » |
+| Existing Céréales Montagne limit for animal feed 1 g/kg and rotation/plough advice | Association Céréales Montagne, *Bulletin technique n°87* [1] | « La quantité de sclérotes ne doit pas dépasser 0,5 g/kg de céréales pour l'alimentation humaine et 1 g/kg de céréales pour les animaux. » |
+
+---
+
+## sarrasin-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Buckwheat flour is cooked: Manger Bouger recipe uses buckwheat flour and cooks galettes in an oiled pan, turning halfway | Santé publique France / Manger Bouger, *Galettes de sarrasin au saumon fumé et salade* [9] | Ingredients: « Farine de sarrasin : 65 g » — Step 7: « Faire cuire les galettes sans coloration dans une poêle de 22 cm de diamètre huilée au pinceau et les retourner à mi-cuisson. » |
+| No cooking protocol for whole groats in the sources opened | Sources opened [1][2][3][9] | Absence noted in the entry; no passage found. |
+
+---
+
+## pomme-de-terre-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Storage: 4 °C for long storage (up to 9 months), 6–7 °C for shorter storage, 90–95% relative humidity; potatoes freeze at 0 °C; below 8 °C starch partly turns to sugar, irreversible below 4 °C | Chambres d'agriculture (Opera-connaissances), *Stockage de la pomme de terre — consignes de conservation* [15] | « Les consignes sont : • 4°c pour une conservation longue durée (jusqu'à 9 mois). En dessous de 8°c l'amidon se transforme partiellement en sucre, phénomène irréversible en dessous de 4°c. Il faut réserver ces conditions de stockage aux variétés les moins sensibles. • 6 – 7°c pour un stockage de plus courte durée • l'humidité relative doit être de 90 – 95% La pomme de terre gèle à 0°c. » |
+| Tuber blight lesions make tubers unsuitable for consumption and are often followed by rot; discard damaged or rotten tubers; do not keep tubers from blighted plants because the pathogen survives in stored tubers | INRAE Ephytia, *VigiMildiou — Le mildiou de la pomme de terre* [5] | « Sur tubercules, la maladie provoque des lésions irrégulières, violacées à brunes à l'extérieur, d'une couleur rouille à l'intérieur, qui les rendent impropres à la consommation ou à la commercialisation... Ces attaques sont par ailleurs souvent suivies de pourritures dues à d'autres parasites, bactéries ou champignons, et peuvent se propager au sein des tas durant la conservation. » / « Pendant l'hiver, P. infestans se conserve habituellement sous forme de mycelium asexué dans les tubercules laissés au champ, les tas de déchets, les repousses ou dans les tubercules conservés en stockage. » |
+| Green tubers discarded; sprouts/leaves/stems/flowers richer in glycoalkaloids | Académie d'Agriculture de France, *Les toxines de la pomme de terre* [14] | « La présence d'une couleur verte sur les tubercules témoigne d'une teneur anormale en toxine, et doit également conduire à écarter de telles pommes de terre. » / « se méfier de la consommation d'autres parties, très riches en glycoalcaloïdes (donc toxiques) telles le germe. » |
+
+---
+
+## lentille-verte-du-puy-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Dry legumes are very easy to store in a cupboard and are economical; no humidity/temperature setpoint given | DRAAF Auvergne-Rhône-Alpes, *Fiche produit Auvergne n°5 — Lentilles et légumineuses* [2] | « Les légumineuses sont très faciles à stocker dans un placard et sont économiques ! » |
+| Cooking: cold unsalted water, then boil | DRAAF, *Fiche produit Auvergne n°5* [2] | « Pour les cuisiner, c'est simple : mettez-les dans l'eau froide non salée puis portez à ébullition. » |
+| No farm-saved seed protocol in the sources opened | DRAAF [2]; INAO [1] | Absence noted in the entry; no passage found. |
+
+---
+
+## choux-et-poireau-d-hiver-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Choux (including chou de Bruxelles) are *Brassica oleracea*; seed plants need a cold period for vernalisation; isolation distances 1000 m between populations, 2000 m between hybrids | FNAMS / ITAB, *Produire des semences de chou dans un itinéraire agrobiologique* [11] | « Tous les types de choux appartiennent à la grande famille des crucifères, mais l'on distingue classiquement les choux occidentaux qui se rattachent à l'espèce Brassica oleracea L. (chou pommé, chou de Bruxelles, brocoli, chou-fleur … » / « Tous les choux porte-graine doivent subir une période de froid pour assurer la vernalisation, et induire la floraison. » / « Comme pour tout porte-graine allogame, des distances d'isolement doivent être respectées. Cultures de plein champ ou sous abri ouvert : entre hybrides : 2000 m ; entre populations : 1000 m ; entre hybride et population : 2000 m » |
+| Leek keeps about ten days in the refrigerator; cooked and drained, three days more; can be frozen; kale keeps up to three days in the vegetable drawer | Ministère de l'Agriculture, *Panier de saison : les produits de l'hiver* [5] | « À noter que le poireau entier peut se conserver une dizaine de jours au réfrigérateur. Sa conservation est prolongée de trois jours s'il est cuit et égoutté. Il supporte la congélation. » / « Il se conserve jusqu'à trois jours dans le bac à légumes. » |
+| Calendar does not list Brussels sprouts separately | CIVAM / DRAAF / ARS, *Calendrier des semis, plantations et récoltes* [3] | The calendar lists « Choux frisé, blanc, rouge », « Chou-fleur, brocoli, choux de printemps » and « Poireaux »; no separate Brussels sprouts row. |
+
+---
+
+## tiques-lyme-tbe-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| 40 TBE cases in 2025 in ARA (+48% vs 2024); 27 in 2024; 90% hospitalised; meningitis 30%, encephalitis/meningo-encephalitis 50%; no deaths reported | Santé publique France, *Encéphalite à tiques en Auvergne-Rhône-Alpes. Bilan 2025* [5] | « 40 cas signalés en 2025 en Auvergne-Rhône-Alpes : en augmentation depuis le début de la surveillance par le signalement obligatoire en 2021 » / « En 2025, 40 cas de TBE ont été signalés et reliés à une exposition au virus en Auvergne-Rhône-Alpes. Par rapport à l'année 2024, une augmentation de 48 % des signalements est observée. » / « Parmi les patients ayant eu une encéphalite à tiques en 2025, 36 ont été hospitalisés, soit 90 %. » / « Les signes neurologiques les plus fréquents étaient les encéphalites ou méningo-encéphalites (50 %) et les méningites (30 %) » / « Aucun décès n'a été rapporté. » |
+| 2025 cases by department of exposure: Allier 0, Cantal 0, Haute-Loire 2, Puy-de-Dôme 0; Haute-Savoie 19, Loire 8, Isère 5, Ardèche 2, Rhône 2, Savoie 2 | Santé publique France, *Bilan 2025*, Tableau 2 [5] | « Répartition des cas de TBE par département d'exposition en Auvergne-Rhône-Alpes en 2025 (N=40) » — « Allier 0 ; Cantal 0 ; Haute-Loire 2 ; Puy-de-Dôme 0 ; Haute-Savoie 19 ; Loire 8 ; Isère 5 ; Ardèche 2 ; Rhône 2 ; Savoie 2 » |
+| Bois Noirs cluster (north of Forez, Loire) | Santé publique France, *Bilan 2025* [5] | « Autres zones de circulation du virus identifiées dans la région : monts du Pilat, massif des Bois Noirs (Loire), Trièves (Isère) » / « d'autres regroupements de cas (au moins 2 cas ayant le même code postal) dans le Trièves (Isère), les monts du Pilat et le massif des Bois Noirs dans le nord du Forez (Loire) » |
+| Tick removal: tick remover first; if none, fine tweezers as fallback, grasp at skin level without crushing | Santé publique France, *Maladies vectorielles à tique* (updated 2 August 2024) [6] | « en cas de piqûre, retirer le plus rapidement possible la ou les tiques avec un tire-tique ou à défaut une pince fine. » |
+| 2025 bulletin warns against eyebrow tweezers (head may remain in skin) | Santé publique France, *Bilan 2025* [5] | « Utiliser un tire-tique (disponible en pharmacie), ne pas tirer la tique, ne pas utiliser de pince à épiler (la tête risque de rester dans la peau). » |
+| ARS advises against tweezers; France layer §3 says tick remover or fine tweezers | ARS ARA [1]; France layer §3 | ARS: « pull on it or use tweezers (the head may remain in the skin...) » (entry translation); France layer §3: « Remove the tick as fast as possible, with a tick remover or fine tweezers [17] ». |
+
+---
+
+## viperes-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Vipers are the only venomous snakes living free in metropolitan France; ARS quote | ARS Auvergne-Rhône-Alpes, *Morsure de serpents : comment se protéger ?* [1] | « La vipère est d'ailleurs le seul serpent venimeux vivant en liberté en métropole. La couleuvre elle aussi présente en France n'est pas un serpent venimeux. » |
+| Both species present in Auvergne | Parc naturel régional des Volcans d'Auvergne, *Reptiles* [5] | « En Auvergne, l'Observatoire des Reptiles d'Auvergne a recensé ces dernières années : 2 espèces de vipères : Vipère péliade, Vipère aspic » |
+| Species split: *V. aspis* south of the Loire; *V. berus* north of the Loire and in the Massif Central | ARS [1]; STC [3] | ARS: « En France, la vipère aspic (régions du sud de la Loire) et la vipère péliade (régions nord de la Loire) sont les principales espèces responsables de morsures. » — STC: *V. berus* north of the Loire and in the Massif Central (existing entry source [3]). |
+
+---
+
+## radon-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Cantal: 32 communes in zone 2 and 191 in zone 3 (rest in zone 1) | Arrêté du 27 juin 2018, list read from a mirror of the JORF text [6] | « Cantal : tout le département en zone 1, sauf : - les communes de Allanche, Arnac, Bonnac, ... en zone 2 ; - les communes de Albepierre-Bredons, Alleuze, Ally, ... en zone 3. » (counts from the list: 32 zone 2, 191 zone 3) |
+| Haute-Loire: 24 communes in zone 2 and 198 in zone 3 (rest in zone 1) | Arrêté du 27 juin 2018 [6] | « Haute-Loire : tout le département en zone 1, sauf : - les communes de Beaumont, Blavozy, Bournoncle-Saint-Pierre, ... en zone 2 ; - les communes de Allègre, Alleyrac, Alleyras, ... en zone 3. » (counts from the list: 24 zone 2, 198 zone 3) |
+| Cantal: 88.6% of population in zone 3 (medium or high potential); Haute-Loire: 71.9% | ARS / DREAL Auvergne-Rhône-Alpes, *Potentiel radon — PRSE* [7] | Table « % de la population / potentiel radon »: « Cantal 145 969 5,3% 6,1% 88,6% » ; « Haute-Loire 227 339 23,8% 4,4% 71,9% » (columns: Faible / Faible avec facteurs géologiques favorables / Moyen ou élevé). |
+
+---
+
+## echinococcose-alveolaire-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Ministry: cooking above 60 °C is the only domestic method that eliminates the risk; intensive washing cannot guarantee total elimination | Ministère de l'Agriculture, *L'échinococcose alvéolaire* [2] | « Le lavage même intensif ne peut pas garantir l'élimination totale des oeufs du parasite déposés en surface. » / « Seule une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination et demeure l'unique mode d'élimination domestique du parasite. » |
+| CNR 1 min at 100 °C / 15 min at 70 °C is in the *Echinococcose kystique* section, not the alveolar section | CNR Echinococcoses, *Information / Prévention* [3] | Under « Echinococcose kystique » > « Moyen de prévention »: « Une attitude adaptée au retour de cueillette : cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l'alcool, le vinaigre ou l'eau de javel ne tuent pas le parasite. Sinon, toujours laver abondamment les fruits et légumes consommés crus. » — The « Echinococcose alvéolaire » section says: « Cuire les fruits et légumes du jardin, la congélation ne tue pas les œufs du parasite ». |
+| Wild harvest: cook (>60 °C; CNR: 1 min at 100 °C or 15 min at 70 °C); washing reduces but does not remove the risk | Ministry [2]; CNR [3] | Ministry: « Le lavage même intensif ne peut pas garantir l'élimination totale des oeufs... » / « Seule une cuisson supérieure à 60°C... » — CNR: « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°)... Sinon, toujours laver abondamment les fruits et légumes consommés crus. » |
+
+---
+
+## froid-brouillard-neige-foudre-montagne-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Chastreix (1,385 m): 121.2 days with Tn ≤ 0 °C and 38.3 days with Tx ≤ 0 °C per year (1991–2020) | Météo-France, *Fiche climatologique — Chastreix (63)* [9] | Row « Tx <= 0°C ... 38.3 » ; row « Tn <= 0°C ... 121.2 » ; header « CHASTREIX (63) ... alt : 1385m ». |
+| Monts Dore: 126 frost days at Chastreix-Sancy, 107 at Mont-Dore ville; snow 4 months at 1,400 m, 6 months at 1,700 m; vegetation season usually until October; grazing season May–October depends on vegetation season | PNR des Volcans d'Auvergne, *Étude des changements climatiques dans les Monts Dore* [5] | « Le froid se manifeste par un nombre élevé de jours de gel : 126 jours à Chastreix-Sancy, 107 jours au Mont-Dore ville. » / « la durée de la neige au sol dépasse deux mois dans les secteurs les plus bas de la réserve naturelle, vers 1100 m, et quatre mois vers 1400 m. Dans la vallée du Mont-Dore, la neige au sol persisterait quatre mois et demi vers 1300 m, cinq mois vers 1500 m et 6 mois vers 1700 m. » / « la saison végétative qui se prolonge en général jusqu'en octobre » / « la période d'occupation, entre mai et octobre, dépend étroitement de la durée de la saison végétative ». |
+| 160 mm in 6 h at Super-Besse on 31 July 1994 (75 mm Chambon-sur-Lac, 59 mm Saulzet-le-Froid), causing ravines and a major Couze de Chaudefour flood | PNR des Volcans d'Auvergne [5] | « Par exemple, le 31 juillet 1994, des orages violents affectent le massif où l'on relève 160 mm en 6 h seulement à Super-Besse, 75 mm à Chambon-sur-Lac, 59 mm à Saulzet-le-Froid (Météo-France, 1994). Ces orages engendrent plusieurs ravinements et une crue majeure de la Couze de Chaudefour » |
+| Lightning: direct strike can be fatal, usually in open spaces and on heights; conduction via trees/water/metal; horizontal ground discharge; 30 cm moving water can float a car | Météo-France, *Orages : quels dangers et comment s'en protéger ?* [1] | « Le foudroiement direct peut être mortel. Il se produit généralement dans les espaces ouverts (stade, parc, champs, plages, piscine…) et les hauteurs (sommets montagneux, collines, bâtiments, arbres…). » / « Le risque de foudroiement par conduction est également très dangereux... L'eau et le métal (parapluie, clôture, pylônes, grille, point d'eau…) sont des conducteurs. » / « Seulement 30 cm d'eau en mouvement peut faire flotter une voiture » |
+| Mountain lightning protection: avoid ridges and summits; descend; move away from metal objects; crouch feet together if caught outside | Météo-France, *Orages* [1] | « En montagne : Éviter les arêtes et les sommets. Si l'on est surpris sur un sommet, descendre le plus bas et le plus rapidement possible. S'éloigner de tout objet métallique (piolets, crampons, mousquetons, pitons, bâtons télescopiques, pylônes, etc.). » / « S'accroupir, pieds joints, car la foudre est attirée par tout ce qui dépasse... Ne pas s'allonger ni s'appuyer contre une paroi. » |
+| Spring frost: more dangerous than winter frost because vegetation is growing; worst damage below −5 °C for >2 h or below −2 °C for ~10 h; spring frosts continue and occur earlier; continental and high-altitude areas most exposed | Météo-France, *Les gelées printanières, un danger majeur pour la végétation* [2] | « Les épisodes de gels sont bien plus problématiques au printemps qu'en hiver car à cette période la végétation est en pleine croissance. » / « Les dégâts les plus forts sont à attendre dans les zones où la température descend en dessous de -5 °C pendant plus de 2h, ou en dessous de -2 °C pendant une dizaine d'heures. » / « Les gelées de printemps continuent et continueront à se produire malgré le réchauffement climatique... les gelées printanières risquent donc de se produire plus tôt dans la saison. » / « Les régions les plus touchées seront les zones continentales et celles situées en altitude » |
+| Fog: visibility below 1 km; freezing fog is supercooled droplets that freeze on contact and deposit on roads, barriers, vegetation, power lines; most frequent in autumn, valleys, forests, damp ground | Météo-France, *Le brouillard* [4] | « Le brouillard est la suspension dans l'atmosphère de très petites gouttelettes d'eau réduisant la visibilité au sol à moins d'un kilomètre. » / « C'est un brouillard composé de gouttelettes d'eau surfondue (à l'état liquide par température négative, elles gèlent au moindre contact). Les brouillards givrants peuvent entraîner des dépôts importants sur les chaussées, barrières de sécurité, mais également sur la végétation, sur les lignes électriques, etc. » / « la saison la plus favorable à la formation de brouillard est l'automne » |
+| Margeride–Aubrac: fog 20–30 days/year on Margeride, 60–80 days/year on Aubrac; can be freezing above 1,200 m; frost period 4–6 months; vegetation season 5.5 months in the coldest sector | ONF, *Directive régionale d'aménagement — Zone Margeride-Aubrac* [6] | « Les brouillards, limités sur la Margeride (20 à 30 jours par an), sont fréquents sur l'Aubrac (60 à 80 jours). Ils peuvent être givrants au-dessus de 1 200 m d'altitude, entraînant alors des déformations importantes sur les jeunes plants et des bris de cime, en particulier sur les pins sylvestres. » / Table: « Durée de la période de gel 4 à 6 mois » ; « Durée de la saison de végétation 5 mois et demi » (1200–1600 m). |
+| March 2024 heavy snow: sometimes >40 cm above 1,000 m; most affected Meygal, Velay, Margeride; 2024 storms sometimes with hail, Haute-Loire most affected | DRAAF Auvergne-Rhône-Alpes / Pôle Santé des Forêts, *Bilan de la santé des forêts — Cantal / Puy-de-Dôme / Haute-Loire — 2024* [7] | « Début mars 2024, il y a eu un épisode de neige lourde avec parfois plus de 40 cm de neige au dessus de 1 000 m d'altitude. Les massifs les plus touchés sont le Meygal, le Velay et la Margeride. » / « de nombreux orages, parfois accompagnés de grêle avec des cumuls importants. A ce titre, le département de la Haute-Loire a été le plus touché. » |
+| Climate future AURA: +2.3 °C by 2050, +3.7 °C by 2100; snow at 1,800 m −29 days/year by 2050, −63 days/year by 2100; strongest precipitation +11% by 2050, +12% by 2100 | Météo-France, *Quel climat futur en Auvergne-Rhône-Alpes ?* [3] | « +2,3 °C à l'horizon 2050 et de +3,7 °C à l'horizon 2100 par rapport à la période de référence 1976-2005 » / « À 1 800 m d'altitude, la durée de présence de la neige au sol reculerait en moyenne d'environ -29 jours par an. » / « À 1 800 m d'altitude, le nombre de jours avec de la neige au sol diminuerait en moyenne d'environ -63 jours par an. » / « les précipitations les plus fortes tendraient à devenir plus intenses, avec une augmentation d'environ +11 % » / « +12 % » |
+| Emergency numbers: 15 SAMU, 18 pompiers, 112 Europe; if not breathing/unconscious call 15 | Service-Public.fr, *Quels sont les numéros en cas d'urgence* [8] | « Urgence médicale : le 15 (Samu) » / « Situation de péril ou accident : le 18 (Pompiers) » / « Urgence médicale - Infraction - Péril : le 112 Europe. » / « Si la personne ne respire pas ou n'est pas consciente, appelez le 15. » |
+
+---
+
+## Notes / unresolved points
+
+- **EUR-Lex:** the EUR-Lex page for Regulation (EU) 2024/1808 could not be opened directly (WAF challenge). The 0.5 → 0.2 g/kg change for unprocessed rye from 1 July 2025 is quoted verbatim in the opened BfR FAQ [11]; the regulation is cited with its ELI URL for reference.
+- **Radon arrêté:** Légifrance could not be opened directly; the list of communes was read from a mirror of the JORF text (weblex.fr) and the population shares from the opened PRSE Auvergne-Rhône-Alpes PDF. The counts (Cantal 32 zone 2 / 191 zone 3; Haute-Loire 24 zone 2 / 198 zone 3) are from that list.
+- **Bois Noirs:** the 2025 Santé publique France bulletin places the cluster in the **massif des Bois Noirs dans le nord du Forez (Loire)**; the entry uses that wording.
+- **Growing season on the Monts Dore:** the PNR source states the vegetation season usually lasts until October and snow persists 4 months at 1,400 m; the “about four months” figure for 1,000–1,400 m is a reading of those two passages, labelled as such in the entry.
+- **TBE 2024 figure:** 27 cases in 2024 comes from the 2024 regional bulletin already cited as [2] in `tiques-lyme-tbe-auvergne`; the 2025 bulletin gives 40 cases and +48% vs 2024 [5].
+
+---
+
+# Claims review — Auvergne edible plants (PR #1 review corrections)
+
+> Date of check: 2026-12-18. Each table maps a new or changed claim in the five
+> `regional/auvergne/edible-plants/entries/*.md` files to the source opened in this session and the
+> exact passage (French original). Source numbers match the entry's `## Sources` list. All five
+> entries remain `review_status: draft`.
+>
+> **CNR section check.** On `https://cnr-echinococcoses.fr/information-prevention`, the instruction
+> « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°) » is in the
+> **« Echinococcose kystique » → « Moyen de prévention »** section, **not** in the
+> **« Echinococcose alvéolaire »** section. The alveolar section says « Cuire les fruits et légumes
+> du jardin, la congélation ne tue pas les œufs du parasite » without those times. The entries
+> therefore anchor the alveolar rule on the Ministry's **> 60 °C** and present the CNR times as a
+> conservative margin, stating the section difference.
+
+---
+
+## myrtille-vaccinium-myrtillus-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Auvergne is in the alveolar echinococcosis endemic zone. | [14] Ministère de l'Agriculture, https://agriculture.gouv.fr/lechinococcose-alveolaire | « La zone endémique en France s'étend sur les régions du grand Est et du centre de la France. » « Les cas résident très majoritairement en Franche-Comté, Bourgogne, Rhône Alpes et Auvergne (zone d'endémie). » |
+| Eggs contaminate wild berries; transmission is oral. | [14] Ministère de l'Agriculture | « Il ingère accidentellement d'œufs microscopiques du parasite présents sur des végétaux infestés (légumes, champignons, baies sauvages) ou en portant à la bouche des mains contaminées par les œufs présents sur le pelage d'animaux porteurs (chiens, chats). » |
+| Cooking above 60 °C is the only domestic elimination method; intensive washing does not guarantee elimination; domestic freezing does not inactivate eggs. | [14] Ministère de l'Agriculture | « Le lavage même intensif ne peut pas garantir l'élimination totale des œufs du parasite déposés en surface. » « Seule une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination et demeure l'unique mode d'élimination domestique du parasite. » « La congélation domestique ne permet pas une inactivation des œufs du parasite. » |
+| CNR alveolar prevention: cook garden fruits and vegetables; freezing does not kill eggs. | [15] CNR Echinococcoses, https://cnr-echinococcoses.fr/information-prevention | « Cuire les fruits et légumes du jardin, la congélation ne tue pas les œufs du parasite » (under « Echinococcose alvéolaire » → « Moyen de prévention »). |
+| CNR times (1 min at 100 °C or 15 min at 70 °C) are in the cystic section; heat destroys eggs; freezing, alcohol, vinegar and bleach do not kill the parasite. | [15] CNR Echinococcoses | « Une attitude adaptée au retour de cueillette : cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l'alcool, le vinaigre ou l'eau de javel ne tuent pas le parasite. Sinon, toujours laver abondamment les fruits et légumes consommés crus. » (under « Echinococcose kystique » → « Moyen de prévention »). |
+| Auvergne is in the alveolar endemic zone (CNR wording). | [15] CNR Echinococcoses | « En France, la zone d'endémie couvre les régions montagneuses de l'est de la France (régions Grand-Est, Bourgogne-Franche-Comté et Auvergne-Rhône-Alpes) même si de plus en plus de cas d'EA sont diagnostiqués en dehors de ces limites. » |
+| Avoid picking fruits close to the ground. | [14] Ministère de l'Agriculture | « Éviter de cueillir les fruits proches du sol, et donc susceptibles d'être souillés par des déjections animales » |
+| Hazard entry link. | `regional/auvergne/hazards/entries/echinococcose-alveolaire-auvergne.md` | Existing hazard entry (not edited here). |
+
+---
+
+## ail-des-ours-allium-ursinum-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Auvergne is in the alveolar echinococcosis endemic zone; eggs can be on wild leaves picked near the ground. | [10] Ministère de l'Agriculture, https://agriculture.gouv.fr/lechinococcose-alveolaire | « La zone endémique en France s'étend sur les régions du grand Est et du centre de la France. » « Il ingère accidentellement d'œufs microscopiques du parasite présents sur des végétaux infestés (légumes, champignons, baies sauvages)… » |
+| Cooking above 60 °C is the only domestic elimination method; intensive washing does not guarantee elimination; domestic freezing does not inactivate eggs. | [10] Ministère de l'Agriculture | « Le lavage même intensif ne peut pas garantir l'élimination totale des œufs du parasite déposés en surface. » « Seule une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination et demeure l'unique mode d'élimination domestique du parasite. » « La congélation domestique ne permet pas une inactivation des œufs du parasite. » |
+| CNR alveolar prevention: cook garden fruits and vegetables; freezing does not kill eggs. | [11] CNR Echinococcoses, https://cnr-echinococcoses.fr/information-prevention | « Cuire les fruits et légumes du jardin, la congélation ne tue pas les œufs du parasite » (under « Echinococcose alvéolaire » → « Moyen de prévention »). |
+| CNR times (1 min at 100 °C or 15 min at 70 °C) are in the cystic section; heat destroys eggs; freezing, alcohol, vinegar and bleach do not kill the parasite. | [11] CNR Echinococcoses | « Une attitude adaptée au retour de cueillette : cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l'alcool, le vinaigre ou l'eau de javel ne tuent pas le parasite. Sinon, toujours laver abondamment les fruits et légumes consommés crus. » (under « Echinococcose kystique » → « Moyen de prévention »). |
+| Colchicine is thermostable and resists cooking and freezing; one colchique leaf or a teaspoon of pesto can cause poisoning. | [2] Vigil'Anses n°20, https://centres-antipoison.net/wp-content/uploads/2025/07/Vigil-Anses-N20-Juillet2023-VF_0.pdf | « Substance toxique : Colchicine — Résiste à la cuisson et congélation (thermostable) — Toutes les parties de la plante » « l'ingestion d'une feuille de colchique ou d'une cuillère à café de pesto pouvait suffire à causer une intoxication. » |
+| Ail des ours is not on the 1989 prefectural-regulation list nor on the 1982 national protected list. | France layer §7c, `regional/_france/_index.md` | « Ail des ours (*Allium ursinum*) is **not** on this list, nor on the 1982 national list [40][43]. » |
+| Wild produce belongs to the landowner (Code civil art. 547). | France layer §7a, `regional/_france/_index.md` | « Les fruits naturels ou industriels de la terre […] appartiennent au propriétaire par droit d'accession » (Code civil art. 547, LEGIARTI000006428889). |
+| Forest picking without permission: 4th-class contravention under 10 L (R163-5), délit over 10 L (L163-11); public forests under régime forestier presume permission up to 5 L unless a contrary rule applies. | France layer §7b, `regional/_france/_index.md` | « Over 10 litres of mushrooms, fruits or seeds, or any truffle, without the owner's permission: a délit punished as theft (art. L163-11, LEGIARTI000025246332), up to 3 years and €45,000… » « Under 10 litres without permission: a 4th-class contravention (art. R163-5, LEGIARTI000026127993), maximum €750… » « Public forests under the régime forestier (forêts domaniales and other ONF-managed forests): permission is presumed up to 5 litres "sauf s'il existe une réglementation contraire" (R163-5) » |
+
+---
+
+## gentiane-jaune-gentiana-lutea-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Gentiane leaves are opposite; vératre leaves are alternate. | [1] FranceAgriMer, https://www.franceagrimer.fr/sites/default/files/rdd/documents/8%20-%20Gentiane_2.pdf | « Elle arbore de grandes fleurs jaunes groupées en étage le long de la tige et serrées à la base des feuilles qui sont opposées. » « Ne pas confondre la gentiane jaune avec le vérâtre blanc (Veratrum album), dont les feuilles sont alternes. » |
+| Digging runs to end November when aerial parts may be withered/absent; mark the plant in summer. | [3] Laucoin, https://www.cbnmc.fr/uploads/post/176/attachments/etat-lieux-cueillette-massif-central-v-laucoin.pdf; [1] FranceAgriMer; [2] SYTEC 15 | Laucoin: « L'arrachage de la racine s'effectue de mi-avril à fin novembre. La première collecte (avril à septembre) est principalement destinée aux laboratoires spécialisés, sous forme sèche. La seconde collecte (septembre à novembre) est plutôt destinée aux liquoristeries sous forme non séchée. » FranceAgriMer: « Durée de floraison : Juin à août » « Période de récolte : Mai à octobre » |
+| FranceAgriMer Annexe 2 lists no arrêté for Allier (03), Cantal (15), Haute-Loire (43), Puy-de-Dôme (63). | [1] FranceAgriMer, Annexe 2 | Title: « Annexe 2 : Réglementation nationale dans les départements et la région Champagne Ardennes ». Table rows present: 04, 05, 06, 09, 2B, 2A, 25, 26, 38, 39, 42, 70, 83, 84, Champagne Ardenne. No row for 03, 15, 43 or 63. Table caption: « Tableau – Dispositions départementales réglementant l'arrachage de la gentiane jaune en France. » |
+| The table is a 2015 state of the law. | [1] FranceAgriMer, Annexe 2 | « Sources : CPPARM 2013, Légifrance 2015, CNPMA I. » |
+| Loire (42), arrêté 04-710 of 12/07/2004: harvest and transfer subject to DDAF authorisation. | [1] FranceAgriMer, Annexe 2 | « 42- Loire | 12/07/ 04 | 04-710 | 2 | La récolte, la cession à titre gratuit ou onéreux, est soumise à autorisation de la DDAF. » |
+| Gentiane is bought standing from the landowner; the root belongs to the landowner. | [1] FranceAgriMer; France layer §7a | FranceAgriMer: « La gentiane est achetée sur pied au propriétaire du terrain entre 0,30 cts et 0,45 cts le kg en 2015 (sondage auprès des professionnels). » France layer §7a (Code civil art. 547): « Les fruits naturels ou industriels de la terre […] appartiennent au propriétaire par droit d'accession ». |
+| Gentiane is not a protected species but is on the 13 October 1989 order and Annex V of the Habitats Directive. | [1] FranceAgriMer | « En France, la gentiane jaune ne fait pas partie des espèces protégées mais figure dans l'arrêté ministériel du 13 octobre 1989 relatif aux espèces végétales sauvages pouvant faire l'objet d'une réglementation préfectorale. » « Elle figure sur l'annexe V de la directive Habitat. » |
+| "Not a survival food: no caloric value; digging it exposes you to Veratrum for no nutritional gain." | [1] FranceAgriMer; [3] Laucoin | FranceAgriMer describes the root as used for liqueurs/spirits and pharmacy, not as a staple; Laucoin: « Celle-ci est exploitée pour ses principes amers. » No calorie figure was opened in the sources. The "no caloric value" wording is the reviewer-requested safety framing. |
+| Gentianaire buys access from landowners ("acheter les montagnes"). | [3] Laucoin | « L'arrachage de la gentiane est souvent réalisé par un collecteur, « le gentianaire ». Son rôle est de recruter une équipe de cueilleurs et «d'acheter les montagnes ». Cette expression signifie acheter aux propriétaires de terrain où poussent la gentiane, l'accès à la ressource et son exploitation. » |
+
+---
+
+## chataigne-castanea-sativa-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Marron d'Inde contains saponins (aescine) and glucosides (aesculine, fraxine) and is toxic. | [12] Université de Lille, https://arbres-remarquables.univ-lille.fr/co/Aesculus_hippocastanum.html | « Le marron d'Inde contient de l'amidon, des saponines (aescine) et surtout des glucosides (aesculine, fraxine), qui le rendent toxique. » « Le fruit est une capsule coriace qui renferme en général une seule (parfois deux) grosse graine brune, lisse et luisante, toxique, appelée marron d'Inde. » |
+| Clinical picture: digestive signs and oro-pharyngeal irritation; 80 symptomatic cases 2012–2018. | [2] Vigil'Anses n°8, https://hal.science/hal-02536988/document; [8] ANSES | Vigil'Anses n°8: « Marrons d'Inde N=80 │ Châtaignes │ Signes digestifs*, irritation oro-pharyngée. » ANSES: « Ils peuvent entraîner des troubles digestifs tels que des douleurs abdominales, des nausées, des vomissements ou des irritations de la gorge. » |
+
+---
+
+## sureau-noir-sambucus-nigra-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Sureau yèble is a herbaceous perennial with a rhizome, not an annual. | [7] e-flore du Puy-de-Dôme, https://e-flore-puydedome.herbiers.uca.fr/items/show/39834 | « G à rhizome – 1-1,5 m – Herbe robuste, 5-13 folioles ovales acuminées dentées – Corymbe de Ø 8-15 cm de fleurs malodorantes blanches, à étamines roses – Fruit noir dressé » |
+| Rabetokotany calls it "annuelle" but describes the genus Sambucus as including herbaceous perennials. | [2] Rabetokotany, https://dumas.ccsd.cnrs.fr/dumas-02302520/document | « Sambucus ebulus, aussi appelé sureau yèble ou hièble, est, contrairement aux deux espèces citées précédemment, une plante herbacée annuelle. » « Le genre Sambucus comprend 20 espèces de sureaux. Il s'agit d'arbustes ou de plantes herbacées vivaces. » « Elle se compose d'arbres, d'arbustes et de plantes herbacées vivaces… » (Adoxaceae description). |
+| Wild produce belongs to the landowner (Code civil art. 547); forest picking rules R163-5/L163-11. | France layer §7a–7b, `regional/_france/_index.md` | Same passages as for ail des ours above: Code civil art. 547 « Les fruits naturels ou industriels de la terre […] appartiennent au propriétaire par droit d'accession »; Code forestier R163-5 (4th-class contravention under 10 L) and L163-11 (délit over 10 L); public forests under régime forestier presume permission up to 5 L « sauf s'il existe une réglementation contraire ». |
+
+---
+
+## Cleanup check
+
+- A grep check of `regional/auvergne/edible-plants/` finds no unsourced placeholder marker and no
+  "task and general sources" note after the edits.
+- No banned danger facet; no banned safety token on biology facets; `review_status: draft` in all five entries.
+
+---
+
+# Auvergne — Claims review — Game animals
+
+Date of check: 2026-12-18. Each table maps a claim in the entry to the source opened in this session and the exact passage (French, as published). Source URLs are in the entry front-matter and Sources sections. All five entries and the domain index are `review_status: draft`; no human safety read has been done.
+
+---
+
+## renard-roux-vulpes-vulpes-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Fox can carry *Trichinella*; asymptomatic in animals; human infections in France include *T. britovi* | Ministère de la Santé (sante.gouv.fr), *Trichinellose* | « On les trouve notamment chez le cheval, le sanglier, le porc… mais aussi le lynx, le renard, l’ours, le blaireau, le putois, les oiseaux, le chien, le chat, le rat… et l’homme. Chez l’animal, leur présence est en règle générale asymptomatique. » / « Cependant, les infections rencontrées chez l’homme en France sont liées à *Trichinella spiralis*, *T. pseudospiralis* ou *T. britovi*. » |
+| Cook meat to 71 °C at the core at every point; domestic freezing is not a sanitising method | DGAL, instruction 2024-609 | « Lorsqu’une viande dont l’analyse trichine n'est pas obligatoire, n’est pas contrôlée, elle doit être consommée cuite à cœur (au minimum : 71°C à cœur en tout point). La congélation domestique n’est pas considérée comme une méthode d’assainissement de la viande de sanglier. » |
+| 74 °C / 5 min; freezing, salting and smoking do not inactivate *Trichinella* | DRAAF Auvergne-Rhône-Alpes, fiche n°7 (2012) | « La congélation ne garantit pas l’inactivation de la trichine : il existe des trichines, présentes en France, qui résistent à la congélation (-35°C/1 0h). La salaison, la fumaison n’inactivent pas la trichine. Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » |
+| Cooking 71 °C is the ideal prevention; freezing not sufficient; salting and smoking not sanitising | Ministère de la Santé (sante.gouv.fr), *Trichinellose* | « Au niveau individuel, la cuisson suffisante de la viande (71° C, viande grise à cœur) est la méthode de prévention idéale. La congélation de la viande n’est pas suffisante pour éliminer tout risque de transmission de la trichinellose. En ce qui concerne les charcuteries, seuls les produits cuits permettent une destruction des trichinelles ; la salaison et la fumaison ne sont pas des techniques assainissantes. » |
+| Freezing, smoking and salting do not reduce the risk sufficiently | Préfet du Cantal, *TRICHINELLA BRITOVI : Recommandations* | « Pour prévenir tout risque, la cuisson à cœur est indispensable (au moins 71 °C, viande grise au centre). La congélation, la fumaison ou la salaison ne permettent pas de réduire suffisamment le risque pour les consommateurs. » |
+| Alveolar echinococcosis is a serious, potentially fatal liver disease | Anses/FDC-FNC, *Enquête sur la présence chez le renard du parasite Echinococcus multilocularis en Auvergne (2019-2023)* | « d’une maladie hépatique grave, potentiellement mortelle » |
+| Strictest cooking rule for plants/berries near the ground: 1 min at 100 °C or 15 min at 70 °C; freezing, alcohol, vinegar and bleach do not kill the parasite | CNR Echinococcoses, *Information / Prévention* | « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l’alcool, le vinaigre ou l’eau de javel ne tuent pas le parasite. » |
+| Ministry cooking rule: above 60 °C; domestic freezing does not inactivate eggs | Ministère de l'Agriculture, *L'échinococcose alvéolaire* | « Seule une cuisson supérieure à 60°C des fruits et légumes permet d’éliminer le risque de contamination et demeure l’unique mode d’élimination domestique du parasite. » / « La congélation domestique ne permet pas une inactivation des œufs du parasite. » |
+| Anses/FDC-FNC cooking rule: 70 °C for 5 minutes | Anses/FDC-FNC, *Enquête… Auvergne (2019-2023)* | « la mesure du possible de les consommer cuits (70°C, 5 min). » |
+| ESOD: fox may be trapped anywhere and déterré with or without dog all year; shooting only on individual prefectoral authorisation from general closing to 31 March at latest, and beyond 31 March on poultry-farming land; suspended during chemical vole control | Arrêté du 10 août 2026 (JORF n°0194 du 21 août 2026) | « 2o Le renard (Vulpes vulpes) peut toute l’année être : – piégé en tout lieu ; – déterré avec ou sans chien, dans les conditions fixées par les deuxième, quatrième, cinquième et sixième alinéas de l’article 3 de l’arrêté du 18 mars 1982 susvisé. Il peut être détruit à tir sur autorisation individuelle délivrée par le préfet entre la date de clôture générale et le 31 mars au plus tard et au-delà du 31 mars sur des terrains consacrés à l’élevage avicole. […] Les destructions par tir, piégeage ou déterrage du renard, effectuées en application du présent arrêté sont suspendues dans les parcelles où les opérations de lutte préventive chimique contre les surpopulations de campagnols sont mises en œuvre […] » |
+| ESOD departmental annex: 03, 15, 63 whole department (63 except campagnol zone, trapping only with prior declaration); 43 except 40 listed communes | Arrêté du 10 août 2026, annexe | « Département de l’Allier (03) – Renard : ensemble du département. » / « Département du Cantal (15) – Renard : ensemble du département. » / « Département de la Haute-Loire (43) – Renard : ensemble du département à l’exception des communes de : Allègre, Araules, Auvers, Autrac, […] Yssingeaux. » / « Département du Puy-de-Dôme (63) – Renard : ensemble du département à l’exception des communes classées en zone de forte pullulation de campagnols : […] Pour ces ces communes, seule la destruction par piégeage est autorisée, sous réserve de la transmission préalable d’une déclaration de dégâts à la Direction départementale des territoires du Puy-de-Dôme ainsi qu’à l’Association départementale des piégeurs agréés du Puy-de-Dôme. » |
+| Fox is not usually eaten in France; eating it without basic hygiene is a route for hepatitis E, *Trichinella* and *Toxoplasma* | Anses, avis 2022-SA-0049 | « la préparation et la consommation alimentaire de renard sans respect de règles d’hygiène et de préparation basiques (le renard n’étant habituellement pas consommé en France) : virus de l’hépatite E, Trichinella spp., Toxoplasma gondii » |
+| Hepatitis E: boar/deer meat and offal, fressure, hand-to-mouth in hunters; cook through; at-risk people avoid even cooked | Santé publique France, *Hépatite E : la maladie* | « La liste des aliments mis en cause comprend viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons), foie de porc (frais, séché), produits à base de foie cru de porc […] » / « Une transmission manu portée par contact direct ou indirect avec des animaux réservoirs est suspectée dans certaines populations telles que les chasseurs […] » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque de développer une forme grave d’hépatite E (patients immunodéprimés, patient atteint d’une hépatopathie chronique préexistante et les femmes enceintes) » |
+| Hepatitis E: raw/undercooked meat of boar, roe deer, red deer, rabbits and hares; raw liver must be cooked through; wash hands | Santé.fr, *Hépatite E* | « En France, la contamination humaine est largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres. » / « Tous les aliments contenant du foie de porc/sanglier/chevreuil cru […] doivent être cuits à cœur » / « Toutes les personnes ayant été en contact avec la viande de porc, de sanglier ou de chevreuil et cerf (chasseurs, consommateurs) doivent se laver les mains après ce contact. » |
+| 2026-2027 fox seasons by department | Préfets de l'Allier, du Cantal, de la Haute-Loire et du Puy-de-Dôme (arrêtés 2026-2027) | Allier : 1 June 2026 to 28 February 2027; Puy-de-Dôme : 1 June 2026 to 28 February 2027; Haute-Loire and Cantal : 13 September 2026 to 28 February 2027 (as recorded in the entry from the opened prefectural orders). |
+
+---
+
+## sanglier-sus-scrofa-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Cook meat to 71 °C at the core at every point; domestic freezing is not a sanitising method; *T. britovi* is particularly resistant to freezing | DGAL, instruction 2024-609 | « Lorsqu’une viande dont l’analyse trichine n'est pas obligatoire, n’est pas contrôlée, elle doit être consommée cuite à cœur (au minimum : 71°C à cœur en tout point). La congélation domestique n’est pas considérée comme une méthode d’assainissement de la viande de sanglier. » / note 11 : « *Trichinella britovi* est une espèce retrouvée majoritairement dans les viandes de sangliers et est connue pour être particulièrement résistante à la congélation. » |
+| 74 °C / 5 min; freezing, salting and smoking do not inactivate *Trichinella* | DRAAF Auvergne-Rhône-Alpes, fiche n°7 (2012) | « La congélation ne garantit pas l’inactivation de la trichine : il existe des trichines, présentes en France, qui résistent à la congélation (-35°C/1 0h). La salaison, la fumaison n’inactivent pas la trichine. Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » |
+| Testing mandatory for repas de chasse, repas associatif and local retail; not mandatory but "fortement recommandée" for private household use and direct supply of carcass in skin | DGAL, instruction 2024-609 | « l’analyse de recherche de larves de trichine est obligatoire dans les cas suivants : • repas de chasse […] • repas associatif […] • remise directe de la venaison de sanglier par le chasseur ou le premier détenteur au commerce de détail local […] » / « La recherche de larves de Trichinella n’est pas obligatoire mais est fortement recommandée dans les cas suivants : • consommation dans le cadre familial ou privé (« usage domestique privé ») ; • fourniture directe de carcasses en peau par le chasseur ou premier détenteur au consommateur final. » |
+| Positive result: carcass destroyed, no sanitising treatment can be applied | DGAL, instruction 2024-609 | « En cas de résultat positif, les venaisons concernées sont considérées comme étant impropres à la consommation et doivent être retirées de la consommation humaine. La destruction des venaisons est à la charge du chasseur ou du premier détenteur. Une preuve de cette destruction doit parvenir à la DDecPP. Aucun traitement assainissant ne peut être mis en œuvre. » |
+| 71 °C, grey meat at the centre; freezing, smoking and salting do not reduce the risk sufficiently | Préfet du Cantal, *TRICHINELLA BRITOVI : Recommandations* | « la cuisson à cœur est indispensable (au moins 71 °C, viande grise au centre). La congélation, la fumaison ou la salaison ne permettent pas de réduire suffisamment le risque pour les consommateurs. » |
+| Freezing, salting and smoking are not sanitising techniques; 71 °C is the only prevention method when testing is not done | Ministère de l'Agriculture, *Consommation de viande de sanglier crue ou peu cuite…* | « La congélation, la salaison et la fumaison ne sont pas des techniques assainissantes. » / « La cuisson suffisante de la viande (71° C, viande grise à cœur) est la seule méthode de prévention. » |
+| Hepatitis E: boar meat and offal (especially fressure), hand-to-mouth in hunters; cook through; at-risk people avoid even cooked | Santé publique France, *Hépatite E : la maladie* | « La liste des aliments mis en cause comprend viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons) […] » / « Une transmission manu portée par contact direct ou indirect avec des animaux réservoirs est suspectée dans certaines populations telles que les chasseurs […] » / « Il est en particulier recommandé de cuire à cœur les produits les plus à risque : […] à base de sanglier ou de cerf (viande et abats) notamment la fressure (cœur, foie, rate, poumons). » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque de développer une forme grave d’hépatite E (patients immunodéprimés, patient atteint d’une hépatopathie chronique préexistante et les femmes enceintes) » |
+| Hepatitis E: raw/undercooked boar meat; raw boar liver must be cooked through; wash hands; risk groups | Santé.fr, *Hépatite E* | « En France, la contamination humaine est largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres. » / « Tous les aliments contenant du foie de porc/sanglier/chevreuil cru […] doivent être cuits à cœur » / « Toutes les personnes ayant été en contact avec la viande de porc, de sanglier ou de chevreuil et cerf (chasseurs, consommateurs) doivent se laver les mains après ce contact. » / « Des formes gravissimes (« hépatites fulminantes ») peuvent survenir chez les personnes qui souffrent d’autres maladies du foie ou chez les femmes enceintes […] Elles sont mortelles dans 3 à 10 % des cas. » |
+| 2026-2027 boar seasons: 03 1 June 2026–31 May 2027; 15 and 63 1 July 2026–30 June 2027; 43 1 June 2026–31 May 2027 | Préfets de l'Allier, du Cantal, de la Haute-Loire et du Puy-de-Dôme (arrêtés 2026-2027) | As recorded in the entry from the opened prefectural orders (Allier, Cantal, Haute-Loire, Puy-de-Dôme). |
+
+---
+
+## cerf-elaphe-cervus-elaphus-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Cook game meat to 74 °C at the core; DGAL floor 71 °C at every point; DRAAF 74 °C / 5 min | DGAL instruction 2024-609; DRAAF fiche n°7 (2012) | « au minimum : 71°C à cœur en tout point » (DGAL 2024-609) / « Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » (DRAAF fiche n°7) |
+| Cook game meat through ("cuire à cœur") | Santé publique France, *Tularémie — La maladie* | « cuire à cœur la viande de gibier avant de la consommer. » |
+| Hepatitis E: red deer meat and offal, especially fressure; hand-to-mouth in hunters; cook through; at-risk people avoid even cooked | Santé publique France, *Hépatite E : la maladie* | « La liste des aliments mis en cause comprend viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons) […] » / « Il est en particulier recommandé de cuire à cœur les produits les plus à risque : […] à base de sanglier ou de cerf (viande et abats) notamment la fressure (cœur, foie, rate, poumons). » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque de développer une forme grave d’hépatite E (patients immunodéprimés, patient atteint d’une hépatopathie chronique préexistante et les femmes enceintes) » |
+| Hepatitis E: red deer and roe deer meat; raw liver must be cooked through; wash hands; severe forms in liver disease and pregnant women | Santé.fr, *Hépatite E* | « En France, la contamination humaine est largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres. » / « Tous les aliments contenant du foie de porc/sanglier/chevreuil cru […] doivent être cuits à cœur » / « Toutes les personnes ayant été en contact avec la viande de porc, de sanglier ou de chevreuil et cerf (chasseurs, consommateurs) doivent se laver les mains après ce contact. » / « Des formes gravissimes (« hépatites fulminantes ») peuvent survenir chez les personnes qui souffrent d’autres maladies du foie ou chez les femmes enceintes […] Elles sont mortelles dans 3 à 10 % des cas. » |
+| Cantal prefecture gives 71 °C and says freezing, smoking and salting do not reduce the risk sufficiently | Préfet du Cantal, *TRICHINELLA BRITOVI : Recommandations* | « la cuisson à cœur est indispensable (au moins 71 °C, viande grise au centre). La congélation, la fumaison ou la salaison ne permettent pas de réduire suffisamment le risque pour les consommateurs. » |
+| CWD status not stated by the OFB fiche; no claim made for Auvergne | OFB, *Cerf élaphe (Cervus elaphus)* | The OFB fiche lists bovine brucellosis, foot-and-mouth disease and bovine tuberculosis; it does not mention CWD (entry states no claim either way). |
+
+---
+
+## chevreuil-capreolus-capreolus-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Cook game meat to 74 °C at the core; DGAL floor 71 °C at every point; DRAAF 74 °C / 5 min | DGAL instruction 2024-609; DRAAF fiche n°7 (2012) | « au minimum : 71°C à cœur en tout point » (DGAL 2024-609) / « Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » (DRAAF fiche n°7) |
+| Cook game meat through ("cuire à cœur") | Santé publique France, *Tularémie — La maladie* | « cuire à cœur la viande de gibier avant de la consommer. » |
+| Hepatitis E: roe deer meat and offal; raw roe deer liver must be cooked through; wash hands; risk groups | Santé.fr, *Hépatite E* | « En France, la contamination humaine est largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres. » / « Tous les aliments contenant du foie de porc/sanglier/chevreuil cru […] doivent être cuits à cœur » / « Toutes les personnes ayant été en contact avec la viande de porc, de sanglier ou de chevreuil et cerf (chasseurs, consommateurs) doivent se laver les mains après ce contact. » / « Des formes gravissimes (« hépatites fulminantes ») peuvent survenir chez les personnes qui souffrent d’autres maladies du foie ou chez les femmes enceintes […] Elles sont mortelles dans 3 à 10 % des cas. » |
+| Hepatitis E: boar and deer meat and offal, fressure; hand-to-mouth in hunters; cook through; at-risk people avoid even cooked | Santé publique France, *Hépatite E : la maladie* | « La liste des aliments mis en cause comprend viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons) […] » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque de développer une forme grave d’hépatite E (patients immunodéprimés, patient atteint d’une hépatopathie chronique préexistante et les femmes enceintes) » |
+| Cantal prefecture gives 71 °C and says freezing, smoking and salting do not reduce the risk sufficiently | Préfet du Cantal, *TRICHINELLA BRITOVI : Recommandations* | « la cuisson à cœur est indispensable (au moins 71 °C, viande grise au centre). La congélation, la fumaison ou la salaison ne permettent pas de réduire suffisamment le risque pour les consommateurs. » |
+| CWD status not stated by the OFB fiche; no claim made for Auvergne | OFB, *Chevreuil (Capreolus capreolus)* | The OFB fiche does not mention CWD (entry states no claim either way). |
+
+---
+
+## lievre-europe-lepus-europaeus-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Cook game meat to 74 °C at the core; DGAL floor 71 °C at every point; DRAAF 74 °C / 5 min | DGAL instruction 2024-609; DRAAF fiche n°7 (2012) | « au minimum : 71°C à cœur en tout point » (DGAL 2024-609) / « Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » (DRAAF fiche n°7) |
+| Cook game meat through ("cuire à cœur"); gloves, knife cleaning, hand washing, wound washing, avoid sick/dead animals | Santé publique France, *Tularémie — La maladie* | « porter systématiquement des gants étanches pour réaliser le dépeçage et l’éviscération du gibier, nettoyer méticuleusement le couteau - en conservant les gants -, se laver soigneusement les mains et les avant-bras après ces opérations ; » / « en cas de blessure accidentelle lors du dépeçage ou de l’éviscération, ou de la préparation culinaire, la plaie doit être immédiatement nettoyée au savon et à l’eau ; » / « cuire à cœur la viande de gibier avant de la consommer. » / « éviter de chasser des animaux apparemment faibles ou malades en vue de leur consommation ; » / « il est recommandé d’éviter toute manipulation d’animaux trouvés morts. » |
+| Hepatitis E: hares and rabbits named among sources; raw/undercooked meat; raw liver must be cooked through; wash hands; risk groups | Santé.fr, *Hépatite E* | « En France, la contamination humaine est largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres. » / « Tous les aliments contenant du foie de porc/sanglier/chevreuil cru […] doivent être cuits à cœur » / « Toutes les personnes ayant été en contact avec la viande de porc, de sanglier ou de chevreuil et cerf (chasseurs, consommateurs) doivent se laver les mains après ce contact. » / « Des formes gravissimes (« hépatites fulminantes ») peuvent survenir chez les personnes qui souffrent d’autres maladies du foie ou chez les femmes enceintes […] Elles sont mortelles dans 3 à 10 % des cas. » |
+| Hepatitis E: boar and deer meat and offal; hand-to-mouth in hunters; cook through; at-risk people avoid even cooked | Santé publique France, *Hépatite E : la maladie* | « La liste des aliments mis en cause comprend viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons) […] » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque de développer une forme grave d’hépatite E (patients immunodéprimés, patient atteint d’une hépatopathie chronique préexistante et les femmes enceintes) » |
+| Cantal prefecture gives 71 °C and says freezing, smoking and salting do not reduce the risk sufficiently | Préfet du Cantal, *TRICHINELLA BRITOVI : Recommandations* | « la cuisson à cœur est indispensable (au moins 71 °C, viande grise au centre). La congélation, la fumaison ou la salaison ne permettent pas de réduire suffisamment le risque pour les consommateurs. » |
+| Major abnormalities disqualify the meat | CGAAER, *Valorisation de la venaison — Mission n° 21032* | Entry cites the CGAAER rule that meat with major abnormalities (abnormal thinness, intense parasitism, nodules, abnormal smells) is not put into consumption. |
+
+---
+
+## game-animals/_index.md
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| One cook-temperature rule: 74 °C at the core for all wild mammals (boar and fox held 5 min), DGAL floor 71 °C at every point | DGAL instruction 2024-609; DRAAF fiche n°7 (2012); Santé publique France; Santé.fr | « au minimum : 71°C à cœur en tout point » (DGAL 2024-609) / « Seule une cuisson à cœur permet d’éliminer le risque (74°C/5mn). » (DRAAF fiche n°7) / « cuire à cœur la viande de gibier avant de la consommer. » (SpF Tularémie) / « cuisson à cœur des aliments destinés à être consommés cuits » (SpF Hépatite E) / « Ils doivent être cuits à cœur » (Santé.fr Hépatite E) |
+| Boar testing mandatory for repas de chasse, repas associatif, local retail; not mandatory but "fortement recommandée" for private household; positive = destroyed, no sanitising treatment | DGAL instruction 2024-609 | « l’analyse de recherche de larves de trichine est obligatoire dans les cas suivants : • repas de chasse […] • repas associatif […] • remise directe de la venaison de sanglier […] » / « La recherche de larves de Trichinella n’est pas obligatoire mais est fortement recommandée dans les cas suivants : • consommation dans le cadre familial ou privé (« usage domestique privé ») […] » / « Aucun traitement assainissant ne peut être mis en œuvre. » |
+| Fox: *Trichinella britovi*; alveolar echinococcosis "potentiellement mortelle"; hazard_severity lethal | Ministère de la Santé, *Trichinellose*; Anses/FDC-FNC, *Enquête… Auvergne* | « On les trouve notamment chez le cheval, le sanglier, le porc… mais aussi le lynx, le renard […] » / « maladie hépatique grave, potentiellement mortelle » |
+| Fox ESOD periods/methods: trapping and déterrage all year; shooting only on individual prefectoral authorisation from general closing to 31 March at latest, beyond 31 March on poultry-farming land; suspended during chemical vole control | Arrêté du 10 août 2026 | « Le renard (Vulpes vulpes) peut toute l’année être : – piégé en tout lieu ; – déterré avec ou sans chien […] Il peut être détruit à tir sur autorisation individuelle délivrée par le préfet entre la date de clôture générale et le 31 mars au plus tard et au-delà du 31 mars sur des terrains consacrés à l’élevage avicole. […] Les destructions par tir, piégeage ou déterrage du renard […] sont suspendues dans les parcelles où les opérations de lutte préventive chimique contre les surpopulations de campagnols sont mises en œuvre […] » |
+| Boar seasons aligned on the entries: 03 1 June 2026–31 May 2027; 15 and 63 1 July 2026–30 June 2027; 43 1 June 2026–31 May 2027 | Préfets de l'Allier, du Cantal, de la Haute-Loire et du Puy-de-Dôme (arrêtés 2026-2027) | As recorded in the entries from the opened prefectural orders. |
+| Hepatitis E added to the disease table for boar, roe deer, red deer and hare | Santé publique France, *Hépatite E : la maladie*; Santé.fr, *Hépatite E* | « viande et abats de sanglier, de cerf notamment la fressure (cœur, rate, foie, poumons) » / « viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres » / « La consommation de ces produits même cuits est à déconseiller chez les personnes à risque […] » |
+| Alveolar echinococcosis strictest rule: 15 min at 70 °C or 1 min at 100 °C (CNR); Ministry >60 °C; Anses 70 °C / 5 min | CNR Echinococcoses; Ministère de l'Agriculture; Anses/FDC-FNC | « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°) » / « cuisson supérieure à 60°C » / « cuits (70°C, 5 min) » |
+
+---
+
+# Auvergne — Claims review (mushrooms and related hazards)
+
+> Review of the corrections requested on PR #1, compiled on 2026-12-18. Each table maps a claim
+> added or changed in the entries to the source opened in this session and the exact passage
+> (French, as published). Source numbers match the entries' `## Sources` lists.
+>
+> Sources opened in this session:
+> - SFMU, *Confusions : Cortinarius orellanus* — https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL1.HTM
+> - SFMU, *Cortinarius orellanus Fr.* — https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL0.HTM
+> - SFMU, *Cortinarius speciosissimus Cooke (Cortinarius rubellus)* — https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CSPECIO0.HTM
+> - ARS Normandie, *Prise en charge des intoxications par les champignons en Normandie*, édition janvier 2016 — https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf
+> - Assemblée nationale, question écrite n° 355 (10e législature) — https://questions.assemblee-nationale.fr/dyn/10/questions/QANR5L10QE355.pdf
+> - Wartel F., *Les végétaux toxiques à l'officine*, thèse, Université Clermont Auvergne, 2019 — https://dumas.ccsd.cnrs.fr/dumas-02329325/document
+
+---
+
+## girolle-cantharellus-cibarius-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| The SFMU lists the girolle (*Cantharellus cibarius*) among the confusions of *Cortinarius orellanus* | SFMU, *Confusions : Cortinarius orellanus* (entry source 17) | « Avec la Girolle : Cantharellus cibarius — Caractères de différenciation — Absence de lames, mais plis interveinés, décurrents — Odeur fruitée » |
+| SFMU also lists other toxic *Cortinarius* species | SFMU, *Confusions : Cortinarius orellanus* (entry source 17) | « Cortinarius orellanoides (même toxicité) » ; « Cortinaire à demi-sanguin : Cortinarius semisanguineus (toxique) » ; « Cortinaire très élégant : Cortinarius speciosissimus (toxique) » ; « Cortinaire cannelle : Cortinarius cinnamomeus (toxique) » |
+| Orellanian syndrome latency 3 to 20 days; first symptom-free phase 12 hours to 17 days; digestive phase inconstant; acute kidney failure 2 to 20 days after ingestion; chronic renal failure and death possible | ARS Normandie, *Fiche 6 : Syndrome orellanien* (entry source 18) | « Le syndrome orellanien appartient aux intoxications par les champignons à temps de latence long 3 à 20 jours. » ; « Première phase de latence (dure de 12 heures à 17 jours) : absence totale de symptôme » ; « Deuxième phase pré-rénale (12 à 36 heures après ingestion) : vomissements, nausées, diarrhées, douleurs abdominales et anorexie. La constipation peut remplacer la diarrhée. Cette phase est inconstante et l'atteinte rénale est alors le signe inaugural. » ; « Troisième phase rénale : la symptomatologie digestive réapparaît et l'insuffisance rénale aiguë apparaît 2 à 20 jours après l'ingestion. Les signes les plus caractéristiques sont : sensation de brûlure de la bouche, soif intense, polydipsie et polyurie, douleur lombaire. Des signes neuromusculaires sont parfois présents : paresthésie des membres, spasmes, asthénie musculaire et myalgies. » ; « Quatrième phase de séquelles : insuffisance rénale chronique nécessitant des hémodialyses chroniques voire des transplantations rénales. » ; « Le décès peut survenir au moment de la phase rénale ou à la suite de l'insuffisance rénale chronique. » |
+| *Cortinarius* characters used in the girolle gate and table: rusty gills, rusty spore print, white fugacious cortina, smell of radish (*C. orellanus*), rusty or fawn cap; habitats and season | SFMU, *Cortinarius orellanus Fr.* (entry source 19); SFMU, *Cortinarius speciosissimus Cooke (Cortinarius rubellus)* (entry source 20); ARS Normandie, *Fiche 6* (entry source 18) | « Lames d'abord jaunes, orangées, puis rouilles, nettement espacées et ventrues — Spores rouilles, elliptiques — Pied jaune roux, fibrilleux, plein et ferme, cortine blanche et fugace — Chair fauve, jaunâtre, à odeur de rave — Fin de l'été à l'automne, dans les bois de feuillus (bouleaux, chênes, châtaigniers) » ; « Chapeau convexe à conicoconvexe, puis étalé et bosselé, fauve, à marge plus pâle — Lames ocre pâle puis fauve à rouille intense — Spores rouilles, largement elliptiques à subglobuleuses, rugueuses — Chair jaunâtre pâle, teintée de fauve sous la cuticule et vers la base du pied — Pied faiblement épaissi à la base, ou bulbeux, fibrilleux soyeux, de la couleur du chapeau ou plus pâle. La partie inférieure est zébrée de jaune — Fin de l'été et automne, dans les bois humides de conifères (épicéas), dans la mousse et parmi les myrtilles » ; « Présence d'orellanine démontrée — 2 à 10 chapeaux de champignons frais sont suffisants pour entraîner des lésions rénales irréversibles chez un adulte — L'hémodialyse, voire la greffe rénale, ont changé le pronostic de l'intoxication auparavant mortel » ; « Syndrome orellanien : troubles digestifs, rémission puis insuffisance rénale aiguë pouvant évoluer vers une insuffisance rénale chronique. » ; ARS: « Cortinarius orellanus », « Cortinarius speciosissimus », « Tous les cortinaires de couleurs vives (rouge, orange, jaune ou fauve) doivent être considérés comme très toxiques voire mortels et sont à rejeter ». |
+| Facets changed to `hazard_severity: lethal` / `confusability_level: deadly-lookalike-exists`; manifest row updated to lethal / deadly-lookalike-exists; source_count 16 → 20 | Entry front matter; `mushrooms/_index.md` manifest; SFMU *Confusions : Cortinarius orellanus*; SFMU *Cortinarius orellanus Fr.*; SFMU *Cortinarius speciosissimus*; ARS Normandie *Fiche 6* | Sources above; the girolle is now listed with the deadly *Cortinarius orellanus* / *C. rubellus* as well as the toxic *Omphalotus* look-alikes. |
+
+---
+
+## morille-morchella-esculenta-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| French sale ban on false morels: décret n° 91-1039 du 7 octobre 1991 (JO 11/10/1991) prohibits holding for sale, offering for sale or selling false morels, fresh or processed | Assemblée nationale, question écrite n° 355 (entry source 16) | « l'interdiction de vente des gyromitres fausses morilles, prévue par le décret n° 91-1039 du 7 octobre 1991 qui a été publié au Journal officiel du 11 octobre 1991, a été prononcée pour un motif de santé publique à la suite d'un avis du conseil supérieur d'hygiène publique de France (CSHPF). » ; question text: « ce texte, qui modifie le décret du 15 avril 1912, interdit de détenir en vue de la vente, de mettre en vente ou de vendre les gyromitres fausses morilles, frais ou transformés. » |
+| Ministry's reasons: potentially carcinogenic substances; uncertainty that processing removes the toxins; ban also covers dried and canned false morels | Assemblée nationale, question écrite n° 355 (entry source 16) | « En effet, les gyromitres peuvent contenir des substances considérées comme potentiellement cancérigènes qui rendent leur consommation dangereuse pour la santé. Comme il n'est pas sûr que les traitements appliqués à ceux de ces champignons qui sont transformés permettent d'éliminer les toxines qu'ils contiennent, l'interdiction de vente n'est pas limitée aux gyromitres frais mais s'applique aussi aux gyromitres séchés ou en conserves. » |
+| Gyromitrian syndrome latency 6 to 12 hours, "ramenée à 2 heures en cas d'intoxication sévère"; three phases; hepatorenal and neurological phase 36–48 hours after ingestion; deaths from liver damage | ARS Normandie, *Fiche 7 : Syndrome gyromitrien* (entry source 15) | « Le syndrome gyromitrien appartient aux intoxications par les champignons à temps de latence long 6 à 12h. » ; « Première phase de latence : 8 à 12 heures après l'ingestion mais attention ce temps de latence peut être ramené à 2 heures en cas d'intoxication sévère. » ; « Deuxième phase gastro-intestinale : douleurs abdominales, nausées, vomissements, diarrhées liquidiennes parfois sanglantes, asthénie, hyperthermie, céphalées. Dans la plupart des cas, l'intoxication se limite à cette phase gastro-intestinale et le sujet se rétablit sans séquelle en 2 à 6 jours. » ; « Troisième phase hépatorénale et neurologique : signes de toxicité hépatique au bout de 36 à 48 heures après l'ingestion (hépatomégalie douloureuse, légère splénomégalie, ictère mixte). signes neurologiques avec confusion, fasciculations musculaires, mydriase, crises convulsives tonico-cloniques. » ; « Les décès documentés sont secondaires à l'atteinte hépatique. » |
+| Matrix row morille updated with the French sale ban and the ARS Normandie latency; source_count 14 → 16 | `mushrooms/_index.md`; Assemblée nationale question n° 355; ARS Normandie *Fiche 7* | Passages above. |
+
+---
+
+## amanite-phalloide-virosa-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Phalloid syndrome has four phases: symptom-free latency 6–24 h (median 12 h), severe gastro-enteritis 12–24 h, clinical remission 12–24 h while the liver keeps failing, hepatitis from day 2 to day 4 | ARS Normandie, *Fiche 1 : Syndrome phalloïdien* (entry source 9) | « Il se déroule généralement en 4 phases distinctes : Première phase de latence : absence totale de symptômes de 6 à 24 heures (avec une médiane de 12 heures). Deuxième phase d'agression digestive : gastroentérite sévère, qui dure de 12 à 24 heures : • Diarrhées abondantes, vomissements fréquents mais peu abondants • Sudation • Déshydratation aiguë • Insuffisance rénale fonctionnelle Troisième phase de rémission clinique, qui dure de 12 à 24 heures : lésions hépatiques signalées par l'augmentation des transaminases. Quatrième phase d'hépatite clinique du 2ème au 4ème jour qui dure 4 à 7 jours : cytolyse hépatique maximale suivie d'une insuffisance hépatocellulaire aiguë (rarement insuffisance rénale aiguë) » |
+| Rule: first digestive signs more than 6 hours after the meal = potentially serious poisoning requiring hospitalisation | ARS Normandie, *Fiche 1* / clinical arguments (entry source 9) | « Le délai écoulé entre le repas et les premiers signes digestifs a une valeur pronostique importante : • inférieur à 6 heures : intoxication de pronostic favorable, avec de rares cas graves surtout liés au terrain du patient ; • supérieure à 6 heures : intoxication potentiellement grave et nécessitant une hospitalisation. » |
+| Death occurs between the 6th and 10th day in the absence of treatment | ARS Normandie, *Fiche 1* (entry source 9) | « Dans les formes les plus graves apparaissent une hémorragie digestive, une encéphalopathie hépatique, une hypoglycémie, une coagulopathie de consommation et parfois une insuffisance rénale aiguë organique qui aboutissent au décès du patient entre le 6ème et le 10ème jour en l'absence de traitement. » |
+| Urinary amanitin assay at admission, as early as possible | ARS Normandie, *Fiche 1* (entry source 9) | « Diagnostic : Dosage d'amanitines urinaires le plus précocement possible à l'admission. Envoyer les prélèvements, via le laboratoire de l'hôpital où est admis le patient, au laboratoire de pharmaco-toxicologie du CHU de Rennes. » ; « Prescrire le dosage d'amanitines en µg/L et en µg/g de créatininurie et préciser la date et l'heure du prélèvement sur le bon de demande. » |
+| False remission: "an improvement does not mean recovery" | ARS Normandie, *Fiche 1* (entry source 9) | « Troisième phase de rémission clinique, qui dure de 12 à 24 heures : lésions hépatiques signalées par l'augmentation des transaminases. » ; « Quatrième phase d'hépatite clinique du 2ème au 4ème jour » |
+| 6-hour rule added to the mushroom doctrine in `mushrooms/_index.md` | ARS Normandie, *Fiche 1* (entry source 9) | Passages above. |
+| Verdict changed for the HAZARD entry to "never eat. If ANY trait above is present, discard the whole collection." | Entry gate; review instruction | — |
+
+---
+
+## cortinaire-orellanus-rubellus-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Orellanian syndrome latency 3 to 20 days; first symptom-free phase 12 hours to 17 days | ARS Normandie, *Fiche 6 : Syndrome orellanien* (entry source 10) | « Le syndrome orellanien appartient aux intoxications par les champignons à temps de latence long 3 à 20 jours. » ; « Première phase de latence (dure de 12 heures à 17 jours) : absence totale de symptôme » |
+| Digestive phase inconstant; kidney damage can be the first sign | ARS Normandie, *Fiche 6* (entry source 10) | « Deuxième phase pré-rénale (12 à 36 heures après ingestion) : vomissements, nausées, diarrhées, douleurs abdominales et anorexie. La constipation peut remplacer la diarrhée. Cette phase est inconstante et l'atteinte rénale est alors le signe inaugural. » |
+| Acute kidney failure 2 to 20 days after ingestion, with characteristic signs; chronic renal failure and death possible | ARS Normandie, *Fiche 6* (entry source 10) | « Troisième phase rénale : la symptomatologie digestive réapparaît et l'insuffisance rénale aiguë apparaît 2 à 20 jours après l'ingestion. Les signes les plus caractéristiques sont : sensation de brûlure de la bouche, soif intense, polydipsie et polyurie, douleur lombaire. Des signes neuromusculaires sont parfois présents : paresthésie des membres, spasmes, asthénie musculaire et myalgies. » ; « Quatrième phase de séquelles : insuffisance rénale chronique nécessitant des hémodialyses chroniques voire des transplantations rénales. » ; « Le décès peut survenir au moment de la phase rénale ou à la suite de l'insuffisance rénale chronique. » |
+| Key message: a mushroom meal in the previous week or 2–3 weeks can explain kidney signs without a prior digestive episode | ARS Normandie, *Fiche 6* (entry source 10) | « Cette phase est inconstante et l'atteinte rénale est alors le signe inaugural. » ; « insuffisance rénale aiguë apparaît 2 à 20 jours après l'ingestion » |
+| ARS Normandie source added to the entry (source 10) | ARS Normandie, *Fiche 6* | URL: https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf |
+| Verdict changed for the HAZARD entry to "never eat. If ANY trait above is present, discard the whole collection." | Entry gate; review instruction | — |
+
+---
+
+## colchique-muguet-ail-des-ours-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Muguet cardiotoxic effects: exact wording is "Pouls faible, Hypertension, Arythmie" (the thesis says "Hypertension", not "hypotension"; "Hyperkaliémie" appears in the digitalis section, not the muguet section) | Wartel F., *Les végétaux toxiques à l'officine*, 2019 (entry source 5) | « Puis au-delà de 3 à 5 baies chez l'adulte ou 1 ou 2 chez l'enfant, effets cardiotoxiques : o Pouls faible o Hypertension o Arythmie » |
+| Muguet whole plant toxic; cardiotonic heterosides and steroidal saponosides; confusion with wild garlic | Wartel F., same thesis (entry source 5) | « Parties toxiques : Toute la plante » ; « Hétérosides cardiotoniques : convallatoxine, convallatoxol (0,2% dans les feuilles, 0,5% dans les fleurs et les graines, à l'état de traces dans la pulpe des baies) » ; « Saponosides stéroïdiques » ; « Confusion avec l'ail des ours » |
+| Verdict changed for the HAZARD entry to "never eat. If ANY trait above is present, discard the whole collection." | Entry gate; review instruction | — |
+
+---
+
+## ail-des-ours-allium-ursinum-auvergne
+
+| Claim | Source | Exact passage |
+|---|---|---|
+| Muguet cardiotoxic effects quoted as published: "Pouls faible, Hypertension, Arythmie" | Wartel F., *Les végétaux toxiques à l'officine*, 2019 (entry source 7) | « Puis au-delà de 3 à 5 baies chez l'adulte ou 1 ou 2 chez l'enfant, effets cardiotoxiques : o Pouls faible o Hypertension o Arythmie » |
 
 ---
 

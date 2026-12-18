@@ -52,6 +52,10 @@ sources:
     publisher: "Association des centres antipoison et de toxicovigilance"
     url: "https://centres-antipoison.net/caplyon"
     tier: T1
+  - title: "Marronnier commun, marronnier d'Inde — Arbres remarquables"
+    publisher: "Université de Lille"
+    url: "https://arbres-remarquables.univ-lille.fr/co/Aesculus_hippocastanum.html"
+    tier: T2
 common_names:
   - Châtaigne
   - Sweet chestnut
@@ -95,7 +99,7 @@ review_status: draft
 > - **Nut moldy, rotten, soft or insect-damaged** [6][9].
 > - **Any doubt about the tree or the burr** [2][8].
 >
-> **Confusable with:** Marronnier d'Inde (*Aesculus hippocastanum*) → round nut, green thick burr with small spaced short spines, palmately compound opposite leaves; saponins → toxic; 80 symptomatic cases in 2012–2018 with digestive signs and oro-pharyngeal irritation; 11% of confusion dossiers [2][3][4][8]. Not edible.
+> **Confusable with:** Marronnier d'Inde (*Aesculus hippocastanum*) → round nut, green thick burr with small spaced short spines, palmately compound opposite leaves; saponins (aescine) and glucosides (aesculine, fraxine) → toxic [12]; 80 symptomatic cases in 2012–2018 with digestive signs and oro-pharyngeal irritation; 11% of confusion dossiers [2][3][4][8]. Not edible.
 >
 > **Verdict:** Positive ID on every checklist item, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten marron d'Inde, call 15 or 112 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [2][8][10][11].
 
@@ -107,7 +111,7 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 
 - **Tree.** 10–30 m; buds about 3 cm, viscid; leaves opposite, long-petioled, palmately compound with 5–7 (Biodiv'AURA: 5–9) obovate leaflets, acuminate, unevenly toothed [3][4].
 - **Flowers and fruit.** White flowers with red and yellow spots in erect pyramidal thyrses 15–30 cm [3][4]. Fruit a very large, globose, leathery, green, spiny capsule about 6 cm, opening in 3 valves, with 1–2 very large, subglobose, shiny brown seeds with a pale hilum [3][4]. Interfel says the horse-chestnut burr is green with a few spaced, short spines, and the nut lacks the "torches" of the edible chestnut [7].
-- **Toxin and course.** Toxic; saponins [task and general sources; the ANSES page and Vigil'Anses give the clinical picture]. Symptoms: digestive signs (abdominal pain, nausea, vomiting, diarrhoea) and oro-pharyngeal irritation [2][8].
+- **Toxin and course.** Toxic; saponins (aescine) and glucosides (aesculine, fraxine) [12]. Symptoms: digestive signs (abdominal pain, nausea, vomiting, diarrhoea) and oro-pharyngeal irritation [2][8].
 - **Documented burden.** 80 symptomatic marron d'Inde cases in 2012–2018; confusion with chestnuts [2]. Marron d'Inde accounted for 11% of confusion dossiers in the same study [2]. The ANSES says more than 1 plant confusion in 10 concerns horse chestnut and chestnut [8].
 - **Why it matters.** Both nuts fall in autumn and are picked by children and adults [8]. The burr and the tree leaves settle it: long, numerous spines and 2–3 flattened nuts on a simple-leaved chestnut; short, spaced spines and one round nut on a palmately compound-leaved horse chestnut [2][8].
 
@@ -161,5 +165,6 @@ The AFA describes chestnuts as rich in starch, a source of soluble and insoluble
 9. Association François Aupetit (AFA). *Châtaignes — valeur nutritionnelle et modes de cuisson.* https://www.afa.asso.fr/wp-content/uploads/2021/03/FICHE-CHATAIGNES.pdf (T3; opened 2026-12-18)
 10. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 11. Association des centres antipoison et de toxicovigilance. *Centre antipoison de Lyon.* https://centres-antipoison.net/caplyon (T1; opened 2026-12-18)
+12. Université de Lille. *Marronnier commun, marronnier d'Inde — Arbres remarquables.* https://arbres-remarquables.univ-lille.fr/co/Aesculus_hippocastanum.html (T2; opened 2026-12-18)
 
 Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

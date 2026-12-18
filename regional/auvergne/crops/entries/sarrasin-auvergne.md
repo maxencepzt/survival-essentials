@@ -40,6 +40,10 @@ sources:
     publisher: Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central), 2022
     url: https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf
     tier: T2
+  - title: "Galettes de sarrasin au saumon fumé et salade (Fabrique à menus)"
+    publisher: Santé publique France / Manger Bouger
+    url: https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/715-galettes-de-sarrasin-au-saumon-fume-et-salade
+    tier: T1
 common_names: [sarrasin, blé noir, buckwheat, common buckwheat]
 scientific_name: Fagopyrum esculentum
 zone_fit: "Summer dicotyledon with a 100–120 day cycle. It tolerates poor, acid soils, needs little nitrogen, has few known pests and diseases, and cleans up weeds; it is frost-sensitive and needs pollinators and dry, warm weather at flowering. Already grown in Auvergne-Rhône-Alpes with rye, epeautre and sorghum (5,777 ha organic/conversion in 2023). Aveyron trials at 650 m and 950 m show it can fit Auvergne, but altitude and late frost dictate late-spring sowing."
@@ -103,9 +107,9 @@ The Limousin sheet addresses re-sowing farm seed directly: some producers sow th
 
 ## ⚠ MANDATORY PREPARATION
 
-**Cook buckwheat groats or bake buckwheat flour before eating.** The sources opened cover drying and storage, not cooking; the cooking requirement is general practice [NON SOURCÉ].
+**Cook buckwheat before eating.**
 
-- **Cooking.** Simmer groats in water until tender, or use the flour in baked galettes/crepes; do not eat raw groats in quantity [NON SOURCÉ].
+- **Cooking.** Santé publique France's Manger Bouger recipe uses buckwheat flour to make galettes and cooks them in an oiled pan, turning them halfway [9]. The sources opened do not give a cooking protocol for whole groats.
 - **Gluten.** Buckwheat is gluten-free and is not a true cereal [1][3].
 - **Emergency.** If someone becomes ill after eating, call **15** or **112**; for poisoning call the Centre antipoison de Lyon at **04 72 11 69 11** (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 
@@ -119,5 +123,6 @@ The Limousin sheet addresses re-sowing farm seed directly: some producers sow th
 6. Météo-France. *Fiche climatologique — Le Mont-Dore BG (63), indicatif 63236002, statistiques 1991–2020.* https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63236002.pdf (T1; opened 2026-12-18)
 7. Météo-France. *Fiche climatologique — Chastreix (63), indicatif 63098001, statistiques 1991–2020.* https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63098001.pdf (T1; opened 2026-12-18)
 8. Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central). *Les céréales d'hiver en Haute-Loire : quelles conséquences agro-climatiques sur mon département ?* 2022. https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf (T2; opened 2026-12-18)
+9. Santé publique France / Manger Bouger. *Galettes de sarrasin au saumon fumé et salade (Fabrique à menus).* https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/715-galettes-de-sarrasin-au-saumon-fume-et-salade (T1; opened 2026-12-18)
 
 Related: [crops index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

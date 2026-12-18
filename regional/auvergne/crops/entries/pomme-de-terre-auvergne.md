@@ -64,6 +64,10 @@ sources:
     publisher: Académie d'Agriculture de France (2021, revised April 2025)
     url: https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/toxines_de_la_pomme_de_terre.pdf
     tier: T2
+  - title: "Stockage de la pomme de terre — consignes de conservation"
+    publisher: Chambres d'agriculture (Opera-connaissances)
+    url: https://opera-connaissances.chambres-agriculture.fr/doc_num.php?explnum_id=211421
+    tier: T2
 common_names: [pomme de terre, potato, patate]
 scientific_name: Solanum tuberosum
 zone_fit: "Staple starch crop. Auvergne production is observed in the Limagne (Puy-de-Dôme), on clay-calcareous soils and terres noires, in the AURA pest-surveillance network. Foliage is damaged around −2 °C. Frost normals: 4.3 April frost days at Aurillac (632 m), 9.0 at Le Puy-Loudes (833 m), and 102.7–121.2 frost days/year above 1,000 m; altitude dictates planting date and frost risk."
@@ -114,20 +118,20 @@ Potato (*Solanum tuberosum*) is a staple starch crop. The AURA pest-surveillance
 ## Harvest & Storage
 
 - **Defoliation and harvest.** The DRAAF table runs defoliation from **10 July to 30 September** [1]. Primeur crops are lifted in July–August; storage crops follow defoliation in August–September (practical reading of the DRAAF table [1]).
-- **Storage and light.** Light causes greening and glycoalkaloid formation; keep tubers in the dark during harvest, storage and handling, exposing them to daylight only as long as necessary [6]. The sources opened give no temperature or humidity setpoint for Auvergne storage; keep dark and ventilated (general practice) [NON SOURCÉ].
+- **Storage and light.** Light causes greening and glycoalkaloid formation; keep tubers in the dark during harvest, storage and handling, exposing them to daylight only as long as necessary [6]. For storage, the Chambres d'agriculture give **4 °C for long storage (up to 9 months)**, **6–7 °C for shorter storage**, and **90–95% relative humidity**; potatoes freeze at 0 °C [15]. Below 8 °C starch partly turns to sugar, and the change is irreversible below 4 °C, so 4 °C is reserved for the least sensitive varieties [15].
 - **Volunteers.** Eliminate potato volunteers and waste piles to reduce blight inoculum [4].
 - **Kitchen note.** Cook potatoes before eating; see the mandatory preparation section below.
 
 ## Seed Saving
 
-Potatoes are grown from tubers, which are clones, not from true seed. The sources opened do not give a farm-saved seed protocol. *Phytophthora infestans* survives in tubers left in the field, waste piles, volunteers and stored tubers [5], so keep only tubers from healthy, blight-free plants and eliminate volunteers [4]. Do not keep tubers from plants with blight (general practice) [NON SOURCÉ].
+Potatoes are grown from tubers, which are clones, not from true seed. The sources opened do not give a farm-saved seed protocol. *Phytophthora infestans* survives in tubers left in the field, waste piles, volunteers and stored tubers [5], so keep only tubers from healthy, blight-free plants and eliminate volunteers [4]. Do not keep tubers from blighted plants: the pathogen survives in stored tubers [5].
 
 ## ⚠ MANDATORY PREPARATION
 
 **Cook potatoes before eating. Green, sprouted, damaged or bitter tubers can contain toxic glycoalkaloids (solanine and chaconine).**
 
 - **What causes it.** Greening is caused by light on the tuber, in the field or in storage; it reveals an abnormal level of glycoalkaloids, mainly solanine and chaconine, which spoil the taste (bitterness) and can become toxic above **200 mg/kg fresh weight** [6]. There is no direct relationship between chlorophyll content and alkaloid content [6].
-- **What to cut, what to discard.** Greening shows an abnormal toxin level and should lead you to discard such tubers [14]. Peel potatoes [7]; cut away damaged areas (general practice) [NON SOURCÉ]. Discard tubers that are heavily green or sprouted [6][14]; discard damaged or rotten tubers (general practice) [NON SOURCÉ]. Do not eat potato sprouts, leaves, stems or flowers; they are richer in glycoalkaloids [14].
+- **What to discard.** Greening shows an abnormal toxin level and should lead you to discard such tubers [14]. Peel potatoes [7]. Discard tubers that are heavily green or sprouted [6][14]. Tuber blight lesions make tubers unsuitable for consumption and are often followed by rot [5]; discard damaged or rotten tubers [5]. Do not eat potato sprouts, leaves, stems or flowers; they are richer in glycoalkaloids [14].
 - **Cooking reduces but does not eliminate.** EFSA gives reductions of **25–75%** for peeling, **5–65%** for boiling and **20–90%** for frying [7]. Do not rely on cooking to make a heavily green tuber edible.
 - **Taste warning.** Glycoalkaloids give a bitter taste and can cause a burning sensation in the mouth and throat; if a potato tastes bitter or burns, stop eating and discard it [6][14].
 - **Symptoms.** EFSA lists acute gastrointestinal symptoms (nausea, vomiting, diarrhoea) after intoxication [7]. If someone becomes ill after eating green or bitter potatoes, call **15** or **112**; for poisoning call the Centre antipoison de Lyon at **04 72 11 69 11** (see [`../../../_france/_index.md`](../../../_france/_index.md)).
@@ -148,5 +152,6 @@ Potatoes are grown from tubers, which are clones, not from true seed. The source
 12. Météo-France. *Fiche climatologique — Chastreix (63), indicatif 63098001, statistiques 1991–2020.* https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63098001.pdf (T1; opened 2026-12-18)
 13. Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central). *Les céréales d'hiver en Haute-Loire : quelles conséquences agro-climatiques sur mon département ?* 2022. https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf (T2; opened 2026-12-18)
 14. Académie d'Agriculture de France. *Les toxines de la pomme de terre font-elles courir un risque au consommateur ?* Questions sur… n° 08.08.Q01, 2021, revised April 2025. https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/toxines_de_la_pomme_de_terre.pdf (T2; opened 2026-12-18)
+15. Chambres d'agriculture (Opera-connaissances). *Stockage de la pomme de terre — consignes de conservation.* https://opera-connaissances.chambres-agriculture.fr/doc_num.php?explnum_id=211421 (T2; opened 2026-12-18)
 
 Related: [crops index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

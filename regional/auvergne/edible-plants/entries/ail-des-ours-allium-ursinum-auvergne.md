@@ -44,6 +44,14 @@ sources:
     publisher: "Association des centres antipoison et de toxicovigilance"
     url: "https://centres-antipoison.net/caplyon"
     tier: T1
+  - title: "L'échinococcose alvéolaire"
+    publisher: "Ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire"
+    url: "https://agriculture.gouv.fr/lechinococcose-alveolaire"
+    tier: T1
+  - title: "Information / Prévention"
+    publisher: "Centre national de référence Échinococcoses (CNR Echinococcoses)"
+    url: "https://cnr-echinococcoses.fr/information-prevention"
+    tier: T1
 common_names:
   - Ail des ours
   - Wild garlic
@@ -59,10 +67,10 @@ habitat: "Fresh undergrowth, shaded damp valley bottoms, stream banks; up to 1,6
 edibility_status: conditionally-edible
 hazard_severity: lethal
 confusability_level: deadly-lookalike-exists
-preparation_required: false
+preparation_required: true
 expert_id_required: true
 field_id_not_appropriate: true
-legal_status: unrestricted
+legal_status: regulated
 last_reviewed: draft
 sources_checked: 2026-12-18
 review_status: draft
@@ -88,9 +96,9 @@ review_status: draft
 > - **A bitter or unpleasant taste:** stop eating immediately [1][2][4].
 > - **Any doubt about the identification** [1][2][4].
 >
-> **Confusable with:** Colchique d'automne (*Colchicum autumnale*) → rigid, fleshy leaves without a stalk, rounded tip; mauve flowers in autumn; all parts toxic (colchicine) → digestive and haematological toxicity, can be fatal [1][2][3]. Muguet (*Convallaria majalis*) → two (sometimes three) rigid leaves on one stem, white bell flowers, red berries; whole plant toxic (cardiotonic heterosides) → 3–5 berries in an adult or 1–2 in a child can cause cardiotoxic effects [4][7].
+> **Confusable with:** Colchique d'automne (*Colchicum autumnale*) → rigid, fleshy leaves without a stalk, rounded tip; mauve flowers in autumn; all parts toxic (colchicine) → digestive and haematological toxicity, can be fatal [1][2][3]. Muguet (*Convallaria majalis*) → two (sometimes three) rigid leaves on one stem, white bell flowers, red berries; whole plant toxic (cardiotonic heterosides) → 3–5 berries in an adult or 1–2 in a child can cause cardiotoxic effects: « Pouls faible, Hypertension, Arythmie » (weak pulse, hypertension, arrhythmia, quoted as published) [4][7].
 >
-> **Verdict:** Positive ID on every checklist item, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten colchique or muguet, call 15 or 112 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][3][4][8][9].
+> **Verdict:** Positive ID on every checklist item, or do not consume. **This species must never be eaten on field identification alone.** Cooking protects against alveolar echinococcosis but does not destroy colchicine [2]; the ID gate remains mandatory. If anyone may have eaten colchique or muguet, call 15 or 112 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][3][4][8][9].
 
 This entry is not medical advice. It is commonly taught field guidance for when professional care is far away.
 
@@ -110,7 +118,7 @@ Colchique, ail des ours and muguet grow in the same spring undergrowth. Colchiqu
 
 - **Leaves.** Two (sometimes three) rigid leaves on one stem; the flower stem does not exceed the leaves in height [4]. Leaves are radical, elongated, dark green, in pairs [7].
 - **Flowers and fruit.** White, regular, bell-shaped flowers; globose red berries [7].
-- **Toxin and course.** Whole plant toxic: cardiotonic heterosides (convallatoxin, convallatoxol) and steroidal saponosides [7]. Gastrointestinal irritation first (nausea, vomiting, diarrhoea, hypersalivation), then beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects: weak pulse, hypertension, arrhythmia [7].
+- **Toxin and course.** Whole plant toxic: cardiotonic heterosides (convallatoxin, convallatoxol) and steroidal saponosides [7]. Gastrointestinal irritation first (nausea, vomiting, diarrhoea, hypersalivation), then beyond 3–5 berries in an adult or 1–2 in a child, cardiotoxic effects: « Pouls faible, Hypertension, Arythmie » (weak pulse, hypertension, arrhythmia, quoted as published) [7].
 - **Why it matters.** Muguet is named by Wartel as a confusion with ail des ours [7]; Plantes Risque lists it among the spring confusions [4]. The leaves are paired and rigid, not oval-pointed with a garlic smell.
 
 ## Identification
@@ -127,18 +135,28 @@ The same Auvergne table gives **509 meshes for colchique** (*Colchicum autumnale
 
 **Season.** Leaves February–March; flowers April–early June; the harvest period ends with the first flowers [1][4]. The sources give a regional window; altitude shifts it, and no local date is given here (general practice).
 
+## ⚠ MANDATORY PREPARATION
+
+> **In Auvergne, cook the leaves above 60 °C before eating them — alveolar echinococcosis is endemic here — and remember that cooking does NOT neutralize colchicine.**
+>
+> Auvergne is in the endemic zone of alveolar echinococcosis (*Echinococcus multilocularis*) [10][11]. Eggs can be on wild leaves picked near the ground [10]. See the hazard entry [`echinococcose-alveolaire-auvergne`](../../hazards/entries/echinococcose-alveolaire-auvergne.md).
+>
+> - **Ministry of Agriculture:** « Seule une cuisson supérieure à 60°C des fruits et légumes permet d'éliminer le risque de contamination et demeure l'unique mode d'élimination domestique du parasite. » « Le lavage même intensif ne peut pas garantir l'élimination totale des œufs du parasite déposés en surface. » « La congélation domestique ne permet pas une inactivation des œufs du parasite. » [10]
+> - **CNR Echinococcoses:** « Cuire les fruits et légumes du jardin, la congélation ne tue pas les œufs du parasite. » [11] The same CNR page gives, in its **cystic echinococcosis** section (not the alveolar section): « cuire tout végétal sauvage cueilli près du sol (1 min à 100° ou 15 min à 70°). Les œufs sont détruits par la chaleur. La congélation, l'alcool, le vinaigre ou l'eau de javel ne tuent pas le parasite. » [11] The alveolar section itself does not give those times; the alveolar reference is the Ministry's **> 60 °C** [10]. Use **> 60 °C** as the alveolar rule, and the CNR time/temperature (1 min at 100 °C or 15 min at 70 °C) as a conservative margin.
+> - **Washing does not suffice, and domestic freezing does not kill the eggs** [10][11].
+> - **Cooking does not protect against colchicine.** Colchicine is thermostable and resists cooking and freezing [2]; one colchique leaf or a teaspoon of pesto can cause poisoning [2]. The positive-ID gate above remains mandatory before any cooking or eating.
+> - **Cook** the leaves above 60 °C (blanch or cook before making pesto, or cook the dish: soup, pan-fried, quiche) [10][11]. Raw pesto or raw salad does not meet the > 60 °C rule [10][11].
+
 ## Uses & Nutrition
 
-No ⚠ MANDATORY PREPARATION block: the leaves are eaten raw; the safety work is the ID gate above.
-
-The leaves are used in pesto, salad, marinade, quiche and pan-fried dishes [1][2]. In the 2020–2022 outbreak, half of the poisoned people had made pesto with the leaves; the other half ate them in salad, pan-fried or in quiche [1]. No calorie or nutrient figure was opened for this entry.
+The leaves are used in pesto, salad, marinade, quiche and pan-fried dishes [1][2]. In the Auvergne endemic zone, cook them above 60 °C to reduce the risk of alveolar echinococcosis (see `## ⚠ MANDATORY PREPARATION` above); cooking does not destroy colchicine, so the ID gate remains mandatory [2][10][11]. In the 2020–2022 outbreak, half of the poisoned people had made pesto with the leaves; the other half ate them in salad, pan-fried or in quiche [1]. No calorie or nutrient figure was opened for this entry.
 
 ## Cautions
 
 1. **If anyone may have eaten colchique, muguet or an unknown plant:** call **15** or **112** or the **Lyon centre antipoison (04 72 11 69 11)** now; do not wait for symptoms [1][3][4][8][9]. Rinse the inside of the mouth; keep the leftovers and a photograph of the harvest [1][4]. For a child who put leaves or berries in the mouth, wipe the mouth with a damp cloth, wash the hands, and call a poison centre or doctor [4]. This is commonly taught first aid, not medical advice.
 2. **The colchique burden is not theoretical.** 28 confirmed cases and 2 deaths in 2020–2022; 49 symptomatic cases and 5 severe cases in 2012–2018 [1][2][5]. Colchicine resists cooking and freezing [2]. Muguet: 3–5 berries in an adult or 1–2 in a child can cause cardiotoxic effects [7].
 3. **Harvest practice.** Do not pick by handfuls; check every leaf for the garlic smell; photograph the harvest; stop eating at the first bitter or unpleasant taste [1][2][4]. Do not use a phone recognition app as the only identification method [5].
-4. **Law and land (not legal advice).** No specific species regulation for *Allium ursinum* was opened for this entry. On private land, the owner's permission is needed; local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
+4. **Law and land (not legal advice).** `legal_status: regulated`. *Allium ursinum* is not on the 13 October 1989 list nor on the 1982 national protected list (France layer §7c), but wild produce belongs to the landowner (Code civil art. 547); in woods and forests, picking without the owner's permission is a 4th-class contravention under 10 L (Code forestier R163-5) and a délit over 10 L (L163-11); in public forests under the régime forestier permission is presumed up to 5 L unless a local rule says otherwise (France layer §7a–7b). Local rules may apply. See [`../../../_france/_index.md`](../../../_france/_index.md).
 5. **Universal Edibility Test.** It is a last resort and does not replace the positive-ID checklist; do not use it on a plant with a deadly look-alike (general practice).
 
 ## Sources
@@ -152,5 +170,7 @@ The leaves are used in pesto, salad, marinade, quiche and pan-fried dishes [1][2
 7. F. Wartel, Université Clermont Auvergne. *Les végétaux toxiques à l'officine.* Thesis, 2019. https://dumas.ccsd.cnrs.fr/dumas-02329325/document (T2; opened 2026-12-18)
 8. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 9. Association des centres antipoison et de toxicovigilance. *Centre antipoison de Lyon.* https://centres-antipoison.net/caplyon (T1; opened 2026-12-18)
+10. Ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire. *L'échinococcose alvéolaire.* 24 August 2017. https://agriculture.gouv.fr/lechinococcose-alveolaire (T1; opened 2026-12-18)
+11. Centre national de référence Échinococcoses (CNR Echinococcoses). *Information / Prévention.* https://cnr-echinococcoses.fr/information-prevention (T1; opened 2026-12-18)
 
-Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).
+Related: [edible plants index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [echinococcosis hazard entry](../../hazards/entries/echinococcose-alveolaire-auvergne.md), [France layer](../../../_france/_index.md).

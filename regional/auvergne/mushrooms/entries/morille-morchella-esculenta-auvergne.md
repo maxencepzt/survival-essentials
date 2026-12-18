@@ -64,6 +64,14 @@ sources:
     publisher: LPO — Ligue pour la Protection des Oiseaux (fiche rédigée par les adhérents de la LPO Île-de-France)
     url: https://www.lpo.fr/decouvrir-la-nature/fiches-especes/fiches-especes/flore/chanterelle-commune
     tier: T2
+  - title: "Prise en charge des intoxications par les champignons en Normandie — Fiche 7 : Syndrome gyromitrien"
+    publisher: ARS Normandie (édition janvier 2016)
+    url: https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf
+    tier: T1
+  - title: "Question écrite n° 355 (10e législature) — vente des gyromitres fausses morilles"
+    publisher: Assemblée nationale (réponse du ministère de l'Économie, JO 26 juillet 1993)
+    url: https://questions.assemblee-nationale.fr/dyn/10/questions/QANR5L10QE355.pdf
+    tier: T1
 common_names:
   - Morille ronde
   - Morille grise
@@ -105,7 +113,7 @@ review_status: draft
 > - **True gills instead of pits;** a white-gilled mushroom with a ring and a volva (the *Amanita* pattern) [1][9]
 > - **Old, decayed or insect-damaged flesh;** a bag mixing several species; identification only by a phone recognition app [9][1]
 >
-> **Confusable with:** *Gyromitra esculenta* (fausse morille) → brain-like cap with convex convolutions, not pits; brown-ochre, 3–9 cm; pale, weakly folded stem; April–June in conifer woods → gyromitrin poisoning: gastrointestinal troubles 6–24 h after ingestion, then neurological disorders, hyperthermia, cytolytic hepatitis, acute intravascular haemolysis; death possible [5][7][1][12]. *Gyromitra gigas* has the same toxicity [6]. Other *Morchella* species (*M. conica*, *M. rotunda*, etc.) are also morels; this entry covers *M. esculenta* [3][12].
+> **Confusable with:** *Gyromitra esculenta* (fausse morille) → brain-like cap with convex convolutions, not pits; brown-ochre, 3–9 cm; pale, weakly folded stem; April–June in conifer woods → gyromitrin poisoning: gastrointestinal troubles 6–24 h after ingestion (ARS Normandie: latency 6–12 h, "ramenée à 2 heures en cas d'intoxication sévère"), then neurological disorders, hyperthermia, cytolytic hepatitis, acute intravascular haemolysis; death possible [5][7][1][12][15]. *Gyromitra gigas* has the same toxicity [6]. Other *Morchella* species (*M. conica*, *M. rotunda*, etc.) are also morels; this entry covers *M. esculenta* [3][12].
 >
 > **Verdict:** Positive ID on every checklist item, confirmed by an expert who has the specimen in hand, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten a suspect mushroom, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][9][13].
 
@@ -114,6 +122,8 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 ## ☠ Deadly Look-Alikes
 
 The deadly look-alike is ***Gyromitra esculenta*** (fausse morille). GMBVS labels it "MORTEL" [12]. The MNHN says its consumption is not recommended at all and that it sometimes causes very severe poisonings [1]. The SFMU says poisoning is possible even after prolonged drying (gyromitrin demonstrated) or prolonged cooking (cases reported) [5]. *Gyromitra gigas* has the same toxicity [6]. The MNHN warns that the common name "Gyromitre comestible" is misleading; do not rely on common names [1].
+
+**Sale prohibited in France.** Décret n° 91-1039 du 7 octobre 1991 (published in the Journal officiel of 11 October 1991) prohibits holding for sale, offering for sale or selling false morels (*gyromitres fausses morilles*), fresh or processed [16]. In its response to a parliamentary question, the ministry said the ban was taken for public-health reasons after a CSHPF opinion: false morels can contain substances considered potentially carcinogenic, and because it is not certain that the treatments applied to processed false morels eliminate the toxins, the ban also covers dried and canned false morels [16]. The ARS Normandie gives the gyromitrian syndrome a latency of **6 to 12 hours**, "ramenée à 2 heures en cas d'intoxication sévère" [15].
 
 ### *Morchella esculenta* vs. *Gyromitra esculenta*
 
@@ -179,9 +189,10 @@ The ARS says: pick away from polluted sites (roadsides, industrial areas, landfi
 ### *Gyromitra esculenta* (fausse morille)
 
 - **Toxin:** gyromitrin [5].
-- **Onset:** gastrointestinal troubles 6–24 h after ingestion, lasting 1–3 days; headache, asthenia, neurological disorders; hyperthermia; cytolytic hepatitis; acute intravascular haemolysis [7].
+- **Onset:** gastrointestinal troubles 6–24 h after ingestion, lasting 1–3 days; headache, asthenia, neurological disorders; hyperthermia; cytolytic hepatitis; acute intravascular haemolysis [7]. The ARS Normandie gives a latency of **6 to 12 hours**, "ramenée à 2 heures en cas d'intoxication sévère"; in most cases the poisoning stops at the gastrointestinal phase and recovery without sequelae takes 2 to 6 days, but a hepatorenal and neurological phase can appear 36 to 48 hours after ingestion [15].
 - **Outcome:** death possible [7]. GMBVS labels it "MORTEL" [12]. MNHN says it sometimes causes very severe poisonings [1].
 - **Cooking/drying:** poisoning is possible despite prolonged drying (gyromitrin demonstrated) or prolonged cooking (cases reported) [5].
+- **French sale ban:** décret n° 91-1039 du 7 octobre 1991 (JO 11/10/1991) prohibits holding for sale, offering for sale or selling false morels, fresh or processed; the ministry cited potentially carcinogenic substances and the uncertainty that treatments remove the toxins [16].
 - **Management:** hospitalisation; gastric lavage within 6 hours and activated charcoal; fluid and electrolyte rebalancing; treatment of convulsions; vitamin B6 for neurological disorders [7].
 - **Other species:** *Gyromitra gigas* has the same toxicity [6].
 
@@ -198,7 +209,7 @@ This is commonly taught first aid for when help is slow to arrive, not medical a
 3. **Do not make the person vomit, and do not give food or drink.** Rinse and clean the mouth. Milk is not an antidote [1].
 4. **Keep the evidence.** Keep the leftovers of the harvest for identification; take a photo of the harvest before cooking; note the times of the last meals and the first symptoms [1][9].
 5. **Give the poison centre or emergency services:** phone number and address of the victim, condition, time of ingestion, age, weight, allergies, medical history and current treatments, and first aid already given [1].
-6. **Expect a delay.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [9]. For *G. esculenta*, gastrointestinal troubles start 6–24 h after ingestion [7].
+6. **Expect a delay.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [9]. For *G. esculenta*, gastrointestinal troubles start 6–24 h after ingestion [7]; the ARS Normandie gives a latency of 6 to 12 hours, "ramenée à 2 heures en cas d'intoxication sévère" [15].
 
 ## Sources
 
@@ -216,5 +227,7 @@ This is commonly taught first aid for when help is slow to arrive, not medical a
 12. GMBVS — Groupe Mycologique et Botanique du Val de Saône. *Morille commune.* https://gmbvs.fr/mycologie/chronique-du-cueilleur-de-champignons/LA-MORILLE-COMMUNE (T2; opened 2026-12-18)
 13. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* Verified 3 December 2026. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
 14. LPO — Ligue pour la Protection des Oiseaux (fiche rédigée par les adhérents de la LPO Île-de-France). *Chanterelle commune.* https://www.lpo.fr/decouvrir-la-nature/fiches-especes/fiches-especes/flore/chanterelle-commune (T2; opened 2026-12-18)
+15. ARS Normandie. *Prise en charge des intoxications par les champignons en Normandie — Fiche 7 : Syndrome gyromitrien.* Édition janvier 2016. https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf (T1; opened 2026-12-18)
+16. Assemblée nationale. *Question écrite n° 355 (10e législature) — vente des gyromitres fausses morilles.* Réponse du ministère de l'Économie, JO 26 juillet 1993, p. 2220. https://questions.assemblee-nationale.fr/dyn/10/questions/QANR5L10QE355.pdf (T1; opened 2026-12-18)
 
 Related: [mushrooms index](../_index.md), [mushroom doctrine and deadly-look-alike matrix](../../mushrooms/_index.md), [France layer](../../../_france/_index.md).

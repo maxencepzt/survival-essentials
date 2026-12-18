@@ -3,7 +3,7 @@
 > Written by the Auvergne pack (Alix / DeepSeek) for Maxence. These are national facts and
 > sources found while researching the Auvergne pack. Nothing here is written into
 > `regional/_france/**` by us. Every line was checked against the URL shown; items marked
-> **TODO-SOURCE** still need a source or a decision.
+> **OPEN** still need a source or a decision.
 
 ## 1. Emergency numbers
 
@@ -29,7 +29,7 @@
   - Paris **01 40 05 48 48**
   - Toulouse **05 61 77 74 47**
 - CAP Lyon — https://centres-antipoison.net/caplyon — « son territoire de compétence s'étend à l'ensemble de la région Auvergne Rhône-Alpes ». **No CAP in Clermont-Ferrand; Auvergne is attached to Lyon.**
-- **Divergence to resolve:** Ma Sécurité lists Lyon as **04 75 11 69 11** (CAP Lyon gives **04 72 11 69 11**) and adds Strasbourg **03 88 37 37 37**, which is absent from the 8-CAP list on centres-antipoison.net. Verify before publishing.
+- **Resolved (2026-12-18):** the France layer (`regional/_france/_index.md` §2) confirms CAP Lyon at **04 72 11 69 11** (ARS ARA and centres-antipoison.net). Ma Sécurité's 04 75 11 69 11 is the outlier; all Auvergne entries use 04 72 11 69 11. Strasbourg **03 88 37 37 37** remains absent from the 8-CAP list on centres-antipoison.net; the France layer notes the 8 vs 9 centres gap and states no total.
 
 ## 2. FR-Alert
 
@@ -77,25 +77,25 @@
 ### Mushrooms
 
 - **Haute-Loire (43)** — arrêté préfectoral **DDT n° SEF-2013-256 du 2 septembre 2013** — https://www.haute-loire.gouv.fr/contenu/telechargement/7624/55710/file/arrete_ddt_no_sef_2013-256_du_02-09-13.pdf ; page https://www.haute-loire.gouv.fr/Actions-de-l-Etat/Environnement.-risques-naturels-et-technologiques/Environnement/Cueillette-et-ramassage/Champignons — any picking without the owner's authorization is prohibited; **5 kg (~20 L) per adult per day**; **15 kg (~60 L) per day** for a family/group of 4 adults or more; same rules for scientific/educational purposes except mycological exhibitions (10 specimens max/species); sale outside villages prohibited; proof of origin; prohibited to destroy or pull moss/litter, to use a pick, hoe, rake, hook, crook; picking by hand or knife; motor vehicles prohibited off open roads unless written authorization.
-- **Allier (03), Puy-de-Dôme (63), Cantal (15)** — **TODO-SOURCE**: no specific mushroom order found on the prefecture sites on 2026-12-18. Check RAA, town halls and municipal orders. Default national rules: R163-5/L163-11 + ONF 5 L tolerance in forêt domaniale.
+- **Allier (03), Puy-de-Dôme (63), Cantal (15)** — **OPEN**: no specific mushroom order found on the prefecture sites on 2026-12-18. Check RAA, town halls and municipal orders. Default national rules: R163-5/L163-11 + ONF 5 L tolerance in forêt domaniale.
 
 ### Blueberries (myrtilles)
 
 - **Allier (03)** — arrêté préfectoral **n° 1643/26 du 3 juillet 2026**, RAA spécial 03-2026-128 — https://www.allier.gouv.fr/contenu/telechargement/20506/139410/file/recueil-03-2026-128-recueil-des-actes-administratifs-special.pdf — comb picking and transfer authorized from **Saturday 4 July 2026 at 8:00** to 31 December 2026; prohibited from 31/12/2026 until the 2027 order; prohibited to uproot/mutilate the plant; leaves/young shoots tolerated on the first 5 cm; owner's authorization required; reminder of R163-5 (5 L in the forestry regime).
-- **Puy-de-Dôme (63)** — arrêté préfectoral **du 1er juin 2010** — https://www.puy-de-dome.gouv.fr/contenu/telechargement/7643/99460/file/arrete_myrtilles_juin10.pdf — permanent opening **1 August at 7:00**; prohibited to uproot/mutilate; comb reserved to owners, tenants, rights holders of sectional land or holders of written authorization. Modified for 2026 by arrêté du **3 juillet 2026** — https://www.puy-de-dome.gouv.fr/contenu/telechargement/33840/270239/file/2026_07_03_AR_myrtilles.pdf — opening **4 July 2026 at 7:00**. Page: https://www.puy-de-dome.gouv.fr/Actions-de-l-Etat/Environnement-eau-prevention-des-risques-energie/Preservation-de-la-nature/La-reglementation-des-activites-nature/Conditions-de-ramassage-des-myrtilles. The page mentions a **« arrêté préfectoral régional relatif aux conditions de ramassage des myrtilles en Auvergne-Rhône-Alpes »** — **TODO-SOURCE**: exact reference not found.
+- **Puy-de-Dôme (63)** — arrêté préfectoral **du 1er juin 2010** — https://www.puy-de-dome.gouv.fr/contenu/telechargement/7643/99460/file/arrete_myrtilles_juin10.pdf — permanent opening **1 August at 7:00**; prohibited to uproot/mutilate; comb reserved to owners, tenants, rights holders of sectional land or holders of written authorization. Modified for 2026 by arrêté du **3 juillet 2026** — https://www.puy-de-dome.gouv.fr/contenu/telechargement/33840/270239/file/2026_07_03_AR_myrtilles.pdf — opening **4 July 2026 at 7:00**. Page: https://www.puy-de-dome.gouv.fr/Actions-de-l-Etat/Environnement-eau-prevention-des-risques-energie/Preservation-de-la-nature/La-reglementation-des-activites-nature/Conditions-de-ramassage-des-myrtilles. The page mentions a **« arrêté préfectoral régional relatif aux conditions de ramassage des myrtilles en Auvergne-Rhône-Alpes »** — **OPEN**: exact reference not found.
 - **Haute-Loire (43)** — arrêté préfectoral **DDT SEF 2020-363 du 22 juillet 2020** — page https://www.haute-loire.gouv.fr/Actions-de-l-Etat/Environnement.-risques-naturels-et-technologiques/Environnement/Cueillette-et-ramassage/Myrtilles — comb picking authorized **each year from 25 July** throughout the department; non-compliance = 4th-class contravention (up to €750); owner's consent required (art. 547). Modified for 2026 by arrêté **DDT SEF 2026-469 du 2 juillet 2026** (RAA 43-2026-146 — https://www.haute-loire.gouv.fr/contenu/telechargement/17975/122519/file/recueil-43-2026-146-recueil-des-actes-administratifs-special.pdf) — derogatory opening **6 July 2026** until end 2026; the 2020 order remains in force for 2027 and following years.
-- **Cantal (15)** — **TODO-SOURCE**: no myrtille order found on cantal.gouv.fr. Check whether the AURA regional order applies and consult the Cantal RAA.
+- **Cantal (15)** — **OPEN**: no myrtille order found on cantal.gouv.fr. Check whether the AURA regional order applies and consult the Cantal RAA.
 
 ### Yellow gentian (gentiane jaune)
 
 - **National**: `Gentiana lutea` is listed in the **arrêté du 13 octobre 1989** (species that may be subject to prefectural regulation), but is **not** in the national arrêté of 20 January 1982 nor in the Auvergne regional arrêté of 30 March 1990. So no strict national/regional protection in Auvergne at present; picking is subject to property rights (art. 547) and the owner's/ONF authorization.
-- **03/15/43/63** — **TODO-SOURCE**: no specific gentian prefectural order found. Check municipal orders (mountain resorts, Sancy, Cézallier), ONF/PNR Volcans d'Auvergne agreements, RAA. For comparison, **Loire (42)** requires an annual individual authorization for gentian rhizomes/stems/flowers — https://www.loire.gouv.fr/actions-de-letat/environnement/biodiversite-et-espaces-naturels/cueillette/reglementation-cueillette-flore-protegee/reglementation-relative-la-cueillette-de-plantes-sauvage-dans-le-departement-de-la-loire.
+- **03/15/43/63** — **OPEN**: no specific gentian prefectural order found. Check municipal orders (mountain resorts, Sancy, Cézallier), ONF/PNR Volcans d'Auvergne agreements, RAA. For comparison, **Loire (42)** requires an annual individual authorization for gentian rhizomes/stems/flowers — https://www.loire.gouv.fr/actions-de-letat/environnement/biodiversite-et-espaces-naturels/cueillette/reglementation-cueillette-flore-protegee/reglementation-relative-la-cueillette-de-plantes-sauvage-dans-le-departement-de-la-loire.
 
 ### Lichens, mosses, flowers
 
 - **National**: arrêté du 13 octobre 1989 covers **all fruticose lichens**, **Sphagnum spp.**, **Leucobryum glaucum** (prefectural regulation possible). Arrêté du 20 January 1982 protects some bryophytes (e.g. Buxbaumie verte, Orthotric de Roger, cited by Préfecture du Cantal — https://www.cantal.gouv.fr/Action-de-l-Etat/Environnement/Biodiversite/Les-especes-protegees/La-flore-et-les-insectes/La-flore-montagnarde). Code forestier L163-10: removing **more than 2 m³** of moss/turf without authorization → code pénal penalties.
 - **Haute-Loire (43)**: the 2013-256 mushroom order prohibits pulling moss or litter when picking mushrooms.
-- **03/15/63** — **TODO-SOURCE**: no specific moss/lichen/flower prefectural order found. Check RAA and municipal orders.
+- **03/15/63** — **OPEN**: no specific moss/lichen/flower prefectural order found. Check RAA and municipal orders.
 - **National/regional flowers**: arrêté 20 January 1982 + arrêté 30 March 1990 Auvergne (protected species: picking/destroying/uprooting prohibited); arrêté 13 October 1989 allows the prefect to regulate certain species (e.g. **Arnica montana**, **Gentiana lutea**).
 
 ### Days / quantities
@@ -103,7 +103,7 @@
 - **Haute-Loire (43)**: mushrooms = daily **kg** limit (5 kg; 15 kg group); myrtilles = **opening date** (25 July in principle, 6 July 2026 by derogation).
 - **Puy-de-Dôme (63)**: myrtilles = **opening date** (1 August in principle, 4 July 2026 by derogation); comb reserved to owners/rights holders/written authorizations.
 - **Allier (03)**: myrtilles = **opening date** (4 July 2026 at 8:00); no numeric quota in the 2026 order.
-- **TODO-SOURCE**: no restriction by **day of the week** found in the 03/15/43/63 orders consulted; check municipal orders.
+- **OPEN**: no restriction by **day of the week** found in the 03/15/43/63 orders consulted; check municipal orders.
 
 ## 6. French T1/T2 equivalents
 
@@ -123,15 +123,15 @@
 
 **T2 — technical establishments/federations**
 - CBN Massif central, OFB, ONF, INPN/PatriNat, departmental hunting/fishing federations (same URLs).
-- **TODO-SOURCE**: Parcs naturels régionaux (Volcans d'Auvergne, Livradois-Forez) and DREAL Auvergne-Rhône-Alpes — add if the pack covers Natura 2000, nature reserves, municipal/PNR orders.
+- **OPEN**: Parcs naturels régionaux (Volcans d'Auvergne, Livradois-Forez) and DREAL Auvergne-Rhône-Alpes — add if the pack covers Natura 2000, nature reserves, municipal/PNR orders.
 
-## 7. TODO-SOURCE for the France layer
+## 7. OPEN for the France layer
 
 1. Exact reference of the **AURA regional myrtille prefectural order** cited by the Puy-de-Dôme prefecture.
 2. **Cantal (15)**: myrtille order? Application of the regional order? RAA.
 3. **03/15/63**: prefectural orders for mushrooms, gentian, lichens, mosses, flowers; municipal orders (mountain resorts).
 4. **Gentiane jaune**: ONF/PNR agreements, municipal orders, commercial harvest authorizations.
 5. **Lichens/mosses**: ONF authorizations for commercial harvest (Margeride), possible prefectural orders.
-6. **Poison centre numbers**: resolve the Lyon 04 72 vs 04 75 discrepancy and the Strasbourg listing on Ma Sécurité.
+6. ~~**Poison centre numbers**: resolve the Lyon 04 72 vs 04 75 discrepancy and the Strasbourg listing on Ma Sécurité.~~ **Resolved:** CAP Lyon confirmed at 04 72 11 69 11 in the France layer §2; Strasbourg listing remains an open note there.
 7. **Hunting**: annual prefectural orders 2026-2027 by department (dates by species) and SDGC 03/15/43/63.
 8. **Fishing**: permanent regulatory orders 03/15/43/63 (local sizes, quotas, periods).

@@ -48,14 +48,26 @@ sources:
     publisher: Chambre d'agriculture de Saône-et-Loire
     url: https://saoneetloire.chambres-agriculture.fr/fileadmin/user_upload/232_chambre_dagriculture_de_saone-et-loire/6-Documents/Seigle_zone_allaitante_2026.pdf
     tier: T2
+  - title: "Questions and answers on ergot alkaloids in cereal products"
+    publisher: German Federal Institute for Risk Assessment (BfR)
+    url: https://www.bfr.bund.de/cm/349/questions-and-answers-on-ergot-alkaloids-in-cereal-products.pdf
+    tier: T1
+  - title: "Commission Regulation (EU) 2024/1808 of 1 July 2024 amending Regulation (EU) 2023/915 as regards the application date of lower maximum levels for ergot sclerotia and ergot alkaloids in food"
+    publisher: Official Journal of the European Union (OJ L, 2024/1808, 2.7.2024)
+    url: https://eur-lex.europa.eu/eli/reg/2024/1808/oj
+    tier: T1
+  - title: "Les vrai-faux de l'ergot (version 2025)"
+    publisher: Chambre d'agriculture du Rhône (with ARVALIS/ANMF/IFBM study)
+    url: https://rhone.chambres-agriculture.fr/fileadmin/user_upload/306_chambre_dagriculture_du_rhone/Pages_thematiques/S_informer/PRODUIRE_ET_VENDRE/CULTURES_ET_FOURRAGES/PDF/Bulletin_Ergot_cereales__Vrai_Faux_2025.pdf
+    tier: T2
 common_names: [seigle, rye, winter rye]
 scientific_name: Secale cereale
-zone_fit: "The most rustic cereal: tolerates acid and poor soils, resists winter and spring frosts, needs less nitrogen, and has generally low foliar disease. Limits are lodging with excess nitrogen and ergot (the cereal most sensitive to it; sclerotia limits 0.5 g/kg human food, 1 g/kg animal feed). AURA trials at 600 m and 850 m confirm it yields grain and straw in mountain conditions. Frost normals: 4.3 April frost days at Aurillac (632 m), 9.0 at Le Puy-Loudes (833 m), and 102.7–121.2 frost days/year above 1,000 m."
+zone_fit: "The most rustic cereal: tolerates acid and poor soils, resists winter and spring frosts, needs less nitrogen, and has generally low foliar disease. Limits are lodging with excess nitrogen and ergot (the cereal most sensitive to it; for unprocessed rye the human-food sclerotia limit is 0.5 g/kg until 30 June 2025 and 0.2 g/kg from 1 July 2025 under Regulation (EU) 2024/1808; animal feed 1 g/kg). AURA trials at 600 m and 850 m confirm it yields grain and straw in mountain conditions. Frost normals: 4.3 April frost days at Aurillac (632 m), 9.0 at Le Puy-Loudes (833 m), and 102.7–121.2 frost days/year above 1,000 m."
 planting_window: "Autumn sowing. Lowland reference: 20 September–mid-October [10]. In mountain zones (Haute-Loire plateaus, Cantal) sow from early October [2]. AURA trials: 7 October at 850 m (220 grains/m²), 28 October at 600 m (250 grains/m²) [3]. General AB density 300–400 grains/m², +20% if late; depth 2–3 cm [2]."
 days_to_maturity: "Not stated in days. AURA 2023 trials: harvest 19 July at 600 m and 2 August at 850 m."
 seed_saving: "Lignée varieties (D. Rubin, Dukato) can be resown as farm seed; hybrids (SU Perform, SU Composit, KWS Serafino, KWS Jethro) must be bought each year. Clean seed and rotate to limit ergot."
 edibility_status: edible-when-prepared
-hazard_severity: low
+hazard_severity: high
 confusability_level: low
 preparation_required: true
 expert_id_required: false
@@ -72,7 +84,7 @@ Rye (*Secale cereale*) is described by the Céréales Montagne bulletin as **the
 
 **Why it earns space.** It produces both grain and straw; the bulletin calls it a high-biomass crop that can be used without restriction as a forage catch crop (méteil) [1]. In the 2023 AURA trial at Sauvessanges (850 m), rye produced almost **10 t/ha of straw** despite lodging [3]. It is the cereal for acid, poor, frost-prone mountain ground where wheat is less reliable [1][3].
 
-**Limits.** Two stand out. **Lodging** if nitrogen is excessive, and **ergot**, to which rye is the most sensitive cereal; ergot causes serious health problems for humans and animals [1]. The sclerotia limit is **0.5 g/kg of grain for human food** and **1 g/kg for animals** [1]. To limit sclerotia, avoid too frequent rye returns in the rotation; if a parcel is infested, plough it, avoid sowing a cereal for at least two years, and control grass weeds—vulpins are a host of ergot [1].
+**Limits.** Two stand out. **Lodging** if nitrogen is excessive, and **ergot**, to which rye is the most sensitive cereal; ergot causes serious health problems for humans and animals [1]. Ergot alkaloids can cause nausea, abdominal pain, muscle contractions, headaches, cardiovascular problems, hallucinations, convulsions, sensory disturbances and paralyses, and can lead to death after respiratory or cardiac arrest [11]. For unprocessed rye, the human-food limit for ergot sclerotia is **0.5 g/kg until 30 June 2025** and **0.2 g/kg from 1 July 2025** (Regulation (EU) 2024/1808) [11][12]; the animal-feed limit is **1 g/kg** [1]. To limit sclerotia, avoid too frequent rye returns in the rotation; if a parcel is infested, plough it, avoid sowing a cereal for at least two years, and control grass weeds—vulpins are a host of ergot [1]. Cleaning does not guarantee removal: contamination can occur after cleaning through fragments or dust, and drought can change the shape or colour of ergot so routine cleaning misses it [11].
 
 **Altitude and frost.** Météo-France 1991–2020 normals: **Aurillac (632 m)** has 4.3 April frost days, 0.5 in May and 70.6 frost days/year; **Le Puy-Loudes (833 m)** has 9.0 in April, 1.6 in May and 104.1/year; **Le Mont-Dore BG (1,050 m)** has 102.7/year, 1.7 in May and 3.9 in October; **Chastreix (1,385 m)** has 121.2/year, 3.6 in May and 4.7 in October [4][5][6][7]. AP3C's Haute-Loire sheet gives the last spring frost (Tmin < 0 °C) in 2020 as 27 April at Fontannes, 1 May at Le Puy-Loudes and 7 May at Landos, and notes that exposure matters more than altitude: a valley-bottom parcel is more frost-prone than a dome [8]. **Altitude changes everything:** rye resists winter and spring frosts [1], which is why it remains the cereal of the high, acid Auvergne plateaus even where wheat and barley struggle.
 
@@ -102,8 +114,8 @@ Rye (*Secale cereale*) is described by the Céréales Montagne bulletin as **the
 - **Harvest maturity.** Grain maturity is reached at **14.5% moisture** [2].
 - **Trial harvest dates.** 19 July 2023 at 600 m (Moureuille) and 2 August 2023 at 850 m (Sauvessanges) [3].
 - **Straw.** The 850 m trial measured almost 10 t/ha of straw for rye despite lodging [3].
-- **Ergot.** Clean grain and remove sclerotia; the limit is 0.5 g/kg for human food and 1 g/kg for animals [1]. Do not feed or mill grain above the limit.
-- **Storage.** The sources opened give no storage temperature or humidity setpoint beyond harvest maturity at 14.5% [2]; keep grain dry and ventilated (general practice) [NON SOURCÉ].
+- **Ergot.** Clean grain and remove sclerotia; the human-food limit for unprocessed rye is 0.5 g/kg until 30 June 2025 and 0.2 g/kg from 1 July 2025 [11][12]; the animal-feed limit is 1 g/kg [1]. Do not feed or mill grain above the limit.
+- **Storage.** The sources opened give no storage temperature or humidity setpoint beyond harvest maturity at 14.5% [2].
 
 ## Seed Saving
 
@@ -111,11 +123,12 @@ The bulletin is explicit: **lignée varieties** (D. Rubin, Dukato) are cheaper a
 
 ## ⚠ MANDATORY PREPARATION
 
-**Ergot sclerotia are toxic to humans and animals; clean rye grain before milling or feeding.**
+**Ergot sclerotia are toxic to humans and animals. Cleaning does not guarantee removal, and cooking does not make an ergot-contaminated grain edible.**
 
-- **Limits.** The quantity of sclerotia must not exceed **0.5 g/kg of grain for human food** and **1 g/kg of grain for animals** [1].
-- **Cleaning.** Remove black ergot sclerotia from the grain; do not use grain above the limit [1]. Rotate and plough infested parcels, avoid cereals for at least two years, and control grass weeds [1].
-- **Cooking.** Rye is eaten cooked or baked (bread, porridge); the sources opened do not give a cooking protocol [NON SOURCÉ].
+- **Limits.** For unprocessed rye, the human-food limit for ergot sclerotia is **0.5 g/kg until 30 June 2025** and **0.2 g/kg from 1 July 2025** (Regulation (EU) 2024/1808) [11][12]; the animal-feed limit is **1 g/kg** [1].
+- **Health effects.** Ergot alkaloids can cause nausea, abdominal pain, muscle contractions, headaches, cardiovascular problems, hallucinations, convulsions, sensory disturbances and paralyses, and can lead to death after respiratory or cardiac arrest [11]. Children, pregnant women, unborn children and newborns are particularly vulnerable [11].
+- **Cleaning does not guarantee removal.** Inadequate removal before milling can carry alkaloids into flour; contamination can also occur after cleaning through fragments or dust from ergot, and drought can change the shape or colour of ergot so routine cleaning misses it [11]. Consumers cannot recognise ergot alkaloids in flour or bread; only chemical analysis can detect them [11]. Remove black sclerotia, do not use grain above the limit, rotate and plough infested parcels, avoid cereals for at least two years, and control grass weeds [1].
+- **Cooking does not make contaminated grain edible.** Ergot alkaloids are not totally eliminated by processing: in bread-making trials they were strongly reduced but only partly destroyed by cooking [13]. Do not rely on cooking to detoxify grain above the limit.
 - **Emergency.** If someone becomes ill after eating rye products, call **15** or **112**; for poisoning call the Centre antipoison de Lyon at **04 72 11 69 11** (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 
 ## Sources
@@ -130,5 +143,8 @@ The bulletin is explicit: **lignée varieties** (D. Rubin, Dukato) are cheaper a
 8. Chambre d'agriculture de la Haute-Loire / projet AP3C (SIDAM Massif central). *Les céréales d'hiver en Haute-Loire : quelles conséquences agro-climatiques sur mon département ?* 2022. https://www.sidam-massifcentral.fr/wp-content/uploads/2022/08/Fiche-HAUTE-LOIRE-ce%CC%81re%CC%81ales.pdf (T2; opened 2026-12-18)
 9. DRAAF Auvergne-Rhône-Alpes / Cluster Bio Auvergne-Rhône-Alpes. *Livre blanc 2024 — Céréales alternatives : défis et opportunités pour l'industrie agroalimentaire.* 2024. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/livre_blanc_2024__clusterbio_cereales2ndaires.pdf (T1; opened 2026-12-18)
 10. Chambre d'agriculture de Saône-et-Loire. *Culture du seigle en zone allaitante d'élevage.* July 2026. https://saoneetloire.chambres-agriculture.fr/fileadmin/user_upload/232_chambre_dagriculture_de_saone-et-loire/6-Documents/Seigle_zone_allaitante_2026.pdf (T2; opened 2026-12-18)
+11. German Federal Institute for Risk Assessment (BfR). *Questions and answers on ergot alkaloids in cereal products.* 27 July 2024. https://www.bfr.bund.de/cm/349/questions-and-answers-on-ergot-alkaloids-in-cereal-products.pdf (T1; opened 2026-12-18)
+12. Commission Regulation (EU) 2024/1808 of 1 July 2024 amending Regulation (EU) 2023/915 as regards the application date of lower maximum levels for ergot sclerotia and ergot alkaloids in food. OJ L, 2024/1808, 2.7.2024. https://eur-lex.europa.eu/eli/reg/2024/1808/oj (T1; the 0.5 → 0.2 g/kg change for unprocessed rye from 1 July 2025 is quoted in BfR FAQ [11]; ELI URL for reference)
+13. Chambre d'agriculture du Rhône. *Les vrai-faux de l'ergot (version 2025).* 2025. https://rhone.chambres-agriculture.fr/fileadmin/user_upload/306_chambre_dagriculture_du_rhone/Pages_thematiques/S_informer/PRODUIRE_ET_VENDRE/CULTURES_ET_FOURRAGES/PDF/Bulletin_Ergot_cereales__Vrai_Faux_2025.pdf (T2; opened 2026-12-18)
 
 Related: [crops index](../_index.md), [Auvergne hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

@@ -84,6 +84,30 @@ sources:
     publisher: Préfet du Cantal
     url: https://www.cantal.gouv.fr/actualites/novembre-2026/trichinella-britovi-recommandations
     tier: T1
+  - title: "Instruction technique DGAL/SDSSA/2024-609 du 06/11/2024 — prélèvements pour la recherche de larves de Trichinella spp. (porcins domestiques, sangliers, équidés)"
+    publisher: Direction générale de l'alimentation (DGAL), Ministère de l'Agriculture
+    url: https://info.agriculture.gouv.fr/boagri/instruction-2024-609/telechargement
+    tier: T1
+  - title: "Fiche n°7 — Produits de la chasse, gibier sauvage (mise à jour septembre 2012)"
+    publisher: DRAAF Auvergne-Rhône-Alpes (Ministère de l'Agriculture)
+    url: https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf
+    tier: T1
+  - title: "Information / Prévention — Échinococcose alvéolaire"
+    publisher: Centre national de référence Échinococcoses (CNR Echinococcoses)
+    url: https://cnr-echinococcoses.fr/information-prevention
+    tier: T1
+  - title: "Hépatite E : la maladie"
+    publisher: Santé publique France
+    url: https://www.santepubliquefrance.fr/hepatite-e/la-maladie
+    tier: T1
+  - title: "Hépatite E"
+    publisher: Santé.fr (Ministère de la Santé)
+    url: https://www.sante.fr/hepatite-e
+    tier: T1
+  - title: "Trichinellose"
+    publisher: Ministère de la Santé (sante.gouv.fr)
+    url: https://sante.gouv.fr/trichinellose
+    tier: T1
 common_names:
   - Red fox
   - Renard roux
@@ -91,10 +115,10 @@ common_names:
   - Goupil
 scientific_name: Vulpes vulpes
 legal_status: regulated
-season_normal: "2026-2027, informational only. Allier: 1 June 2026 to 28 February 2027; Puy-de-Dôme: 1 June 2026 to 28 February 2027 (from 1 June before the general opening only in the context of summer roe buck and early wild boar hunting); Haute-Loire: 13 September 2026 to 28 February 2027; Cantal: 13 September 2026 to 28 February 2027. ESOD groupe 2 (2026-2029): Allier, Cantal and Puy-de-Dôme whole department (Puy-de-Dôme except the campagnol zone, where only trapping with prior damage declaration); Haute-Loire except 40 listed communes."
-internal_cook_temp: "[NON SOURCÉ] — cook game meat through ('cuire à cœur') as recommended by Santé publique France; no French numeric target for fox was found in the sources opened. For wild boar the French target is 71 °C (Préfet du Cantal; Ministère de l'Agriculture)."
+season_normal: "2026-2027, informational only. Allier: 1 June 2026 to 28 February 2027; Puy-de-Dôme: 1 June 2026 to 28 February 2027 (from 1 June before the general opening only in the context of summer roe buck and early wild boar hunting); Haute-Loire: 13 September 2026 to 28 February 2027; Cantal: 13 September 2026 to 28 February 2027. ESOD groupe 2 (2026-2029): Allier, Cantal and Puy-de-Dôme whole department (Puy-de-Dôme except the campagnol zone, where only trapping with prior damage declaration); Haute-Loire except 40 listed communes. ESOD periods and methods (arrêté du 10 août 2026): all year trapping anywhere and déterrage with or without dog under the conditions of the arrêté du 18 mars 1982; shooting only on individual prefectoral authorisation from the general closing date to 31 March at latest, and beyond 31 March on land devoted to poultry farming; all destruction suspended in plots during preventive chemical vole control."
+internal_cook_temp: "74 °C at the core, held 5 minutes, measured with a thermometer at the thickest point. DGAL 2024-609 floor: 71 °C at the core at every point; DRAAF fiche n°7 (2012) / DGAL 2008: 74 °C / 5 min. Domestic freezing, smoking and salting do not inactivate Trichinella britovi. Never raw or dried fox meat."
 edibility_status: edible-when-prepared
-hazard_severity: high
+hazard_severity: lethal
 confusability_level: none
 preparation_required: true
 expert_id_required: false
@@ -120,7 +144,12 @@ The red fox is a regulated game species in France. The OFB "Les espèces chassab
 - **Puy-de-Dôme (63):** fox classified on the whole department except the communes classified in the zone of strong vole (*campagnol*) pullulation (53 communes listed); in those communes only destruction by trapping is authorised, subject to prior transmission of a damage declaration to the DDT du Puy-de-Dôme and to the Association départementale des piégeurs agréés du Puy-de-Dôme [9].
 - **Haute-Loire (43):** fox classified on the whole department except 40 listed communes (Allègre, Araules, Auvers, Autrac, Beaulieu, Bessamorel, Bonneval, Chaudeyrolles, Champclause, Fay-sur-Lignon, Fix-Saint-Geneys, Freycenet-la-Cuche, Freycenet-la-Tour, La Besseyre-Saint-Mary, La Chapelle-Geneste, Landos, Le Bouchet-Saint-Nicolas, Le Pertuis, Le Vernet, Les Vastres, Malrevers, Malvières, Mézères, Monlet, Moudeyres, Pinols, Queyrières, Rosières, Saint-André-de-Chalencon, Saint-Front, Saint-Jean-de-Nay, Saint-Julien-d'Ance, Saint-Julien-du-Pinet, Saint-Paul-de-Tartas, Saint-Privat-d'Allier, Saugues, Sembadel, Siaugues-Sainte-Marie, Vazeilles-Limandre, Yssingeaux) [9].
 
-These dates and classifications change. **Know the current prefectural order and your local regulations; this is not legal advice.** The sources opened here cite no general survival or emergency exemption; default to the regulated season. A quick, humane kill and full use of the animal are the ethical minimum. Before any meat is placed on the market, an initial examination of the venaison by a trained hunter is obligatory [7].
+**ESOD periods and methods (arrêté du 10 août 2026, article 1er, 2°) [9]:**
+- The fox may be **trapped all year anywhere** ("piégé en tout lieu") and **déterré with or without dog** all year, under the conditions of the arrêté du 18 mars 1982 [9].
+- It may be **destroyed by shooting** only on an **individual prefectoral authorisation**, between the general closing date and **31 March at latest**, and beyond 31 March only on land devoted to poultry farming ("terrains consacrés à l'élevage avicole") [9].
+- All destruction by shooting, trapping or déterrage under this arrêté is **suspended in plots where preventive chemical vole control is carried out**, for the duration of those operations [9].
+
+So "year-round" is supported for trapping and déterrage, not for shooting. These dates and classifications change. **Know the current prefectural order and your local regulations; this is not legal advice.** The sources opened here cite no general survival or emergency exemption; default to the regulated season. A quick, humane kill and full use of the animal are the ethical minimum. Before any meat is placed on the market, an initial examination of the venaison by a trained hunter is obligatory [7].
 
 **Battue safety.** In the Puy-de-Dôme rules, every participant in a battue must wear a high-visibility orange garment; the organiser gives safety instructions; a battue at big game needs at least three participants; a battue register is obligatory; safety angles of 30° are taught; the battue leader can refuse a hunter visibly under the influence of alcohol or drugs [16]. Other departments may differ.
 
@@ -132,11 +161,9 @@ The red fox (*Vulpes vulpes*) is a carnivore of the family Canidae, present thro
 
 The AURA atlas gives 98,586 observations in 3,773 communes, 1,880 observers, first observation 1900, last observation 2026 [8]. The atlas covers the whole Auvergne-Rhône-Alpes region [8].
 
-**Identification.** The red fox has a reddish coat and a bushy white-tipped tail [NON SOURCÉ — general field description]. It is not easily confused with another game species [NON SOURCÉ — general field distinction].
-
 ## Harvest
 
-Use only the weapon and method allowed by the current prefectural order and the ESOD rules. Hunting seasons are set by the prefectural orders [10][11][12][13]; ESOD destruction is governed by the arrêté du 10 août 2026, which sets periods, methods and departmental restrictions [9]. In the Puy-de-Dôme campagnol zone, only trapping is authorised for ESOD destruction, with a prior damage declaration [9]. In Haute-Loire, the 40 listed communes are excluded from the ESOD classification [9]. Aim for a quick kill [NON SOURCÉ — general practice]. Do not handle a fox bare-handed [1][2].
+Use only the weapon and method allowed by the current prefectural order and the ESOD rules. Hunting seasons are set by the prefectural orders [10][11][12][13]; ESOD destruction is governed by the arrêté du 10 août 2026, which sets periods, methods and departmental restrictions [9]. In the Puy-de-Dôme campagnol zone, only trapping is authorised for ESOD destruction, with a prior damage declaration [9]. In Haute-Loire, the 40 listed communes are excluded from the ESOD classification [9]. Do not handle a fox bare-handed [1][2].
 
 **Hygiene.** The Ministry of Agriculture says that for hunters, wearing disposable gloves is an effective prevention measure against human contamination (the "maladie des mains sales") [1]. The Anses/FDC-FNC Auvergne survey says dead foxes should be handled with gloves [2].
 
@@ -146,42 +173,47 @@ Use only the weapon and method allowed by the current prefectural order and the 
 2. **Avoid contact with fur, feces and soil.** *Echinococcus multilocularis* eggs are in fox feces and can stick to the fur; humans ingest them by hand-to-mouth contact after handling a fox or contaminated soil [1][3]. Keep hands away from your face; wash hands with soap after handling [1][2].
 3. **Eviscerate and cool.** Eviscerate as soon as possible; the DGAL recommends within 2 hours for large game [14], and the CGAAER gives 0–7 °C for large game refrigeration [15]. For a fox, treat it as small game for cooling: 0–4 °C [15]. Use the cold chain [14].
 4. **Do not wash the eviscerated carcass with a hose** [14]. If the animal is very soiled, external washing before evisceration is necessary; rinsing the inside of the carcass is prohibited [15].
-5. **Check the carcass.** The FDC 63 says hunters participate in Anses research on zoonoses such as alveolar echinococcosis and baylisascariasis transmitted by the fox and raccoon [7]. Do not eat an animal that looked sick or was found dead [NON SOURCÉ — general practice].
+5. **Check the carcass.** The FDC 63 says hunters participate in Anses research on zoonoses such as alveolar echinococcosis and baylisascariasis transmitted by the fox and raccoon [7]. Do not eat an animal that looked weak or sick or was found dead [17].
 
 ## Skinning
 
-Wear disposable gloves; keep the pelt away from your face and food; wash hands and forearms afterwards [1][2]. Clean the knife and board afterwards [NON SOURCÉ — general hygiene]. Dispose of the pelt and offal away from food and water [NON SOURCÉ — general hygiene].
+Wear disposable gloves; keep the pelt away from your face and food; wash hands and forearms afterwards [1][2]. Clean the knife and board afterwards [1][23]. Keep the pelt and offal away from food and water and respect kitchen hygiene to avoid cross-contamination [1].
 
 ## Butchering
 
-Wear gloves; cut on a clean board with a clean knife; wash hands, knife and board afterwards [1][2]. Keep raw meat away from cooked meat [NON SOURCÉ — general hygiene]. Fox meat is not a common table meat in France [NON SOURCÉ — culinary custom]; if eaten, treat it as game meat and cook it through [17].
+Wear gloves; cut on a clean board with a clean knife; wash hands, knife and board afterwards [1][2]. Keep raw meat away from cooked meat [1]. The Anses report notes that fox is not usually eaten in France and that eating fox without basic hygiene and preparation rules is a route for hepatitis E virus, *Trichinella* spp. and *Toxoplasma gondii* [3]. If eaten, treat it as game meat and cook it through [17].
 
 ## Preserving
 
-- **Cold chain:** refrigerate rapidly at 0–4 °C for small game [15]; keep the cold chain during transport [14]. Use the meat promptly; no specific shelf-life figure was found in the French sources opened [NON SOURCÉ].
-- **Freezing:** domestic freezing does not inactivate *Echinococcus multilocularis* eggs [1][2]. Freezing is storage, not cooking [NON SOURCÉ — general principle].
-- **Cooking:** cook game meat through before eating [17]. For vegetables and berries collected near the ground in endemic areas, the Ministry says cooking above 60 °C is the only domestic way to eliminate the parasite; the Anses/FDC-FNC survey recommends cooking at 70 °C for 5 minutes [1][2]. Washing, vinegar, alcohol or diluted bleach do not guarantee elimination [1][2].
-- **Raw or cured fox meat:** no French source opened here gives a validated inactivation step; treat raw or cured fox meat with caution [NON SOURCÉ].
+- **Cold chain:** refrigerate rapidly at 0–4 °C for small game [15]; keep the cold chain during transport [14].
+- **Freezing:** domestic freezing does not inactivate *Echinococcus multilocularis* eggs [1][2] and does not reliably inactivate *Trichinella britovi* [20][21]; freezing is storage, not a cooking step.
+- **Cooking:** cook to **74 °C at the core, held 5 minutes**, measured with a thermometer at the thickest point [20][21]. The DGAL 2024-609 floor is 71 °C at the core at every point [20]; the DRAAF fiche n°7 (2012) gives 74 °C / 5 min for trichinella [21]. For vegetables and berries collected near the ground in endemic areas, the strictest rule is **15 minutes at 70 °C or 1 minute at 100 °C** (CNR) [22]; the Ministry says cooking above 60 °C [1] and the Anses/FDC-FNC survey recommends 70 °C for 5 minutes [2]. Washing, vinegar, alcohol or diluted bleach do not guarantee elimination [1][2][22].
+- **Raw or cured fox meat:** **never eat raw or dried fox meat.** No French source opened here gives a validated inactivation step for raw or cured fox meat; *T. britovi* is not reliably inactivated by freezing, smoking or salting [20][21][25], so cook to 74 °C at the core for 5 minutes [21].
 
 ## ⚠ DISEASE & PARASITE
 
-> ⚠ **ALVEOLAR ECHINOCOCCOSIS (*Echinococcus multilocularis*), RABIES, MANGE (*Sarcoptes scabiei* var. *vulpes*) AND *TOXOCARA CANIS* — a fox can carry a larval tapeworm that causes a severe liver disease in humans; rabies is lethal but France is free of terrestrial rabies**
+> ⚠ **ALVEOLAR ECHINOCOCCOSIS (*Echinococcus multilocularis*, potentially fatal), TRICHINELLOSIS (*Trichinella britovi*), RABIES, MANGE (*Sarcoptes scabiei* var. *vulpes*) AND *TOXOCARA CANIS* — a fox can carry a larval tapeworm that causes a severe liver disease in humans; rabies is lethal but France is free of terrestrial rabies**
 >
-> **Screening checklist (ALL must hold; appearance does NOT rule out *Echinococcus*):**
-> - The fox was shot alive and looked healthy; it was not found dead [1][2]
-> - No obvious mange or abnormal behaviour [NON SOURCÉ — general observation]
+> **Screening checklist (ALL must hold; appearance does NOT rule out *Echinococcus* or *Trichinella*):**
+> - The fox was shot alive and looked healthy; it was not found dead [1][2][17]
+> - No obvious mange or weakness [3][17]
 > - You wear disposable gloves and wash hands after handling [1][2]
 >
 > **Do NOT use if ANY of these are present (disqualifying traits):**
-> - The fox was found dead [NON SOURCÉ — general practice]; dead foxes should be handled with gloves [2]
-> - Obvious mange or abnormal behaviour [NON SOURCÉ — general observation]
+> - The fox was found dead [2][17]; dead foxes should be handled with gloves [2]
+> - Obvious mange or weakness [3][17]
 > - You cannot wear gloves or wash hands [1][2]
+> - You intend to eat the meat raw or dried [20][21][25]
 >
-> **Confusable with:** no visible look-alike — *Echinococcus* eggs are microscopic and the fox is asymptomatic [1]; rabies cannot be excluded by appearance [5]; *Sarcoptes* and *Toxocara* are microscopic or burrowing [3].
+> **Confusable with:** no visible look-alike — *Echinococcus* eggs are microscopic and the fox is asymptomatic [1]; *Trichinella* larvae are microscopic and the animal is generally asymptomatic [25]; rabies cannot be excluded by appearance [5]; *Sarcoptes* and *Toxocara* are microscopic or burrowing [3].
 >
-> **Verdict:** Wear disposable gloves, wash hands, cook meat through, and do not handle dead foxes bare-handed. If bitten or scratched by a fox, wash the wound and seek urgent medical advice; only centres antirabiques can prescribe rabies post-exposure treatment [5]. If someone may have eaten suspect meat, call 15 or the Lyon centre antipoison (04 72 11 69 11); 112 reaches the emergency services (see [`../../../_france/_index.md`](../../../_france/_index.md)).
+> **Verdict:** Wear disposable gloves, wash hands, cook meat to 74 °C at the core for 5 minutes, never eat raw or dried fox meat, and do not handle dead foxes bare-handed. If bitten or scratched by a fox, wash the wound and seek urgent medical advice; only centres antirabiques can prescribe rabies post-exposure treatment [5]. If someone may have eaten suspect meat, call 15 or the Lyon centre antipoison (04 72 11 69 11); 112 reaches the emergency services (see [`../../../_france/_index.md`](../../../_france/_index.md)).
 
-**Alveolar echinococcosis.** The Ministry of Agriculture says alveolar echinococcosis is a parasitic zoonosis caused by the larva of the tapeworm *Echinococcus multilocularis*; in France the disease is rare but serious at diagnosis, with about 30 cases per year and a very long clinical latency, estimated at 10–15 years between contamination and first symptoms [1]. The definitive hosts are carnivores, mainly the fox and to a lesser extent dogs and cats [1]. The eggs are very resistant: at low temperature and high humidity they can survive and remain infective for more than a year in the environment [1]. Even intensive washing cannot guarantee complete elimination of eggs on the surface; only cooking above 60 °C of fruits and vegetables eliminates the risk and is the only domestic method of elimination; domestic freezing does not inactivate the eggs [1]. Transmission to humans is exclusively oral [1]. The Ministry says hunters should wear disposable gloves, wash hands before preparing a meal and after contact with animals or soil, wash fruits and vegetables with drinking water, and give dogs and cats regular praziquantel treatment in endemic areas [1]. The Ministry notes that cases reside very largely in Franche-Comté, Burgundy, Rhône-Alpes and Auvergne (endemic zone) [1].
+**Alveolar echinococcosis.** The Ministry of Agriculture says alveolar echinococcosis is a parasitic zoonosis caused by the larva of the tapeworm *Echinococcus multilocularis*; in France the disease is rare but serious at diagnosis, with about 30 cases per year and a very long clinical latency, estimated at 10–15 years between contamination and first symptoms [1]. The Anses/FDC-FNC survey describes it as a "maladie hépatique grave, potentiellement mortelle" (serious, potentially fatal liver disease) [2]. The definitive hosts are carnivores, mainly the fox and to a lesser extent dogs and cats [1]. The eggs are very resistant: at low temperature and high humidity they can survive and remain infective for more than a year in the environment [1]. Even intensive washing cannot guarantee complete elimination of eggs on the surface; only cooking above 60 °C of fruits and vegetables eliminates the risk and is the only domestic method of elimination; domestic freezing does not inactivate the eggs [1]. Transmission to humans is exclusively oral [1]. The Ministry says hunters should wear disposable gloves, wash hands before preparing a meal and after contact with animals or soil, wash fruits and vegetables with drinking water, and give dogs and cats regular praziquantel treatment in endemic areas [1]. The Ministry notes that cases reside very largely in Franche-Comté, Burgundy, Rhône-Alpes and Auvergne (endemic zone) [1]. The CNR gives the stricter cooking rule for wild plants picked near the ground: **1 minute at 100 °C or 15 minutes at 70 °C**; heat destroys the eggs; freezing, alcohol, vinegar and bleach do not kill the parasite [22]. This entry retains the stricter CNR rule (15 min at 70 °C or 1 min at 100 °C) and notes the Ministry's >60 °C [1] and the Anses/FDC-FNC survey's 70 °C for 5 minutes [2] as other sources.
+
+**Trichinellosis.** The Ministry of Health says *Trichinella* can infest almost all carnivorous and omnivorous mammals; in France it is found notably in horse, wild boar, pig, but also lynx, **fox**, bear, badger, polecat, birds, dog, cat, rat and humans; in animals its presence is generally asymptomatic [25]. Human infections in France are linked to *Trichinella spiralis*, *T. pseudospiralis* or *T. britovi* [25]. The Ministry says sufficient cooking of meat (71 °C, grey meat at the centre) is the ideal prevention method; freezing meat is not sufficient to eliminate the risk; for cured meats, only cooked products destroy trichinellae; salting and smoking are not sanitising techniques [25]. The DGAL instruction 2024-609 says meat of wild boar and other meats likely to contain *Trichinella* must be examined, and that when testing is not required, meat must be cooked through ("au minimum : 71°C à cœur en tout point"); domestic freezing is not considered a sanitising method [20]. The DRAAF fiche n°7 says freezing does not guarantee inactivation (some French trichinellae resist -35 °C for 10 h), salting and smoking do not inactivate trichinella, and only cooking through eliminates the risk (74 °C / 5 min) [21]. The Cantal prefecture says freezing, smoking and salting do not reduce the risk sufficiently for consumers [19]. This entry therefore requires 74 °C at the core for 5 minutes and prohibits raw or dried fox meat.
+
+**Hepatitis E.** Santé publique France lists meat and offal of wild boar and red deer, especially the fressure (heart, spleen, liver, lungs), among the foods involved, and suspects hand-to-mouth transmission in hunters [23]. Santé.fr names raw or undercooked meat of pork, wild boar, roe deer and red deer, "mais aussi des lapins et des lièvres", and says foods containing raw pork, wild boar or roe deer liver must be cooked through; anyone who handled pork, wild boar, roe deer or red deer meat must wash their hands [24]. The Anses report lists hepatitis E virus among the agents linked to eating fox without basic hygiene and preparation rules [3]. The opened hepatitis E pages do not name fox specifically [23][24]. Apply the same hygiene: gloves, wash hands, cook through, and do not eat raw offal.
 
 **Auvergne survey.** The Anses/FDC-FNC survey (2019-2023) collected more than 600 foxes shot by hunters in 8 departments over 4 years [2]. It confirmed the presence of *E. multilocularis* in Cantal and Puy-de-Dôme with a prevalence of 10–15% [2]. It found a very low prevalence (<5%) in Corrèze, Haute-Loire, Aveyron and Lozère, which was the first detection of *E. multilocularis* in those departments [2]. No infected fox was found in Lot [2]. Allier was not among the eight departments sampled [2]. The survey recommends handling dead foxes with gloves, washing hands after handling animals, cooking food collected near the ground at 70 °C for 5 minutes in high-endemic areas, and monthly praziquantel treatment of domestic carnivores [2].
 
@@ -193,18 +225,19 @@ Wear gloves; cut on a clean board with a clean knife; wash hands, knife and boar
 
 ## ⚠ MANDATORY PREPARATION
 
-**Cooking temperature:** no French numeric target for fox was found in the sources opened. Santé publique France recommends cooking game meat through ("cuire à cœur la viande de gibier avant de la consommer") [17]. For wild boar the French target is 71 °C at the centre [19]. **Use a thermometer and cook the meat through; do not eat it raw or pink [NON SOURCÉ — general practice].**
+**Cooking temperature:** **74 °C at the core, held 5 minutes**, measured with a thermometer at the thickest point. The DGAL 2024-609 floor is **71 °C at the core at every point** [20]; the DRAAF fiche n°7 (2012) and DGAL 2008 give **74 °C / 5 min** for trichinella [21]. Santé publique France says to cook game meat through ("cuire à cœur la viande de gibier avant de la consommer") [17]; the hepatitis E sources also require cooking through [23][24]. **Never raw, pink, dried or cured. Never eat raw or dried fox meat** [20][21][25].
 
 **Mandatory steps:**
 1. **Wear disposable gloves** for handling, dressing and skinning [1][2].
-2. **Wash hands** with soap after handling; wash hands before preparing a meal [1][2].
-3. **Cook meat through** before eating [17].
-4. **Clean tools and surfaces** after handling raw meat [NON SOURCÉ — general hygiene].
-5. **Do not handle dead foxes bare-handed** [2].
+2. **Wash hands** with soap after handling; wash hands before preparing a meal [1][2][23][24].
+3. **Cook meat to 74 °C at the core for 5 minutes** before eating [17][20][21].
+4. **Clean tools and surfaces** after handling raw meat [1][23].
+5. **Do not handle dead foxes bare-handed** [2][17].
 6. **Treat dogs and cats with praziquantel monthly in endemic areas** [1][2].
-7. **Cook fruits, vegetables and berries collected near the ground above 60 °C (Ministry) or 70 °C for 5 minutes (Anses/FDC-FNC survey) in high-endemic areas** [1][2].
+7. **Cook fruits, vegetables and berries collected near the ground:** **15 minutes at 70 °C or 1 minute at 100 °C** (CNR, strictest rule retained) [22]; the Ministry says above 60 °C [1] and the Anses/FDC-FNC survey says 70 °C for 5 minutes [2].
+8. **Never eat raw or dried fox meat** [20][21][25].
 
-**Never eat:** raw or undercooked fox meat; meat from a fox found dead or that looked sick; meat with an abnormal smell or major abnormalities [NON SOURCÉ — general practice].
+**Never eat:** raw or undercooked fox meat; raw or dried fox meat; meat from a fox found dead or that looked weak/sick [17]; meat with an abnormal smell or major abnormalities [14]; raw offal [23][24].
 
 ## Sources
 
@@ -227,5 +260,11 @@ Wear gloves; cut on a clean board with a clean knife; wash hands, knife and boar
 17. Santé publique France. *Tularémie — La maladie.* Updated 1 October 2019. https://www.santepubliquefrance.fr/tularemie/la-maladie (T1; opened 2026-12-18)
 18. Office français de la biodiversité (OFB). *Les espèces chassables.* https://ofb.gouv.fr/les-especes-chassables (T1; opened 2026-12-18)
 19. Préfet du Cantal. *TRICHINELLA BRITOVI : Recommandations.* Published 4 December 2026, updated 10 December 2026. https://www.cantal.gouv.fr/actualites/novembre-2026/trichinella-britovi-recommandations (T1; opened 2026-12-18)
+20. Direction générale de l'alimentation (DGAL), Ministère de l'Agriculture. *Instruction technique DGAL/SDSSA/2024-609 du 06/11/2024 — prélèvements pour la recherche de larves de Trichinella spp. (porcins domestiques, sangliers, équidés).* https://info.agriculture.gouv.fr/boagri/instruction-2024-609/telechargement (T1; opened 2026-12-18)
+21. DRAAF Auvergne-Rhône-Alpes (Ministère de l'Agriculture). *Fiche n°7 — Produits de la chasse, gibier sauvage.* Updated September 2012. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf (T1; opened 2026-12-18)
+22. Centre national de référence Échinococcoses (CNR Echinococcoses). *Information / Prévention.* https://cnr-echinococcoses.fr/information-prevention (T1; opened 2026-12-18)
+23. Santé publique France. *Hépatite E : la maladie.* Updated 24 July 2025. https://www.santepubliquefrance.fr/hepatite-e/la-maladie (T1; opened 2026-12-18)
+24. Santé.fr (Ministère de la Santé). *Hépatite E.* Published 13 August 2026. https://www.sante.fr/hepatite-e (T1; opened 2026-12-18)
+25. Ministère de la Santé (sante.gouv.fr). *Trichinellose.* Published 24 April 2015, updated 2 August 2024. https://sante.gouv.fr/trichinellose (T1; opened 2026-12-18)
 
 Related: [game-animals index](../_index.md), [hazards index](../../hazards/_index.md), [France layer](../../../_france/_index.md).

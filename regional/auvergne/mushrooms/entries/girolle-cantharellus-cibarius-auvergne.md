@@ -72,6 +72,22 @@ sources:
     publisher: Service-Public.fr (DILA)
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
     tier: T1
+  - title: "Confusions : Cortinarius orellanus"
+    publisher: SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes
+    url: https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL1.HTM
+    tier: T2
+  - title: "Prise en charge des intoxications par les champignons en Normandie — Fiche 6 : Syndrome orellanien"
+    publisher: ARS Normandie (édition janvier 2016)
+    url: https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf
+    tier: T1
+  - title: "Cortinarius orellanus Fr."
+    publisher: SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes
+    url: https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL0.HTM
+    tier: T2
+  - title: "Cortinarius speciosissimus Cooke (Cortinarius rubellus)"
+    publisher: SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes
+    url: https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CSPECIO0.HTM
+    tier: T2
 common_names:
   - Girolle
   - Chanterelle commune
@@ -81,8 +97,8 @@ fruiting_season: late spring to autumn; LPO June–November, GMBVS from May to m
 fruiting_substrate: on the ground in woods, mycorrhizal with deciduous and coniferous trees (oak, beech, hornbeam, birch, chestnut, hazel, fir, pine); never on wood; not in dense tufts [4][12][13][15][2]
 cook_required: true
 edibility_status: edible-when-prepared
-hazard_severity: high
-confusability_level: high
+hazard_severity: lethal
+confusability_level: deadly-lookalike-exists
 preparation_required: true
 expert_id_required: true
 field_id_not_appropriate: true
@@ -94,7 +110,7 @@ review_status: draft
 
 ## ⚠ POSITIVE-ID SAFETY GATE
 
-> ⚠ **GIROLLE vs. FAUX-CLITOCYBE LUMINEUX — a toxic look-alike with true gills and a strong unpleasant smell can cause severe vomiting, diarrhoea and vertigo; the false chanterelle has true gills and soft flesh**
+> ⚠ **GIROLLE vs. FAUX-CLITOCYBE LUMINEUX AND CORTINAIRE — toxic look-alikes with true gills; *Omphalotus* causes severe vomiting, diarrhoea and vertigo, and *Cortinarius orellanus* / *C. rubellus* destroy the kidneys weeks later**
 >
 > **Positive-ID checklist (ALL must hold):**
 > - **False gills, not true gills.** The underside has thick, blunt, forked, decurrent folds, often interveined, the same colour as the cap; never thin, sharp, crowded blades [12][13][15][4][1].
@@ -113,9 +129,10 @@ review_status: draft
 > - **A strong unpleasant smell** [3][12]
 > - **Soft, thin flesh with true, repeatedly forked gills, on conifer stumps or debris** (false chanterelle, *Hygrophoropsis aurantiaca*) [4][14]
 > - **Gills with a white ring and a volva** (the *Amanita* pattern) [1][8]
+> - **True rusty gills, a rusty spore print, a cortina on the stem, or a smell of radish** (the *Cortinarius* pattern — *C. orellanus* / *C. rubellus*) → never eat; see the [cortinaire hazard entry](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md) [17][18]
 > - **Old, decayed or insect-damaged flesh;** a bag mixing several species; identification only by a phone recognition app [8][1]
 >
-> **Confusable with:** *Omphalotus illudens* (documented at Saint-Babel, 63) and *O. olearius* → true thin, crowded, decurrent gills; dense tufts on wood, roots or tree bases; saffron-yellow flesh; strong unpleasant smell → resinoid syndrome: gastrointestinal troubles, sometimes severe, with vertigo and sometimes nervous disorders; sometimes a cholinergic syndrome; onset usually 30 minutes to 3 hours, up to 8 hours with *O. olearius* [3][4][5][1]. *Hygrophoropsis aurantiaca* (false chanterelle) → true thin, repeatedly forked gills that detach in a block; soft flesh; slender elastic stem; on conifer stumps or debris → SFMU calls it edible; LPO calls it a mediocre edible with purgative effects; GMBVS calls it non-toxic but gastronomically worthless [4][14][12][15].
+> **Confusable with:** *Omphalotus illudens* (documented at Saint-Babel, 63) and *O. olearius* → true thin, crowded, decurrent gills; dense tufts on wood, roots or tree bases; saffron-yellow flesh; strong unpleasant smell → resinoid syndrome: gastrointestinal troubles, sometimes severe, with vertigo and sometimes nervous disorders; sometimes a cholinergic syndrome; onset usually 30 minutes to 3 hours, up to 8 hours with *O. olearius* [3][4][5][1]. *Hygrophoropsis aurantiaca* (false chanterelle) → true thin, repeatedly forked gills that detach in a block; soft flesh; slender elastic stem; on conifer stumps or debris → SFMU calls it edible; LPO calls it a mediocre edible with purgative effects; GMBVS calls it non-toxic but gastronomically worthless [4][14][12][15]. *Cortinarius orellanus* and *C. rubellus* (deadly) → true rusty gills, rusty spore print, white fugacious cortina, smell of radish (*C. orellanus*), rusty or fawn cap; late summer–autumn in deciduous woods (*C. orellanus*) or wet conifer woods (*C. rubellus*) → orellanine poisoning: digestive troubles 1–3 days after ingestion (may pass unnoticed), then remission, then acute kidney failure 3 to 20 days after ingestion; frequent chronic or terminal renal failure; dialysis or transplant [17][18]. See the [cortinaire hazard entry](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md).
 >
 > **Verdict:** Positive ID on every checklist item, confirmed by an expert who has the specimen in hand, or do not consume. **This species must never be eaten on field identification alone.** If anyone may have eaten a suspect mushroom, call 15 or the Lyon centre antipoison (04 72 11 69 11) now — do not wait for symptoms [1][8][16].
 
@@ -123,7 +140,23 @@ This entry is not medical advice. It is commonly taught field guidance for when 
 
 ## ☠ Deadly Look-Alikes
 
-The opened sources name **no deadly look-alike for *Cantharellus cibarius*.** The toxic look-alike is *Omphalotus illudens* / *O. olearius* (resinoid syndrome, sometimes cholinergic); *Hygrophoropsis aurantiaca* is a non-toxic or mildly purgative look-alike [3][4][5][12][14][15]. The MNHN says the false clitocybe (*O. olearius*) is sometimes confused with girolles and causes nausea, abdominal pain and vomiting [1]. The SFMU says *Omphalotus* is confused with *C. cibarius* and *H. aurantiaca* [3][4]. The MNHN says girolles have irregular, forked folds and grow on the ground, while the false clitocybe has true gills and grows in tufts on dead wood or buried roots [1].
+The SFMU lists the girolle (*Cantharellus cibarius*) among the confusions of *Cortinarius orellanus* [17], which with *C. rubellus* (= *C. speciosissimus*) causes orellanine poisoning and kidney failure — a **deadly look-alike** [17][18]. The other toxic look-alike is *Omphalotus illudens* / *O. olearius* (resinoid syndrome, sometimes cholinergic); *Hygrophoropsis aurantiaca* is a non-toxic or mildly purgative look-alike [3][4][5][12][14][15]. The MNHN says the false clitocybe (*O. olearius*) is sometimes confused with girolles and causes nausea, abdominal pain and vomiting [1]. The SFMU says *Omphalotus* is confused with *C. cibarius* and *H. aurantiaca* [3][4]. The MNHN says girolles have irregular, forked folds and grow on the ground, while the false clitocybe has true gills and grows in tufts on dead wood or buried roots [1].
+
+### ☠ *Cortinarius orellanus* and *Cortinarius rubellus* (deadly)
+
+| Check | *Cantharellus cibarius* | *Cortinarius orellanus* / *C. rubellus* |
+|---|---|---|
+| Underside | Thick, blunt, forked, decurrent folds, often interveined, same colour as cap [12][13][15][4] | True gills, first yellow or orange then rusty, distinctly spaced and ventricose (*C. orellanus*); pale ochre then fawn to intense rust (*C. rubellus*) [19][20] |
+| Spore print | Yellow-orange spores (GMBVS); print colour not given [15] | Rusty [19][20] |
+| Stem | Full, firm, yellow, paler at base; no ring, no volva [12][13][15] | White fugacious cortina (*C. orellanus*); fibrillose, full and firm, yellow-brown (*C. orellanus*); slightly thickened or bulbous at base, fibrillose-silky, lower part striped yellow (*C. rubellus*) [19][20] |
+| Smell | Fruity, apricot or mirabel [12][15][1][13] | Smell of radish (*C. orellanus*) [19] |
+| Cap | Yellow to orange-yellow, convex then depressed, margin wavy [12][13] | Rusty, orange-brown or fawn, campanulate to convex, often umbonate; fine downy scales (*C. orellanus*); fawn with paler margin (*C. rubellus*) [19][20] |
+| Habitat / season | On the ground in woods, mycorrhizal; late spring to autumn [12][15][2] | *C. orellanus*: late summer–autumn, deciduous woods (birches, oaks, chestnuts); *C. rubellus*: late summer–autumn, wet conifer woods (spruces), moss and bilberries [19][20] |
+| Outcome | Edible when cooked | Orellanine poisoning: digestive troubles 1–3 days after ingestion (may pass unnoticed), remission, then acute kidney failure 3 to 20 days after ingestion; frequent progression to chronic or terminal renal failure; dialysis or transplant [17][18][19][20] |
+
+The SFMU gives the discriminating traits of the girolle against *Cortinarius orellanus* as: "Absence de lames, mais plis interveinés, décurrents — Odeur fruitée" [17]. Full detail: [`cortinaire-orellanus-rubellus-auvergne`](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md) [18].
+
+**If in doubt, do not eat.**
 
 ### *Omphalotus illudens* and *Omphalotus olearius*
 
@@ -163,7 +196,7 @@ The opened sources name **no deadly look-alike for *Cantharellus cibarius*.** Th
 
 **Which species:** this entry covers *Cantharellus cibarius* (Girolle / Chanterelle commune). GMBVS mentions other *Cantharellus* species: *C. amethysteus* (violet scales on the cap, yellow-ochre folds), *C. friesii* (apricot, yellow-orange, folds and stem concolorous) and *C. pallens* (paler, folds fading toward the stem, white pruina when young, stem whitish yellowing when touched; less tasty and less fragrant) [15]. LPO mentions *C. amethysteus* (smaller, violet down on the cap, mountain beech woods) [12]. This entry covers *C. cibarius* only.
 
-**Red flags:** true thin, sharp, crowded gills; deep yellow-orange flesh throughout; a dense tuft on wood; a strong unpleasant smell = *Omphalotus* [3][4][12]. White gills with a ring and a volva = the *Amanita* pattern; see the [Amanite phalloïde / Amanite vireuse entry](../../hazards/entries/amanite-phalloide-virosa-auvergne.md) [1]. Soft flesh with thin, repeatedly forked gills on conifer debris = *H. aurantiaca* [4][14].
+**Red flags:** true thin, sharp, crowded gills; deep yellow-orange flesh throughout; a dense tuft on wood; a strong unpleasant smell = *Omphalotus* [3][4][12]. True rusty gills, a rusty spore print, a cortina on the stem, or a smell of radish = *Cortinarius orellanus* / *C. rubellus*; see the [cortinaire hazard entry](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md) [17][18]. White gills with a ring and a volva = the *Amanita* pattern; see the [Amanite phalloïde / Amanite vireuse entry](../../hazards/entries/amanite-phalloide-virosa-auvergne.md) [1]. Soft flesh with thin, repeatedly forked gills on conifer debris = *H. aurantiaca* [4][14].
 
 ## Habitat, Substrate & Fruiting (this biome)
 
@@ -198,6 +231,13 @@ Handling note: LPO says not to wash the girolle under water; it absorbs water li
 
 ## Toxicology of the Confusables
 
+### *Cortinarius orellanus* and *Cortinarius rubellus*
+
+- **Toxin:** orellanine and its derivatives [18][19][20].
+- **Course:** digestive troubles 1–3 days after ingestion (may pass unnoticed), then a remission, then acute kidney failure 3 to 20 days after ingestion; the ARS Normandie gives a long latency of **3 to 20 days** and a first symptom-free phase lasting "de 12 heures à 17 jours" [17][18][19][20].
+- **Outcome:** frequent progression to chronic, frequently terminal renal failure; dialysis or transplant [18][19][20]. The MNHN says survivors may need a kidney transplant or lifelong dialysis [1].
+- **Key point:** a mushroom meal in the week or the 2–3 weeks before can explain kidney signs even with no digestive episode [18]. See the [cortinaire hazard entry](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md).
+
 ### *Omphalotus illudens* and *Omphalotus olearius*
 
 - **Syndrome:** resinoid syndrome: gastrointestinal troubles, sometimes severe, with vertigo and sometimes nervous disorders; sometimes a cholinergic syndrome [3].
@@ -220,7 +260,7 @@ This is commonly taught first aid for when help is slow to arrive, not medical a
 3. **Do not make the person vomit, and do not give food or drink.** Rinse and clean the mouth. Milk is not an antidote [1].
 4. **Keep the evidence.** Keep the leftovers of the harvest for identification; take a photo of the harvest before cooking; note the times of the last meals and the first symptoms [1][8].
 5. **Give the poison centre or emergency services:** phone number and address of the victim, condition, time of ingestion, age, weight, allergies, medical history and current treatments, and first aid already given [1].
-6. **Expect a delay.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [8].
+6. **Expect a delay.** The ARS says the delay is variable, usually a few hours but can exceed 12 hours, and the person's condition can worsen quickly [8]. For *Cortinarius*, kidney failure can appear 3 to 20 days after the meal, sometimes with no digestive phase at all [18].
 
 ## Sources
 
@@ -240,5 +280,9 @@ This is commonly taught first aid for when help is slow to arrive, not medical a
 14. SMNF — Société Mycologique du Nord de la France. *Hygrophoropsis aurantiaca (Wülfen : Fr.) Maire — la fausse chanterelle, fausse girolle.* https://www.smnf.fr/wp-content/Photos_SMNF/Photos_SMNF_H/Texte_H_2/Hygrophoropsis_aurantiaca.htm (T2; opened 2026-12-18)
 15. GMBVS — Groupe Mycologique et Botanique du Val de Saône. *Chanterelle commune ou girolle.* https://gmbvs.fr/mycologie/chronique-du-cueilleur-de-champignons/CHANTERELLE-COMMUNE-OU-GIROLLE (T2; opened 2026-12-18)
 16. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* Verified 3 December 2026. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
+17. SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes. *Confusions : Cortinarius orellanus.* December 2019. https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL1.HTM (T2; opened 2026-12-18)
+18. ARS Normandie. *Prise en charge des intoxications par les champignons en Normandie — Fiche 6 : Syndrome orellanien.* Édition janvier 2016. https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf (T1; opened 2026-12-18)
+19. SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes. *Cortinarius orellanus Fr.* December 2019. https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CORELL0.HTM (T2; opened 2026-12-18)
+20. SFMU — Centre de toxicologie clinique, Pr Vincent Danel, Université Grenoble Alpes. *Cortinarius speciosissimus Cooke (Cortinarius rubellus).* December 2019. https://www.sfmu.org/toxin/CHAMPIGN/CHPGMONO/CSPECIO0.HTM (T2; opened 2026-12-18)
 
-Related: [mushrooms index](../_index.md), [mushroom doctrine and deadly-look-alike matrix](../../mushrooms/_index.md), [France layer](../../../_france/_index.md).
+Related: [mushrooms index](../_index.md), [mushroom doctrine and deadly-look-alike matrix](../../mushrooms/_index.md), [cortinaire hazard entry](../../hazards/entries/cortinaire-orellanus-rubellus-auvergne.md), [France layer](../../../_france/_index.md).

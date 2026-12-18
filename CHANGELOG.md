@@ -96,16 +96,16 @@ serious errors in entries it had passed. It was never a human sign-off._
 ### 2026-12-18 — Auvergne pack (branch `region/auvergne`, draft)
 
 Second French regional pack (after Île-de-France): Allier (03), Cantal (15), Haute-Loire (43), Puy-de-Dôme (63), referenced
-to Clermont-Ferrand. **All 25 entries are `review_status: draft`; no human safety read has been done.**
+to Clermont-Ferrand. **All 26 entries are `review_status: draft`; no human safety read has been done.**
 
 - **Pack structure:** `regional/auvergne/_index.md` (biome profile with Météo-France 1991-2020 normals
   and altitude bands), `food_hub.md`, `seasonality.md`, and the five biology folders with their
   `_index.md` + `entries/`.
-- **Entries (25):** edible plants 5 (ail des ours, gentiane jaune, myrtille, châtaigne, sureau noir),
+- **Entries (26):** edible plants 5 (ail des ours, gentiane jaune, myrtille, châtaigne, sureau noir),
   mushrooms 3 (cèpe, girolle, morille), game animals 5 (sanglier, chevreuil, cerf élaphe, lièvre,
   renard), crops 5 (lentille verte du Puy, sarrasin, seigle, pomme de terre, choux et poireau d'hiver),
-  hazards 7 (amanite phalloïde/vireuse, cortinaire orellanus/rubellus, colchique/muguet, tiques,
-  vipères, échinococcose alvéolaire, radon).
+  hazards 8 (amanite phalloïde/vireuse, cortinaire orellanus/rubellus, colchique/muguet, tiques,
+  vipères, échinococcose alvéolaire, radon, froid/brouillard/neige/foudre en montagne).
 - **Doctrine and matrices:** `mushrooms/_index.md` opens with doctrine points 1–8 copied from
   `CONVENTIONS.md` §4 and point 9 pointing to the French numbers in `regional/_france/_index.md`;
   the deadly-look-alike matrix leads the index. `edible-plants/_index.md` leads with its look-alike
@@ -113,8 +113,10 @@ to Clermont-Ferrand. **All 25 entries are `review_status: draft`; no human safet
 - **France layer:** `regional/auvergne/NOTES_FOR_FRANCE_LAYER.md` collects national facts and
   prefectural orders found during research for Maxence's `regional/_france/` layer (not written here).
 - **Review artifacts:** `regional/auvergne/CLAIMS_TO_VERIFY.md` lists each factual claim with its
-  source and exact passage; remaining `[NON SOURCÉ]` general-practice items and open `TODO-SOURCE`
-  items are listed there and in the entries.
+  source and exact passage. After the PR #1 review, the `[NON SOURCÉ]` markers in the entries were
+  resolved (sourced or removed) and the pack was rebased on the France country layer and the
+  Île-de-France pack. Open `TODO-SOURCE` items remain only in `NOTES_FOR_FRANCE_LAYER.md` for the
+  France layer.
 - **Registry:** one row added to the Active regions table in `regional/_index.md`. Entry totals in
   `README.md` / `substrate/_index.md` were left to the last merger, per the pack brief.
 

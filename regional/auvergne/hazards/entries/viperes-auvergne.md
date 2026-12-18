@@ -24,6 +24,10 @@ sources:
     publisher: Service-Public.fr (DILA)
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
     tier: T1
+  - title: "Reptiles — Parc des Volcans d'Auvergne"
+    publisher: Parc naturel régional des Volcans d'Auvergne (Observatoire des Reptiles d'Auvergne data)
+    url: https://www.decouvrir.parcdesvolcans.fr/biodiversite-remarquable/reptiles
+    tier: T2
 edibility_status: n/a
 hazard_severity: high
 confusability_level: moderate
@@ -39,9 +43,9 @@ review_status: draft
 
 ## Identify
 
-In metropolitan France, vipers are the only native snakes capable of causing envenomation; serious snake bites are due to vipers [2]. The adder is the only venomous snake living free in metropolitan France; the couleuvre is not venomous [1].
+In metropolitan France, vipers are the only native snakes capable of causing envenomation; serious snake bites are due to vipers [2]. Vipers are the only venomous snakes living free in metropolitan France; the couleuvre is not venomous [1]. The ARS states: « La vipère est d'ailleurs le seul serpent venimeux vivant en liberté en métropole » [1].
 
-Two main species are involved: *Vipera aspis* (vipère aspic) south of the Loire; *Vipera berus* (vipère péliade) north of the Loire and in the Massif Central [3]. The ARS gives the same split: *V. aspis* in regions south of the Loire, *V. berus* in regions north of the Loire [1].
+Two main species are involved: *Vipera aspis* (vipère aspic) south of the Loire; *Vipera berus* (vipère péliade) north of the Loire and in the Massif Central [3]. The ARS gives the same split: *V. aspis* in regions south of the Loire, *V. berus* in regions north of the Loire [1]. **Both species are present in Auvergne**: *V. aspis* south of the Loire and *V. berus* north of the Loire and in the Massif Central [1][3]; the Parc des Volcans d'Auvergne lists both *Vipera aspis* and *Vipera berus* in Auvergne [5].
 
 Auvergne-Rhône-Alpes averages 80 viper bites per year [1]. The ARS figure covers the whole Auvergne-Rhône-Alpes region, not only the four Auvergne departments [1]. In metropolitan France, about 300 viper bites are recorded each year, as many in children as in adults, with male predominance [3].
 
@@ -99,5 +103,6 @@ Source: ARS comparison table [1].
 2. Association des centres antipoison et de toxicovigilance. *Morsures – Vipères.* July 2026. https://centres-antipoison.net/morsures-viperes (T1; opened 2026-12-18)
 3. Société de Toxicologie Clinique (STC). *Morsure de vipère en France : préconisation de la STC.* https://www.toxicologie-clinique.org/outils-pratiques/morsure-de-vipere-en-france-preconisation-de-la-stc/ (T2; opened 2026-12-18)
 4. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?* Verified 3 December 2026. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
+5. Parc naturel régional des Volcans d'Auvergne. *Reptiles* (citing the Observatoire des Reptiles d'Auvergne). https://www.decouvrir.parcdesvolcans.fr/biodiversite-remarquable/reptiles (T2; opened 2026-12-18)
 
 Related: [hazards index](../_index.md), [France layer](../../../_france/_index.md).
