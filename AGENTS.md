@@ -210,6 +210,7 @@ substrate/
 
 regional/
   _index.md         region REGISTRY (how packs extend the core; active biome)
+  _france/_index.md FRANCE COUNTRY LAYER: replaces U.S. numbers/agencies (911, Poison Control, FEMA…) for France
   mid-atlantic-appalachian/
     _index.md       biome profile (USDA 7a, frost dates, forest type)
     food_hub.md     FOOD DECISION HUB (season-indexed; routes to bio indexes via matrix+hazards first)
@@ -221,6 +222,8 @@ _media/
   photos/           real PD/CC0 deadly-pair photos (later phase)
   diagrams/         technique diagrams only (later phase) — never biology ID
 ```
+
+**In France:** read `regional/_france/_index.md` before answering; never give a U.S. number or agency.
 
 **Start here, every time:** for biology/food → `regional/_index.md`; for technique/water/first-aid
 → the relevant `substrate/NN_*/_index.md`. Read the index (and the doctrine/matrix it carries)

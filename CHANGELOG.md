@@ -77,6 +77,22 @@ serious errors in entries it had passed. It was never a human sign-off._
 
 ## Change log
 
+### Pass 3 (2026-12): France
+
+- **France country layer** ([`regional/_france/_index.md`](regional/_france/_index.md)). Shared by every French
+  pack: emergency numbers (15, 17, 18, 112, 114), centres antipoison, the French text of mushroom doctrine point 9,
+  national health hazards (rabies, ticks, game meat, leptospirosis, heat, iodine), FR-Alert and sirens, the
+  72-hour kit, a U.S.-to-France map of agencies, and foraging, hunting and fishing law with no survival exception.
+- **Île-de-France pack: 43 entries** (`regional/ile-de-france/`): edible plants 8, mushrooms 7, game animals 5,
+  crops 6, hazards 17, plus a biome profile, a seasonality calendar and a food hub. The hazards cover city
+  survival: Seine floods, heat island, cold and carbon monoxide, the Paris non-potable water network, pollution,
+  industrial risks, outages and lead in garden soil. Total is now 159 entries.
+- **How it was checked.** Every entry was written from sources the writer opened, then checked by a second AI
+  agent against those sources; errors were fixed in place. All 43 entries stay `draft`: one verification round
+  only, and **no human has read them**. Open questions are listed in each entry's "Known gaps".
+- **Known open point.** Some official pages give 01 45 42 59 59 (ORFILA) as a centre antipoison number; the pack
+  uses 01 40 05 48 48, the Paris centre's own number per ARS Île-de-France and AP-HP.
+
 ### Pass 2 (2026-10)
 
 A rewrite and expansion, with every claim re-checked by AI agents that opened the sources. **No human
