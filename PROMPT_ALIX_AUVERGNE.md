@@ -25,7 +25,7 @@ Il existe déjà deux packs, tous les deux américains : `mid-atlantic-appalachi
 
 | Qui | Quoi | Où |
 |-----|------|----|
-| **Maxence (avec Claude)** | Pack **Paris + Essonne** | `regional/paris-essonne/` |
+| **Maxence (avec Claude)** | Pack **Île-de-France** (Paris et les 7 autres départements) | `regional/ile-de-france/` |
 | **Maxence (avec Claude)** | **Couche France commune** : numéros d'urgence (15, 18, 17, 112, 114), centres antipoison, FR-Alert, cadre légal de la cueillette, de la chasse et de la pêche, équivalents français des sources T1/T2 | `regional/_france/_index.md` |
 | **Alix (avec DeepSeek)** | Pack **Auvergne** : Allier (03), Cantal (15), Haute-Loire (43), Puy-de-Dôme (63) | `regional/auvergne/` |
 
@@ -44,7 +44,7 @@ l'ANSES, un numéro), note-la dans `regional/auvergne/NOTES_FOR_FRANCE_LAYER.md`
   `regional/northeast-new-england/`.
 - `region_scope: auvergne` dans chaque fiche, `domain: regional/auvergne/<dossier>`.
 - **`entry_id` unique dans tout le dépôt** : ajoute le suffixe `-auvergne` quand l'espèce existe déjà
-  ailleurs ou risque d'exister côté Paris (ex. `cep-boletus-edulis-auvergne`). Le nom de fichier est égal à
+  ailleurs ou risque d'exister côté Île-de-France (ex. `cep-boletus-edulis-auvergne`). Le nom de fichier est égal à
   l'`entry_id`.
 - **`usda_zone`** : la France n'a pas de zone USDA officielle. Mets `n/a` dans les fiches. Dans le profil du
   biome, donne plutôt les normales de **Météo-France 1991-2020** (gelées, températures) d'une station de
@@ -61,11 +61,11 @@ l'ANSES, un numéro), note-la dans `regional/auvergne/NOTES_FOR_FRANCE_LAYER.md`
 
 1. Maxence t'ajoute comme collaborateur sur `github.com/maxencepzt/survival-essentials`, ou tu forkes.
 2. Tu travailles sur la branche **`region/auvergne`**, créée depuis `master`. Maxence travaille sur
-   `region/paris-essonne`.
+   `region/ile-de-france`.
 3. **Fichiers que tu modifies** : tout `regional/auvergne/**`, **une ligne** (la tienne) dans le tableau
    « Active regions » de `regional/_index.md`, et **ta propre section** dans `CHANGELOG.md`.
 4. **Fichiers que tu ne touches pas** : `AGENTS.md`, `SCHEMAS.md`, `CONVENTIONS.md`, `README.md`,
-   `substrate/**`, `regional/_france/**`, `regional/paris-essonne/**`, et les totaux de fiches (README,
+   `substrate/**`, `regional/_france/**`, `regional/ile-de-france/**`, et les totaux de fiches (README,
    `substrate/_index.md`, paragraphe « Entry counts » du registre). Le dernier qui fusionne met les totaux à
    jour. Si une règle du contrat te bloque, n'y touche pas : écris-le à Maxence.
 5. La branche de Maxence (avec `regional/_france/`) sera fusionnée en premier. Ensuite tu fais un
@@ -112,8 +112,8 @@ hors-ligne appelée survival-essentials. Je suis Alix, je relis et je valide cha
 - Le dépôt a trois couches : 11 guides à la racine, un tronc commun universel (substrate/) et des packs
   régionaux (regional/<région>/) pour la biologie, qui dépend de la géographie.
 - Deux packs existent, tous deux américains (mid-atlantic-appalachian, northeast-new-england). Le nôtre est
-  l'un des deux premiers packs français. En parallèle, Maxence écrit le pack Paris + Essonne
-  (regional/paris-essonne/) et une couche France commune (regional/_france/_index.md) avec les numéros
+  l'un des deux premiers packs français. En parallèle, Maxence écrit le pack Île-de-France
+  (regional/ile-de-france/) et une couche France commune (regional/_france/_index.md) avec les numéros
   d'urgence français, les centres antipoison, FR-Alert et le cadre légal national de la cueillette, de la
   chasse et de la pêche. Tu n'écris PAS cette couche : tu y renvoies.
 - Périmètre du pack : l'Auvergne historique, soit l'Allier (03), le Cantal (15), la Haute-Loire (43) et le
