@@ -40,6 +40,14 @@ sources:
     publisher: Préfet du Val-de-Marne (DRIEAT Île-de-France)
     url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-94.pdf"
     tier: T1
+  - title: "Arrêté n°2026-18757 du 11 mai 2026 (ouverture 2026-2027, Val-d'Oise), copy hosted by chasseurdefrance.com (opened 2026-12-18)"
+    publisher: Préfecture du Val-d'Oise (DDT 95)
+    url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf"
+    tier: T1
+  - title: "Hépatite E (publié le 13/08/2026) (opened 2026-12-18)"
+    publisher: Santé.fr (Ministère de la Santé)
+    url: "https://www.sante.fr/hepatite-e"
+    tier: T1
   - title: "Le permis de chasser (opened 2026-12-18)"
     publisher: Office français de la biodiversité (OFB)
     url: "https://ofb.gouv.fr/le-permis-de-chasser"
@@ -71,8 +79,8 @@ common_names:
   - Brown hare, European hare
 scientific_name: Lepus europaeus
 legal_status: regulated
-season_normal: "2026-2027 (by arrêté in each département; not legal advice). 78, 91, 92, 93, 94: 20 Sept to 29 Nov 2026. Seine-et-Marne (77): 20 Sept to 6 Dec 2026. Plan de chasse (bracelets) in 78 and 91. Val-d'Oise (95) not read; no arrêté for Paris (75) found."
-internal_cook_temp: "74°C at the core (this pack's rule for wild mammals and small game). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for rabbit; Santé publique France says only 'cuire à cœur' for game. No French official figure for hare was found. 74°C meets both."
+season_normal: "2026-2027 (by arrêté in each département; not legal advice). 78, 91, 92, 93, 94, 95: 20 Sept to 29 Nov 2026. Seine-et-Marne (77): 20 Sept to 6 Dec 2026. Plan de chasse (bracelets) in 78, 91 and 95. No arrêté for Paris (75) found."
+internal_cook_temp: "74°C at the core (this pack's rule for wild mammals and small game). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for rabbit; Santé publique France says only 'cuire à cœur' for game; Santé.fr names raw or undercooked hare meat as a hepatitis E source. No French official figure for hare was found. 74°C meets both."
 edibility_status: edible-when-prepared
 hazard_severity: high
 confusability_level: low
@@ -85,9 +93,9 @@ review_status: draft
 
 ## Legal & Ethical Note
 
-The brown hare is game in Île-de-France with a **short autumn season**, shorter than the general season, and in Yvelines and Essonne it is under a **plan de chasse**. **This is not legal advice. Read the arrêté of the département you are in; dates change every year.** France-wide hunting law: [`../../../_france/_index.md`](../../../_france/_index.md) §7.
+The brown hare is game in Île-de-France with a **short autumn season**, shorter than the general season, and in Yvelines, Essonne and Val-d'Oise it is under a **plan de chasse**. **This is not legal advice. Read the arrêté of the département you are in; dates change every year.** France-wide hunting law: [`../../../_france/_index.md`](../../../_france/_index.md) §7.
 
-**What you need (normal times):** a permis de chasser [9]; the yearly validation, with hunting insurance, carried while hunting [9][10]; the right to hunt on the land; where a plan de chasse applies, an attribution and bracelets [3][5].
+**What you need (normal times):** a permis de chasser [9]; the yearly validation, with hunting insurance, carried while hunting [9][10]; the right to hunt on the land; where a plan de chasse applies, an attribution and bracelets [3][5][15].
 
 **No source opened for this entry gives any survival or emergency exemption.** `legal_status: regulated`.
 
@@ -99,10 +107,10 @@ The brown hare is game in Île-de-France with a **short autumn season**, shorter
 | **Seine-et-Marne (77)** [4] | "Lièvre brun": 20 Sept to 6 Dec 2026 | Separate arrêté (n°2026/DDT/SEPR/148). Hours 9:00 to 17:30 for lièvre |
 | **Yvelines (78)** [5] | 20 Sept to 29 Nov 2026 | Plan de chasse on the whole département |
 | **Hauts-de-Seine (92), Seine-Saint-Denis (93), Val-de-Marne (94)** [6][7][8] | 20 Sept to 29 Nov 2026 | — |
-| **Val-d'Oise (95)** | Not read in this session | Check the préfecture du Val-d'Oise |
+| **Val-d'Oise (95)** [15] | 20 Sept to 29 Nov 2026 | "L'espèce lièvre est soumise à plan de chasse" |
 | **Paris (75)** | No hunting arrêté found | Bois de Boulogne and Vincennes: taking or killing animals forbidden (see the boar entry) |
 
-Hare is **not** on the list of animals that may be hunted in snow in 91, 92, 93 and 94; those arrêtés list renard, sanglier, pigeon ramier, ragondin, rat musqué and lapin de garenne, plus the plan de chasse [3][6][7][8]. In Yvelines, where hare is under plan de chasse, the plan-de-chasse exception may apply; read the arrêté.
+Hare is **not** named on the lists of animals that may be hunted in snow in 77, 78, 91, 92, 93 and 94; those arrêtés name renard, sanglier, pigeon ramier, ragondin, rat musqué and lapin (de garenne) [3][4][5][6][7][8]. Every list (95 included) also allows "l'application du plan de chasse légal"; in 78, 91 and 95, where hare is under plan de chasse, that exception may cover it. Read the arrêté [3][5][15].
 
 Hunting and trapping are separate systems. This entry gives no trap or snare method.
 
@@ -110,9 +118,9 @@ Hunting and trapping are separate systems. This entry gives no trap or snare met
 
 ## Identification & Behavior
 
-- **Where in Île-de-France:** open farmland and field edges. Every département with a hunting arrêté opens a hare season, and Yvelines and Essonne manage it by plan de chasse [3][4][5][6].
-- **Hare or wild rabbit?** The law treats them differently: rabbit (lapin de garenne) has a long season and is a pest species in several départements; hare has a short season and, in 78 and 91, bracelets [3][5]. The physical traits that separate them were not taken from an opened French source in this session. Do not shoot what you cannot name (general practice).
-- **Sick hare:** an animal that lets you walk up to it, or is found dead, must not be touched or eaten (tularaemia, below) [1].
+- **Where in Île-de-France:** open farmland and field edges. Every département with a hunting arrêté opens a hare season, and Yvelines, Essonne and Val-d'Oise manage it by plan de chasse [3][4][5][6][15].
+- **Hare or wild rabbit?** The law treats them differently: rabbit (lapin de garenne) has a long season and is a pest species in several départements; hare has a short season and, in 78, 91 and 95, bracelets [3][5][15]. The physical traits that separate them were not taken from an opened French source in this session. Do not shoot what you cannot name (general practice).
+- **Sick hare:** Santé publique France tells hunters to avoid taking "animaux apparemment faibles ou malades" for food and to avoid handling animals found dead (tularaemia, below) [1].
 
 ---
 
@@ -126,9 +134,9 @@ Only in the open period, with a validated permit, on land where you hold the rig
 
 1. **Waterproof gloves on before you touch the animal.** Santé publique France advises hunters to wear "gants étanches" (tularaemia) [1]. Penn State says plastic gloves for rabbits because of tularaemia [12].
 2. **Protect your eyes and any cut.** Splashes in the eye and skin contact, even through small wounds, are transmission routes [1]. If you cut yourself, wash the wound with soap and water [1].
-3. **Dress and cool it as soon as possible**; skin it in the field, wrap it and put it in a cooler [12].
-4. **Rinse the carcass in cold, clean water** to remove hair and blood [12].
-5. **Cool it to 4°C or below.** The French collection-centre standard for small game is 4°C [14]; Penn State's figure is 40°F (about 4°C) [12].
+3. **Clean the knife often, gloves still on**, and wash hands and forearms carefully afterwards [1].
+4. **Dress it as soon as possible** after the kill [12]. Penn State's rabbit method: hang by one hind leg, remove head, feet and skin, then the intestines, stomach and lungs, and **rinse the carcass in cold water** to remove hair and blood [12].
+5. **Cool it to 4°C or below.** The French collection-centre standard for small game is 4°C [14]; Penn State: refrigerate below 40°F (5°C) [12].
 6. **Report, do not eat,** an animal found dead (Sagir, below).
 
 ---
@@ -149,14 +157,17 @@ Only in the open period, with a validated permit, on land where you hold the rig
 > - You wore waterproof gloves for all handling [1].
 >
 > **Do NOT eat or handle the animal if ANY of these is true:**
-> - It was found dead or acted sick (slow, easy to approach). "Éviter de manipuler des animaux trouvés morts" [1].
-> - It was taken without gloves and you have an open cut: still do not eat it raw; wash the wound with soap and water and watch for fever in the next 1 to 25 days [1].
+> - It was found dead, or looked weak or sick ("éviter de chasser des animaux apparemment faibles ou malades en vue de leur consommation"; "éviter toute manipulation d'animaux trouvés morts") [1].
+>
+> **If you handled it without gloves or cut yourself:** wash the wound at once with soap and water, and watch for fever in the next 1 to 25 days [1]. This does not by itself make the meat unfit, but it must still be fully cooked.
 >
 > **If fever, an ulcer or swollen nodes follow contact with a hare:** see a doctor and say you handled a hare. This is not medical advice; for an urgent sign call **15** ([`../../../_france/_index.md`](../../../_france/_index.md)).
 >
-> **Animal found dead:** report it to the OFB **Sagir** network through the fédération des chasseurs (FICIF, or the Seine-et-Marne fédération) or the OFB departmental service (sagir@ofb.gouv.fr) [11].
+> **Animal found dead:** report it to the OFB **Sagir** network through the fédération des chasseurs (FICIF for 78, 91, 92, 93, 94, 95, or the Seine-et-Marne fédération) or the OFB departmental service (sagir@ofb.gouv.fr) [11].
 >
 > **Verdict:** Gloves, eye care, full cooking. Never handle a hare found dead.
+
+> ⚠ **HEPATITIS E — Santé.fr names hares (and rabbits) among the sources: in France infection is "largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres" [16].** Severe forms can occur in people with another liver disease and in pregnant women; chronic forms mainly in immunocompromised people [16]. Wash your hands after handling the meat; cook it through; do not eat the liver (this guide's rule, as for boar and deer).
 
 > ⚠ **BRUCELLOSIS — Santé publique France says brucellosis "est présente chez les sangliers et les lièvres"**, with strains "très rarement pathogènes pour l'homme" [2]. Contact with carcasses is a route [2]. Gloves cover this too.
 
@@ -179,6 +190,9 @@ The U.S. Northeast pack's hare entry adds a liver check for tularaemia (white sp
 - A hare found dead or that acted sick [1].
 - Undercooked hare [1].
 - A carcass with bad-smelling organs or abnormal discharge (general practice, see [12]).
+- The liver (this guide's rule, hepatitis E) [16].
+
+**Never serve** undercooked hare to anyone; keep hare meat for people who are not pregnant, immunocompromised or living with a liver disease unless it is fully cooked [16].
 
 ---
 
@@ -198,3 +212,5 @@ The U.S. Northeast pack's hare entry adds a liver check for tularaemia (white sp
 12. **Proper Field Dressing and Handling of Wild Game and Fish** — Penn State Extension (U.S.; technique only). https://extension.psu.edu/proper-field-dressing-and-handling-of-wild-game-and-fish
 13. **In the Kitchen: Safe Minimum Internal Temperatures** — University of Maine Cooperative Extension. https://extension.umaine.edu/food-health/2024/03/01/internal-temperatures/
 14. **Fiche n°7 Produits de la chasse, gibier sauvage** (small game 4°C) — DRAAF Auvergne-Rhône-Alpes. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf
+15. **Arrêté n°2026-18757** (Val-d'Oise, opening 2026-2027) — Préfecture du Val-d'Oise, copy at chasseurdefrance.com. https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf
+16. **Hépatite E** (13/08/2026) — Santé.fr. https://www.sante.fr/hepatite-e

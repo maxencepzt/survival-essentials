@@ -59,7 +59,7 @@ hazard_severity: moderate
 confusability_level: high
 preparation_required: true
 expert_id_required: false
-field_id_not_appropriate: false
+field_id_not_appropriate: true
 legal_status: n/a
 last_reviewed: draft
 review_status: draft
@@ -78,7 +78,7 @@ Winter squash and pumpkins are a calorie crop that keeps for months without a fr
 > ⚠ **BITTER SQUASH (cucurbitacins) — digestive poisoning, sometimes serious; cooking does not remove the toxin**
 >
 > **Checklist before eating any squash (ALL must hold):**
-> - It is a variety you sowed or planted yourself from **bought seed or plants**, or bought as food from a seller (health ministry guide: eat only plants you sowed or planted yourself) [3].
+> - It is a variety you sowed or planted yourself from **bought seed or plants** (health ministry guide: eat only plants you sowed or planted yourself) [3], or bought as food. **Buying it is not a pass:** in the French poison-centre series, 55.8 % of the toxic squash eaten had been bought in a shop and 25.5 % came from a garden [2], and ornamental coloquintes are sometimes sold in the fruit-and-vegetable aisle [1]. The taste test below applies to every squash, bought or grown [7].
 > - It is **not** an ornamental gourd (coloquinte) or a squash sold for decoration [1].
 > - It did **not** come up on its own (a "spontaneous" plant from the compost or last year's seed): Que Choisir, in an article on the ANSES alert, advises not to eat squash that grew spontaneously [7] (T3; the health ministry guide's "only what you sowed or planted yourself" rule covers the same case [3]).
 > - A **small raw piece tastes neutral or slightly sweet, not bitter**: edible squash taste neutral or slightly sweet; the toxic hybrids taste bitter (ANSES via Santé.fr) [1].
@@ -130,7 +130,7 @@ Météo-France gives frost days and records, not frost dates [8][9][10]:
 
 **The default rule here is: buy new seed each season.** Seed saving is possible only under the conditions below, and the failure is a poisoning, not a poor crop.
 
-- **The risk.** Home-saved squash seed is the documented route to bitter, toxic hybrids when ornamental or bitter cucurbits grow in the same garden "ou parfois même dans des potagers voisins" (ANSES via Santé.fr) [1]. The health ministry guide: do not sow seed taken from your own cucurbit plants [3]. Que Choisir (article on the ANSES alert) advises not to replant saved seed where bitter varieties grow nearby [7].
+- **The risk.** Home-saved squash seed is the documented route to bitter, toxic hybrids when ornamental or bitter cucurbits grow in the same garden "dans un même potager ou dans des potagers voisins" (ANSES via Santé.fr) [1]. The health ministry guide: do not sow seed taken from your own cucurbit plants [3]. Que Choisir (article on the ANSES alert) advises not to replant saved seed where bitter varieties grow nearby [7].
 - **Isolation needed to keep a line pure.** Squash is insect-pollinated [4][6]. Illinois (after Seed Savers Exchange): 800 ft to ½ mile (244 to 805 m) for winter and summer squash and pumpkins [6]. French seed production of *C. pepo*: 1000 m between populations, 2000 m for hybrids [4]. In Paris and the inner suburbs, where allotments and balconies are close together, **you cannot assume that isolation** (inference from these distances).
 - **If you must save seed** (no seed can be bought): grow a single variety, with no coloquinte or other *C. pepo* within the distances above as far as you can know; hand-pollinate and bag the female flowers (Illinois lists containment and hand-pollination as isolation methods) [6]; and apply the raw-taste test to **every** fruit grown from that seed before eating it [1][7]. Hybrid (F1) varieties do not come true from seed (Illinois: open-pollinated varieties grow true-to-type if isolated) [6].
 - **Wet seed, dry storage.** Illinois lists fermentation for fleshy fruits with gel-coated seed; dry the seed before storage, keep it cool and dry in labelled paper envelopes [6]. No opened source gave a squash-specific seed-cleaning method.
@@ -139,12 +139,12 @@ Météo-France gives frost days and records, not frost dates [8][9][10]:
 
 **Before eating any squash or pumpkin, taste a small raw piece and spit it out. If it is bitter, throw the whole squash away. Cooking does not destroy cucurbitacins.**
 
-1. **Only eat squash from bought seed or plants, or bought as food.** Eat only plants you sowed or planted yourself (health ministry guide) [3]; never eat ornamental gourds (coloquintes), which are all considered toxic [1]; do not eat squash that came up on its own [7].
-2. **Taste test, raw, before cooking:** cut a small raw piece, taste, **spit it out**. Edible squash taste neutral or slightly sweet; toxic ones taste bitter [1] (taste-and-spit method: Que Choisir, article on the ANSES alert [7]).
+1. **Only eat squash from bought seed or plants, or bought as food, and still taste-test it (step 2): most squash in the French poison-centre series had been bought in a shop [2].** Eat only plants you sowed or planted yourself (health ministry guide) [3]; never eat ornamental gourds (coloquintes), which are all considered toxic [1]; do not eat squash that came up on its own [7].
+2. **Taste test, raw, before cooking, for every squash (garden or shop) [7]:** cut a small raw piece, taste, **spit it out**. Edible squash taste neutral or slightly sweet; toxic ones taste bitter [1] (taste-and-spit method: Que Choisir, article on the ANSES alert [7]).
 3. **Bitter = discard,** raw or cooked: poison-centre authors recommend disposing of any squash with a bitter taste [2]; if a cooked dish tastes bitter, stop eating it (health ministry guide) [3].
 4. **Cooking does not make a bitter squash edible.** The toxins are "persistantes à la cuisson" [1].
 
-**Symptoms.** They come quickly: digestive pain, nausea, vomiting, sometimes bloody diarrhoea; in severe cases dehydration that needs hospital; throat irritation [1]. In the French poison-centre series of 353 people (2012-2016), there were no deaths and no severe cases; 14 people (4 %) had moderate poisoning, with dehydration, low blood pressure, fast heart rate, headache or vertigo in some cases [2]. A bitter taste alone was counted among the cases without severity [2].
+**Symptoms.** They come quickly: digestive pain, nausea, vomiting, sometimes bloody diarrhoea; in severe cases dehydration that needs hospital; throat irritation [1]. In the French poison-centre series of 353 people (2012-2016), 204 (57.8 %) had mainly diarrhoea, vomiting and abdominal pain, sometimes with dehydration, low blood pressure, fast heart rate, headache or vertigo; there were no deaths and no severe cases, and 14 people (4 %) had moderate poisoning [2]. A bitter taste alone was counted among the cases without severity [2].
 
 **If someone is ill after eating squash:** call the **centre antipoison de Paris, 01 40 05 48 48** (the only one in Île-de-France); in a medical emergency call **15** or **112** [1]. **Keep the leftovers** (soup, purée): they may help find the toxin [1]. Note: the Santé.fr page gives 01 45 42 59 59 as the centre antipoison number [1]; the country layer gives 01 40 05 48 48 as the Paris centre's own number. See [`../../../_france/_index.md`](../../../_france/_index.md) §1-2. This is not medical advice.
 

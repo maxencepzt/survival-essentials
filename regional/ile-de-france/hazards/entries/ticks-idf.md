@@ -105,9 +105,9 @@ not only a deep-forest problem:
   2017-2024, 49% happened in forests, 23% in gardens and 4% inside the home [11].
 - **City vs country.** In 2024, 4.9% of adults in mainland France said a tick had bitten them in the past
   12 months: 3.4% in urban areas, 6.7% in rural areas near a town, 9.4% in remote rural areas [7]. SpF gives
-  regional figures only on a map (pre-2016 regions): the Île-de-France area is labelled **2.5%**, in the class
-  "inférieure aux autres régions" (read from the map image, so treat as approximate) [7]. Lower than elsewhere
-  is not zero: about one adult in forty still reported a bite.
+  regional figures only on a map (pre-2016 regions). The writer read the Île-de-France area as **2.5%**, in the
+  class "inférieure aux autres régions"; the verifier could not re-read the map from the PDF text layer, so treat
+  this as unconfirmed [7]. Even a low regional rate is not zero.
 
 **When.** SpF: the tick season in France runs **March to November** [6], as in the France layer. The ARS
 Île-de-France newsletter (2023) names **June to October** as the season [2]. Take the wider window. INRAE's
@@ -176,8 +176,8 @@ rising after **24 hours** of attachment [5].
 
 **How likely is illness?** The Île-de-France reference-centre infectiologist quoted by the ARS says that after
 a tick bite "il y a 95% de chance qu'il ne se passe rien" [2]. Antibiotics at the early stage prevent the
-disseminated forms, which can affect joints and nerves and, less often, the heart or eyes; late forms can
-appear several months or even years after the bite [5]. Lyme is **not contagious** [1].
+disseminated forms: early ones mainly neurological, more rarely joints, skin, heart or eyes; late forms can
+appear several months or even years after the bite, mainly in joints and skin, rarely the nervous system [5]. Lyme is **not contagious** [1].
 
 **Regional referral centre.** Complex or uncertain cases in Île-de-France and Hauts-de-France are handled by
 the tick-borne disease reference centre at the **Centre hospitalier intercommunal de Villeneuve-Saint-Georges**

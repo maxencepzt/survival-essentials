@@ -64,7 +64,10 @@ unconscious, call **15** instead [4][5].
 
 The network site lists these eight centres [4]; AP-HP calls Paris "l'un des 9 centres antipoison
 nationaux" [5]. The gap is unexplained, so this file states no total. **No single national public number was
-confirmed**: the ORFILA number on the network site is not described as a public line, so it is not given here.
+confirmed.** The network site shows 01 45 42 59 59 as the « Numéro téléphonique national des Centres Antipoison
+(ORFILA) » without saying it is a public line, yet some official pages (Santé publique France on carbon monoxide,
+sante.fr, FREDON sheets) give it as a centre antipoison number. Use the regional number above; if it cannot be
+reached, 15 or 112.
 
 ### 2a. Suspected mushroom poisoning (the French version of doctrine point 9)
 
@@ -128,7 +131,9 @@ Facts behind it:
   2024-609, 06/11/2024) [48]. Salting and smoking do not inactivate the larvae; 74 °C for 5 minutes does
   (DRAAF Auvergne-Rhône-Alpes fiche, 2012, cited in the region packs). Region packs use 74 °C at the core.
 - **Hepatitis E:** meat and offal of wild boar and deer are implicated; hunters can be infected through their
-  hands [49]. Pregnant women, immunocompromised people and people with chronic liver disease are advised to
+  hands [49]. Rabbits and hares are named too, and foods containing **raw liver** of pork, boar or roe deer must
+  be cooked through (sante.fr, cited in the region game entries). A boar whose trichinella test is positive is
+  destroyed: no cooking or freezing makes it acceptable [48]. Pregnant women, immunocompromised people and people with chronic liver disease are advised to
   avoid these products (region game entries give the source).
 - **Tularaemia:** hares are frequently implicated; hunters should wear "gants étanches", never handle animals
   found dead, and cook game through; incubation 1 to 25 days [50].

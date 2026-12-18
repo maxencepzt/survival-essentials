@@ -71,8 +71,9 @@ and [food safety during outages](../../../../substrate/09_urban_survival/entries
   flood could cut power to 1.5 million households [7] (see [river flooding](seine-and-marne-river-flooding-idf.md)).
 - **Rotating cuts (délestage)** if the national grid is short in winter: local, targeted, temporary cuts of **2 hours
   at most** for some users [1]. If more is needed, zones rotate; on a critical day a zone is not cut twice, and homes cut
-  in the morning are not cut again in the evening, barring force majeure [2]. The national plan is not organised by city
-  size [2]. **Priority sites (hospitals and others) are listed by the préfet** and kept supplied [2]. Winter 2022–23
+  in the morning are not cut again in the evening, barring force majeure [2]. RTE chooses the regions by technical need, not by city
+  size, and the plan is national [2]. **Priority sites, whose list is drawn up by the préfectures, are excluded** from
+  these cuts [2] (which sites are priority was not checked here). Winter 2022–23
   passed without such cuts [1].
 - **Ecowatt** (RTE) signals grid stress: orange, "Le système électrique est tendu"; red, "Des coupures sont inévitables
   si nous ne baissons pas notre consommation" [4].
@@ -92,8 +93,8 @@ passing train still at high speed [6]. The inquiry noted that stops between stat
 frequent and that impatient passengers know the alarm handle releases the door locks [6]. **Getting down onto live
 tracks is the danger, not the wait.** No RATP (metro) instruction for a stop in a tunnel could be opened.
 
-**Lifts.** Official instructions say not to use lifts or automatic doors during a flood, and not to take the lift in a
-fire [7]. No official page on being stuck in a lift during a power cut was found.
+**Lifts.** Official instructions say not to use lifts or automatic doors during a flood [7]. No official page on being
+stuck in a lift during a power cut was found.
 
 ## Avoid
 
@@ -106,7 +107,8 @@ fire [7]. No official page on being stuck in a lift during a power cut was found
   logement"; "ne jamais laisser de bougies allumées sans surveillance" and put them out before sleeping. Do not touch a
   fallen cable, a broken box, a meter without cover, or anything smelling burnt [3]. Enedis emergency repairs:
   **09 72 67 50 + your département number** (for example 75 for Paris, 91 for Essonne), 24/7 [3].
-- **Generators outside only** [7]; see [cold spells and carbon monoxide](cold-spells-and-carbon-monoxide-idf.md).
+- **Never run a generator in an enclosed space** (ARS Île-de-France, cited in
+  [cold spells and carbon monoxide](cold-spells-and-carbon-monoxide-idf.md)).
 - **Phones:** use the mobile for emergencies only, keep calls short, prefer SMS to keep lines free (the DDRM asks people
   not to clog networks [7]; in a storm it advises the mobile over the landline in an emergency [7]).
 - **On a stopped train or metro:** stay inside unless staff or rescuers tell you to get out; **do not pull the alarm to
@@ -127,9 +129,11 @@ fire [7]. No official page on being stuck in a lift during a power cut was found
 ## ⚠ WHEN IT'S AN EMERGENCY
 
 - **A person on a ventilator, oxygen or other life-sustaining device whose power is failing: call 15 now.**
-- **Fire, smoke, or a smell of burning from electrical equipment:** leave, call 18 [7].
+- **Fire, smoke, or a smell of burning from electrical equipment:** leave, call 18 (France layer §1); for a burnt smell
+  at the meter or a fallen cable, Enedis emergency repairs [3].
 - **No phone signal and a life-threatening emergency:** try **112** from any network; go to a fire station, police
-  station, pharmacy or hospital in person (this guide's rule; the France layer notes 112 needs a SIM).
+  station, pharmacy or hospital in person (this guide's rule). The France layer §1: emergency calls work with a SIM
+  even without credit; whether a phone with no SIM can reach 112 is not confirmed.
 
 ## Known gaps
 

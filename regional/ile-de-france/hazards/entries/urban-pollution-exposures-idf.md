@@ -72,10 +72,12 @@ matter if you stay weeks, grow food in city soil or eat what you catch.
 
 **1. Air pollution.** A study by ORS Île-de-France and Airparif (relayed by Santé publique France) estimated deaths
 attributable to fine particles (PM2.5) in the region fell from 10,350 in 2010 to **6,220 in 2019** (−40 %), and that
-more than **7,900 deaths a year** could be avoided by meeting the targets for PM2.5 and ozone [4]. Airparif words the
+more than **7,900 deaths a year** could be avoided if PM2.5 and ozone levels were brought below the WHO guideline
+values (2019 figures) [4]. Airparif words the
 same order of figure as "la pollution de l'air cause chaque année 7 900 décès prématurés dans la région" [5]. (The two
-sources frame the 7,900 differently: avoidable vs caused.) In 2024, 800 people still lived above the legal annual
-limit for nitrogen dioxide, mostly along the Boulevard périphérique, and every resident was exposed to ozone and PM2.5
+sources frame the 7,900 differently: avoidable vs caused.) In 2024, 800 people were still exposed above the regulatory
+limit for nitrogen dioxide, whose levels stay well above that limit on the busiest roads, notably the Boulevard
+périphérique; every resident was exposed to ozone and PM2.5
 above WHO guideline levels [5]. Peaks (épisodes de pollution) are now rare: 3 information-threshold exceedances in
 2024, the lowest on record [5].
 
@@ -142,8 +144,8 @@ and teenage girls, and **twice a month** for everyone else; eat eel only excepti
 ## If Exposed / Bitten / Stung
 
 **This is commonly taught field response, not medical advice.**
-- **Breathing trouble, chest tightness or palpitations during a pollution episode:** stop effort and seek advice from a
-  health professional [3].
+- **Breathing or heart trouble ("gêne respiratoire ou cardiaque") during a pollution episode:** stop effort and seek
+  advice from a health professional [3].
 - **Possible lead exposure of a child** (eating paint flakes, playing in fire debris, living near lead works): ask a
   doctor for a **blood lead test (plombémie)** [8]. The poison centre answers on **01 40 05 48 48** [8].
 - **Ate contaminated fish once:** PCB harm is long-term accumulation, not acute poisoning; stop eating it and tell a
@@ -151,7 +153,8 @@ and teenage girls, and **twice a month** for everyone else; eat eel only excepti
 
 ## ⚠ WHEN IT'S AN EMERGENCY
 
-- **Severe breathlessness, chest pain or blue lips** during a pollution episode or near smoke: **call 15** [3].
+- **Severe breathlessness, chest pain or blue lips** during a pollution episode or near smoke: **call 15** (this
+  guide's rule; the ARS page [3] only says to seek a health professional's advice for breathing or heart trouble).
 - **A child who swallowed paint flakes, ash or debris and is vomiting, drowsy or convulsing:** 15; for advice,
   centre antipoison 01 40 05 48 48.
 

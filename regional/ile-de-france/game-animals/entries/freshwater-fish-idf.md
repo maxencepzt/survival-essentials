@@ -34,7 +34,7 @@ common_names:
 scientific_name: "various (freshwater fish of the Seine basin)"
 legal_status: regulated
 season_normal: "Fishing needs a carte de pêche (membership of an approved association, AAPPMA). Opening dates and catch rules by species and water category were NOT sourced in this session; check the fédération de pêche of the département. Some rivers carry prefectoral consumption bans for PCB (see below)."
-internal_cook_temp: "63°C (145°F) at the core, or until the flesh is opaque and flakes with a fork (USDA chart reproduced by UMaine Extension). No French official figure was found. Cooking does nothing against PCB: the limit is how often you eat these fish and where they come from."
+internal_cook_temp: "63°C (145°F) at the core, or until the flesh is no longer translucent and separates easily with a fork (FoodSafety.gov chart reproduced by UMaine Extension). No French official figure was found. Cooking does nothing against PCB: the limit is how often you eat these fish and where they come from."
 edibility_status: conditionally-edible
 hazard_severity: moderate
 confusability_level: low
@@ -95,18 +95,18 @@ With a valid card, in the open season, by the method the rules allow (not source
 > - Their toxicity comes from build-up over time. The most worrying effects are on the nervous development of young children heavily exposed during pregnancy and breastfeeding; effects on metabolism and the thyroid are reported in adults.
 > - EU maximum level: 125 ng PCB-NDL per g for freshwater fish (300 ng/g for eel).
 >
-> **Zones de préoccupation sanitaire, Seine-Normandie basin (ANSES list, 27/11/2015) [1]:**
+> **Zones de préoccupation sanitaire, Seine-Normandie basin (ANSES list, 27/11/2015; the letter does not say which stretches lie in Île-de-France) [1]:**
 > - **L'Orge**
 > - **La Marne aval** (from its confluence with the Thérouanne down to Paris)
 > - **La Seine aval** (from Paris to the estuary)
 > - **La Thérouanne**
 > - **L'Esches**
 >
-> In these zones the bans were to be **kept for all fish species**, and ANSES advises **limiting fish from these zones to once every two months** [1].
+> In these zones the ministries told the prefects to keep the current bans "pour l'ensemble des espèces de poissons visées par les arrêtés préfectoraux", and ANSES advises **limiting fish consumption in these zones to once every two months** [1]. The median PCB level of strongly bioaccumulating fish there is above 250 ng/g, twice the EU limit [1]. Outside the zones, the bans were to be lifted for all species [1].
 >
 > **Everywhere, ANSES consumption advice (unchanged in 2016 except for eel) [1]:**
 > - 2 fish portions a week, one of them oily, varying species and origins (sea or fresh water).
-> - **Strongly bioaccumulating freshwater fish** (barbeau, brème, carpe, gardon, silure): **once every two months** for women of child-bearing age, pregnant or breastfeeding women, children under 3, girls and teenage girls; **twice a month** for everyone else.
+> - **Strongly bioaccumulating freshwater fish** (barbeau, brème, carpe, gardon, silure): **once every two months** for women of child-bearing age, pregnant or breastfeeding women, children under 3, girls and teenage girls ("les fillettes et les adolescentes"); **twice a month** for everyone else.
 > - **Eel: "A consommer de façon exceptionnelle quel que soit le bassin versant."**
 > - Fish outside the zones can still sometimes exceed 125 ng/g [1].
 >
@@ -124,7 +124,7 @@ With a valid card, in the open season, by the method the rules allow (not source
 
 ## ⚠ MANDATORY PREPARATION
 
-**Internal cook temperature:** **63°C (145°F) at the core, or until the flesh is opaque and separates easily with a fork** (USDA chart reproduced by UMaine Extension) [5]. No French official figure was found. Never eat raw river fish (this guide's rule; parasites were not sourced, see gaps).
+**Internal cook temperature:** **63°C (145°F) at the core, or until the flesh is no longer translucent and separates easily with a fork** (FoodSafety.gov chart reproduced by UMaine Extension) [5]. No French official figure was found. Never eat raw river fish (this guide's rule; parasites were not sourced, see gaps).
 
 **Cooking does not remove the PCB problem.** The control is **which fish, from where, and how often** (frequency limits above) [1].
 

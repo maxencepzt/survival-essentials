@@ -91,7 +91,7 @@ What this means for the potato:
 - **Paris is milder than its edges.** Melun averages 46.5 frost days a year, Trappes 39.0, Paris-Montsouris 20.8 [1][2][3]. A plot in Seine-et-Marne or on the Yvelines plateau starts later than one in central Paris.
 - **Frost after the Saints de glace still happens in France.** Météo-France studied 130 plain stations below 400 m over 1951-2023: in 49 of 73 years, at least one station recorded frost between **14 May and 30 June** [4]. This is a national figure, not an Île-de-France one.
 - **Soil temperature.** UMD: plant when the soil is at least 45 °F (about 7 °C) [8]. No French or Île-de-France soil-temperature normal was found; measure it with a thermometer if you can.
-- **Planting.** UMD plants 4 to 6 weeks before its own frost-free period and says hard frosts retard growth and seed pieces "will languish or rot if planted during prolonged cold weather" [8]. Applied to the table: late March to April in Paris; April at Trappes and Melun, with shoots exposed to frost until about mid-May. This is an inference from the sources above, not a published Île-de-France date.
+- **Planting.** UMD plants from 15 March to 1 May in Maryland, depending on location, and says hard frosts retard growth and seed pieces "will languish or rot if planted during prolonged cold weather" [8]. Applied to the table: late March to April in Paris; April at Trappes and Melun, with shoots exposed to frost until about mid-May. This is an inference from the sources above, not a published Île-de-France date.
 - **For comparison only:** a calendar from Auvergne-Rhône-Alpes (CIVAM, with ministry and ARS logos) shows potato planting from February to July and harvest from April to December [9]. It is for another region and was read from a chart.
 
 **Ground vs air.** The Météo-France figures are air minima measured "sous abri" [1][2][3]. No opened source says how much colder the soil surface or a low, sheltered plot gets on a clear night. Treat the table as the best case.
@@ -138,7 +138,7 @@ No opened French source gave a home-garden rule for potato seed; this is a gap.
 
 **Green, bitter, sprouted, damaged or old potatoes carry more glycoalkaloids (solanine and chaconine). Cooking does not reliably remove them.**
 
-- **What raises the toxin.** Light during growth or storage, sprouts, greening and bruises (Health Canada) [7]. Over 95 % of a potato's glycoalkaloids are solanine and chaconine (Luxembourg) [5].
+- **What raises the toxin.** Damage and altered appearance: sprouts, greening and bruises (Health Canada) [7]; light in storage (Luxembourg: store away from light to minimise glycoalkaloid formation) [5]; sun on exposed tubers, which causes greening (UMD) [8]. Over 95 % of a potato's glycoalkaloids are solanine and chaconine (Luxembourg) [5].
 - **Remove and discard:** every green part, every sprout, the eyes and the flesh around the eyes. Health Canada: cut and discard any green or damaged part; do not eat sprouts, flowers, or the flesh around the eyes [7]. Luxembourg: remove the green parts and the eyes generously ("généreusement") [5].
 - **Do not eat at all:** potatoes that are old, shrivelled ("desséchées"), green, or heavily sprouted ("en forte germination") (Luxembourg) [5].
 - **Peel.** Peeling lowers glycoalkaloids by 25 to 75 % (EFSA, relayed by Luxembourg) [5][6]. Peel potatoes for young children: Luxembourg says to avoid young children eating unpeeled potatoes [5], and EFSA found a health concern for infants and toddlers at average as well as high consumption [6].

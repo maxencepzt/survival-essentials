@@ -80,7 +80,8 @@ south-east (77) get much colder than central Paris; the urban heat island also w
 [heatwave](heatwave-and-urban-heat-island-idf.md)). During the February 2018 snow the RN118
 was closed to lorries pre-emptively from 6 February at 00:00 and drivers were stuck overnight; the government's
 answer to a Senate question confirms the closure and an inspection mission but does not confirm a number of
-stranded drivers [9].
+stranded drivers; "près de 2000 automobilistes" on the RN118 is the senator's figure in the question, not the
+government's [9].
 
 **Hypothermia signs** (sante.fr): "prononciation ralentie des phrases, perte de jugement puis confusion mentale";
 severe frostbite is complete freezing of the tissue [3]. Hypothermia also happens at temperatures above freezing
@@ -92,8 +93,8 @@ departments, the hypothermia indicator identified **61.7 % homeless people** amo
 - **Île-de-France 2025: 227 poisoning episodes, 604 people poisoned, nearly 85 % hospitalised, 7 deaths** [4]. The
   ARS's general page gives "environ 150 épisodes d'intoxication chaque année" [5]; 2025 was well above that.
 - Causes in Île-de-France in 2025: **58 % faulty boilers or water heaters** ("chaudières/chauffe-eaux
-  défectueuses"); **23 % braziers or barbecues used indoors**; the rest from engines, gas stoves, generators and
-  cars [4].
+  défectueuses"); **23 % braziers or barbecues used indoors, or supplementary heaters misused**; the rest from other sources such
+  as engines, gas stoves, generators and car engines [4].
 - France: about **3,000 people poisoned and about a hundred deaths a year** [6].
 - Symptoms: headache, tiredness, nausea, vomiting, dizziness [6]. The ARS calls CO "le grand imitateur": it looks
   like flu or gastroenteritis [5]. **Several people in the same home with the same symptoms that ease when they
@@ -109,8 +110,9 @@ departments, the hypothermia indicator identified **61.7 % homeless people** amo
   carbone", run the engine about 10 minutes per hour, and keep the exhaust pipe clear of snow [3].
 - **Someone sleeping rough: call 115** (free, 24/7). In Paris the Samu social reinforces the 115, which tracks
   shelter places in real time; outreach teams (maraudes) are reinforced in winter and gymnasiums or town-hall
-  rooms can be opened [2]. In winter 2025-26 the City of Paris opened 350 extra places (1 December to 31 March),
-  with admission through the 115 or outreach teams only [7]. 115 is not a medical line: if the person is
+  rooms can be opened [2]. In winter 2025-26 the City of Paris announced 350 extra shelter places; its main
+  winter-plan site (Porte de Saint-Cloud, 27 November 2025 to 31 March 2026) takes people only on referral (115,
+  social desks, outreach teams) [7]. 115 is not a medical line: if the person is
   confused, unconscious or not moving, call **15**.
 
 **Carbon monoxide** (ARS Île-de-France) [4]:
@@ -118,7 +120,7 @@ departments, the hypothermia indicator identified **61.7 % homeless people** amo
 - "N'utiliser les chauffages d'appoint à combustion que quelques heures par jour."
 - "Ne jamais boucher les grilles de ventilation."
 - "Aérer quotidiennement son logement même en période de grand froid."
-- Have boilers and heaters checked, and flues swept mechanically, by a qualified professional every year [4].
+- Have boilers and heaters checked, and flues swept mechanically, by a qualified professional [4].
 - During a power cut, these rules matter more, not less: see
   [generator and heater CO prevention](../../../../substrate/09_urban_survival/entries/generator-and-heater-co-prevention.md).
 
@@ -142,8 +144,7 @@ Full protocol: [carbon monoxide poisoning](../../../../substrate/06_first_aid/en
 (read 15/18/112 wherever it says 911). The Paris poison centre answers 24/7 on **01 40 05 48 48** [4].
 
 ### ⚠ DO NOT
-- Do not bring a barbecue, brazier, patio heater or generator indoors, onto a closed balcony or into a garage, to
-  keep warm [4].
+- Do not use a barbecue, brazier or generator in any enclosed space ("un espace clos") to keep warm [4].
 - Do not stay in a room to "air it out" if people feel ill: get everyone out first [5].
 - Do not give alcohol to a cold person [3].
 - Do not assume a person lying still in the cold is drunk or asleep: check them and call 15 (this guide's rule).
@@ -152,8 +153,10 @@ Full protocol: [carbon monoxide poisoning](../../../../substrate/06_first_aid/en
 
 - **Any suspected hypothermia or frostbite: alert the emergency services (15 or 112)** [1][3].
 - **Confusion, slurred speech, drowsiness, or shivering that has stopped:** call 15 now [3].
-- **Any suspected CO poisoning:** get out and call 112, 18 or 15, even if symptoms seem mild [5][6].
-- **A person sleeping outside in freezing weather:** 115 for shelter; **15** if they do not respond normally [2].
+- **Any suspected CO poisoning:** get out and call 112, 18 or 15 [5][6], even if symptoms seem mild (this guide's
+  rule).
+- **A person sleeping outside in freezing weather:** 115 for shelter [2]; **15** if they do not respond normally
+  (this guide's rule; the Paris page itself points to a doctor or the 115 for hypothermia).
 
 ## Known gaps
 
@@ -163,8 +166,9 @@ Full protocol: [carbon monoxide poisoning](../../../../substrate/06_first_aid/en
 - The Santé publique France CO press release gives "01 45 42 59 59" as a centre antipoison number [6]; ARS
   Île-de-France gives **01 40 05 48 48** for the Paris CAPTV [4], which the France layer also gives. The second
   number's owner was not confirmed, so this entry uses 01 40 05 48 48.
-- Paris dates differ by mechanism: seasonal cold watch 1 November–31 March [2]; the City's winter shelter plan
-  1 December–31 March [7].
+- Paris dates differ by mechanism: seasonal cold watch 1 November–31 March [2]; the City's 2025-26 winter plan
+  launched 1 December, its main shelter site open 27 November 2025–31 March 2026, winter food aid 1 December–31 March
+  [7].
 
 ## Sources
 

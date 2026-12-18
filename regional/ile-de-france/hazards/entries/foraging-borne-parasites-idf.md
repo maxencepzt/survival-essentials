@@ -76,8 +76,8 @@ The liver fluke is not described as lethal in the opened sources, but it can cau
 > 1. **Never eat wild watercress (cresson sauvage) raw, and never eat any other wild aquatic or semi-aquatic plant
 >    raw.** In France, the liver fluke is caught by eating "un végétal semi-aquatique contaminé par des
 >    ruminants", and most of the estimated 300 to 350 French cases a year are "liés à la consommation de cresson
->    sauvage" [5]. U.S. CDC, MSD and WHO give the same route: raw watercress or other freshwater plants carrying
->    the larvae [6][7][8][9].
+>    sauvage" [5]. U.S. CDC and MSD give the same route: (raw) watercress or other freshwater plants carrying
+>    the larvae [6][7][8]; WHO: aquatic vegetables with the infective larvae attached [9].
 > 2. **No opened source gives a cooking time or temperature proven to make wild watercress acceptable.** The only
 >    sourced instruction is: do not eat it raw [6][7][8]. This entry therefore does **not** say that any
 >    preparation makes wild watercress acceptable. Leave it.
@@ -119,8 +119,9 @@ The liver fluke is not described as lethal in the opened sources, but it can cau
   **6 months**, can last **10 years or more**, may be silent or cause intermittent abdominal pain, cholangitis or
   **obstructive jaundice** [6]; heavy infection can cause **biliary cirrhosis** [6]. Not all infected people have
   symptoms [7]. It does not pass from person to person [7].
-- **Treatment.** Triclabendazole is the drug of choice [6][8][9] (prescription; doses are not given here). There is
-  no vaccine [7] and no preventive treatment [5].
+- **Treatment.** Triclabendazole is "the drug of choice" (U.S. CDC [8]) and is recommended by WHO [9]; MSD gives
+  triclabendazole or possibly nitazoxanide [6] (prescription; doses are not given here). There is no vaccine [7];
+  the deputy's 2023 question adds that there is no preventive treatment [5] (the question's claim, not the ministry's).
 
 ### (b) Fox tapeworm (*Echinococcus multilocularis*) — échinococcose alvéolaire
 
@@ -220,4 +221,4 @@ soon and give the foraging history; it is not a 15 call unless the signs above a
 8. U.S. CDC, *Clinical Overview of Fasciola*, February 12, 2024, https://www.cdc.gov/liver-flukes/hcp/clinical-overview-fasciola/index.html (T1 foreign, used for biology only; opened 2026-12-18)
 9. World Health Organization, *Foodborne trematode infections*, https://www.who.int/health-topics/foodborne-trematode-infections (T1; opened 2026-12-18)
 
-Related: [hazards index](../_index.md), [edible plants index](../../edible-plants/_index.md), [France layer](../../../_france/_index.md), [boil disinfection](../../../../substrate/02_water/entries/boil-disinfection.md), [dehydration and diarrhea](../../../../substrate/06_first_aid/entries/dehydration-and-diarrhea.md).
+Related: [deadly Apiaceae (hemlocks)](deadly-apiaceae-hemlocks-idf.md), [hazards index](../_index.md), [edible plants index](../../edible-plants/_index.md), [France layer](../../../_france/_index.md), [boil disinfection](../../../../substrate/02_water/entries/boil-disinfection.md), [dehydration and diarrhea](../../../../substrate/06_first_aid/entries/dehydration-and-diarrhea.md).

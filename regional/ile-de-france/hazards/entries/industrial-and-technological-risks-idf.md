@@ -44,6 +44,10 @@ sources:
     publisher: Ville de Paris
     url: https://www.paris.fr/pages/tout-savoir-sur-les-sous-sols-2317
     tier: T1
+  - title: "Prévention des risques industriels et naturels en Île-de-France, chiffres clés (données au 31/12/2022; brochure 2023) (opened 2026-12-18 by the verifier)"
+    publisher: DRIEAT Île-de-France
+    url: https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/20230905_prevention_risques_industriels_naturels_num2.pdf
+    tier: T1
 last_reviewed: draft
 review_status: draft
 edibility_status: n/a
@@ -64,8 +68,10 @@ alert, and old quarries collapsing under streets. The alert is the same for all 
 **FR-Alert** (see the [France layer](../../../_france/_index.md) §4).
 
 **1. Seveso sites.** Île-de-France had **100 Seveso establishments** in the ministry's 2025 map, out of 1,299 in France
-[1]. The ministry's map splits them into 63 upper-tier and 37 lower-tier [1]; DRIEAT documents that could not be opened
-are reported to give roughly the reverse split, so **treat the split as unconfirmed**. Examples confirmed on opened
+[1]. **The two official sources contradict each other on the split:** the ministry's 2025 map gives 63 upper-tier
+(seuil haut) and 37 lower-tier (seuil bas) [1]; the DRIEAT's own key figures give **35 upper-tier and 66 lower-tier
+establishments** (data at 31/12/2022) [10]. The ministry counts "sites", the DRIEAT "établissements"; the cause of the
+gap is not explained. **Treat the split as unconfirmed**; the total (about 100) agrees. Examples confirmed on opened
 pages:
 - **Val-de-Marne (94):** 3 upper-tier and 4 lower-tier Seveso sites, plus 7 other sites with an internal emergency
   plan [2]. Two upper-tier oil depots have risk-prevention plans (PPRT): SPVM, rue des Darses, **Villeneuve-le-Roi**,
@@ -87,10 +93,12 @@ parfois mortelles" injuries up to several hundred metres away [2].
 
 **3. Nuclear.** There is no nuclear power plant in Val-de-Marne, but there has been a nuclear experimentation site
 there since 1957; 29 of the 1,000 nuclear transports in France in 2018 used Val-de-Marne railways [2]. The nearest power
-plant is **Nogent-sur-Seine**, in the Aube, 70 km north-west of Troyes, two 1,300 MWe reactors [6]. A 2011 deputy's
+plant is **Nogent-sur-Seine**, in the Aube, 70 km north-west of Troyes, two 1,300 MWe reactors commissioned in 1987
+and 1988 [6]. A 2011 deputy's
 question put it at about 110 km from Paris and said its emergency plan (PPI) was a joint Aube / Seine-et-Marne order [7]
-(the deputy's words, not an official measurement). Since 2019 every PPI covers **20 km** instead of 10 km, and residents
-in that radius get iodine tablets in advance from pharmacies [5]. **Which Seine-et-Marne communes lie inside the
+(the deputy's words, not an official measurement). Since 2019 the PPIs around **nuclear power plants** cover **20 km**
+instead of 10 km, and residents in that radius get iodine tablets in advance from pharmacies [5]. Beyond 20 km, the
+ORSEC plans cover iodine distribution, sheltering, evacuation and food restrictions [5]. **Which Seine-et-Marne communes lie inside the
 Nogent 20 km zone was not confirmed** on an opened page. Research sites in Essonne (CEA Paris-Saclay) and their plans
 were not confirmed either.
 
@@ -99,8 +107,10 @@ building stone and plaster [8]. The Paris Inspection générale des carrières (
 quarries** (65 ha in north-east Paris, 150 ha in Hauts-de-Seine, 482 ha in Seine-Saint-Denis, 104 ha in Val-de-Marne),
 **2,349 ha of limestone quarries** (770 ha under the 5e, 6e, 8e, 12e, 13e, 14e, 15e and 16e arrondissements, 1,014 ha in
 Hauts-de-Seine, 565 ha in Val-de-Marne), 35 ha of chalk, and a zone of about **7,800 ha** at risk from natural gypsum
-dissolution [8]. (paris.fr lists the same limestone arrondissements without the 8e [9].) In 2025 the IGC attended
-**107 underground incidents**, 68 in Paris [8]. The danger is the **fontis**: a bell-shaped void climbs from an old
+dissolution [8]. (paris.fr lists the same limestone arrondissements without the 8e [9].) The IGC's 2025 report gives two
+incident counts that do not match: it "est intervenue suite à signalement sur **107 incidents**" in Paris and the
+inner ring, "dont 68 uniquement à Paris"; elsewhere it says "68 incidents ont été signalés à l'IGC, dont 40 concernant
+le domaine public parisien" [8]. The danger is the **fontis**: a bell-shaped void climbs from an old
 quarry towards the surface and can end in subsidence or a hole opening in the street; one found in 2025 had its top
 only **11 m under a public road** (rue Ernest-Reyer, 14e) [8]. More than 3,000 ha in 70 communes are affected by old
 quarries overall [9].
@@ -112,7 +122,8 @@ quarries overall [9].
 - **Know the siren** (France layer §4): rising-and-falling wail, three cycles of 1 min 41 s, 5 s apart; end of alert, a
   steady 30-second tone [2].
 - **Keep a battery radio and spare batteries** [2], and the 72-hour kit (France layer §5).
-- Do not stop near a crashed lorry or tanker to look; move away **across the wind**, not downwind [2].
+- Do not stop near a crashed lorry or tanker to look (this guide's rule); move away **across the wind**
+  ("perpendiculairement à la direction du vent") [2].
 - In Paris and the inner ring, **report cracks, sudden subsidence or a hole in the ground** to the IGC [8] (see below);
   do not walk over a sagging pavement.
 
@@ -151,7 +162,7 @@ moment it tells you which.)
 
 ### Nuclear alert [2][4]
 - Shelter **as fast as possible in a solid building**, close doors and windows, cut the ventilation [2].
-- Do not touch objects (your car especially), food or water outside [2]. If it is raining, leave outside anything the
+- Do not touch objects (your car especially), food or water [2]. If it is raining, leave outside anything the
   rain wet (umbrella, shoes, coat) [2].
 - **Do not fetch children from school; do not try to join family outside** [2].
 - **Take iodine only when the préfet tells you to**, through the media [4]. Ideally a few hours before the radioactive
@@ -159,7 +170,11 @@ moment it tells you which.)
   thyroid from radioactive iodine, not from other elements such as caesium [4].
 - Dose for **65 mg potassium iodide tablets** [4]: from 12 years and adults, including pregnant women, **2 tablets**;
   children 3–12, **1 tablet**; babies 1 month–3 years, **half a tablet**; newborns up to 30 days, **a quarter**. Swallow
-  or dissolve in water, milk or juice. Breastfeeding women are advised to stop breastfeeding [4].
+  or dissolve in water, milk or juice. Breastfeeding women are advised to stop breastfeeding [4]. IRSN states there is no
+  contraindication apart from "quelques pathologies immunologiques préexistantes rarissimes", including for pregnant
+  women and young people up to 20; possible side effects include a metallic taste, nausea, vomiting, diarrhoea, heart
+  rhythm disorders and hyperthyroidism [4]. Store tablets in their original packaging, dry, below 25 °C, out of
+  children's reach [4]. (This is not the same as iodine used to disinfect water.)
 - Outside the pre-distribution zones, the préfet sets up distribution sites in each commune in an emergency [4].
 - After: eat stored food first; do not eat wild-gathered, hunted or fished food; limit time in green and wooded areas;
   register at the commune's reception and information centre (CAI) [2].
@@ -174,16 +189,17 @@ moment it tells you which.)
 
 ## ⚠ WHEN IT'S AN EMERGENCY
 
-- **Siren or FR-Alert:** act at once (shelter, radio). Do not wait to see smoke [2].
+- **Siren or FR-Alert:** act at once (shelter, radio) [2]. Do not wait to see smoke (this guide's rule).
 - **Anyone breathless, coughing hard, with burning eyes or throat after a release:** 15 or 112; meanwhile keep them
   sheltered and standing if only slightly unwell, as the DDRM advises [2].
-- **Explosion, fire or leak from a lorry, train, barge or pipeline:** 18 or 112, from upwind and at a distance [2].
+- **Explosion, fire or leak from a lorry, train, barge or pipeline:** give the alert (18 or 112) [2], from a distance
+  and not downwind (this guide's rule).
 - **Hole or sudden subsidence in a street or under a building:** 18 or 112 [8].
 
 ## Known gaps
 
-- Seveso upper/lower split for Île-de-France (ministry 63/37 vs DRIEAT, not opened); full lists for 75, 77, 78, 91, 92,
-  93, 95.
+- Seveso upper/lower split for Île-de-France (ministry 2025: 63/37; DRIEAT data 2022: 35/66); full lists for 75, 77, 78,
+  91, 92, 93, 95.
 - The Le Havre–Paris products pipeline (route, operator) and the Gennevilliers depots: not confirmed on an opened page.
 - Seine-et-Marne communes in the Nogent-sur-Seine 20 km PPI; official Nogent–Paris distance; CEA Paris-Saclay PPI.
 - distribution-iode.com and the Interior ministry pages could not be opened.
@@ -199,6 +215,7 @@ moment it tells you which.)
 7. Assemblée nationale, question écrite n° 107777, answer JO 13/09/2011, https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE107777 (T1; the distance and PPI statements are the deputy's; opened by a research sub-agent)
 8. Ville de Paris, Inspection générale des carrières, *Rapport d'activité 2025*, https://cdn.paris.fr/paris/2026/08/18/ra-igc-2025-paris-Quu3.pdf (T1; opened and text extracted)
 9. Ville de Paris, *Tout savoir sur les sous-sols*, updated 15/12/2026, https://www.paris.fr/pages/tout-savoir-sur-les-sous-sols-2317 (T1; opened by a research sub-agent)
+10. DRIEAT Île-de-France, *Prévention des risques industriels et naturels* (2023 brochure, data at 31/12/2022), https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/20230905_prevention_risques_industriels_naturels_num2.pdf (T1; opened and text extracted by the verifier)
 
 Related: [hazards index](../_index.md), [France country layer](../../../_france/_index.md),
 [urban pollution exposures](urban-pollution-exposures-idf.md),

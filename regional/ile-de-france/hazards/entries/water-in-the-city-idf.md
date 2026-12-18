@@ -110,8 +110,9 @@ rivers and canals are not drinking water. This entry tells you what is what. For
 **1. Tap water.** Eau de Paris serves Paris; half its water comes from rivers (Seine and Marne) and half from springs
 up to 150 km away [1][8]. Paris stores drinking water in **5 main reservoirs holding 1,087,000 m³, "plus de 2 jours de
 consommation"** [1]. So if production stops, Paris has roughly two days of normal use in its reservoirs: **keep your
-own stock** (6 litres per person, France layer §5). Outside Paris most communes are supplied by other services (for
-example SEDIF); no figure for their storage autonomy was found. Responsibility: the mayor is "le premier responsable
+own stock** (6 litres per person, France layer §5). The Paris network is interconnected with the suburban networks,
+so suppliers can back each other up "en cas de besoin" [1]. Outside Paris communes are supplied by other services;
+no figure for their storage autonomy was found. Responsibility: the mayor is "le premier responsable
 de la qualité de l'eau qui y est distribuée"; the ARS, with the préfet, ensures its health safety [17].
 
 **2. The non-potable network (Paris only).** About **1,700 km** of pipes (paris.fr) [2] or 1,600 km (Eau de Paris's
@@ -122,7 +123,12 @@ consommation humaine", including the public non-potable network, rainwater and w
 "caractéristiques physiques, chimiques ou bactériologiques … peuvent varier"; any connection between the two networks
 is forbidden [4]. In April 2020 the ARS found coronavirus RNA in this network (about 200 and 750 genome units per litre
 at two points) and asked that decorative and monumental fountains switch to drinking water because of spray [5]. **The
-water running in Paris gutters in the morning is this water** [3]. Do not drink it.
+water running in Paris gutters in the morning is this water** [1][3]. Do not drink it. Eau de Paris's regulation also
+forbids drawing water from public fittings such as "bouches de lavage et d'incendie" without a contract [4].
+- **Fire hydrants are a different case:** Eau de Paris says its public fire water points are connected to the
+  **drinking** network, and it fights the illegal opening of hydrants [3]. They are not drinking points: opening one is
+  illegal, and the water passing through a street fitting is not guaranteed clean (this guide's rule: treat it as
+  non-potable).
 - **How to recognise it:** the regulation requires private pipes carrying non-potable water to be marked with a plate
   reading "**eau non potable**" with a pictogram [4]. How street washing outlets are marked was **not** found on an
   opened official page. Rule (this guide's): **water from a street outlet, a hydrant, a gutter, a park pond or an
@@ -130,14 +136,18 @@ water running in Paris gutters in the morning is this water** [3]. Do not drink 
 
 **3. Public drinking fountains.** Paris has about **1,200 drinking fountains** (Wallace fountains, bornes, and about
 fifteen sparkling-water fountains); their water "est identique à celle du robinet : potable" [6]. **Many are shut in
-winter**, when temperatures go below 0 °C, because frost damages their copper pipes, notably Wallace fountains; "près
-d'une centaine" chosen with the city's social services stay open in winter [1]. Some are out of service at any time [6].
+winter**: "Chaque année, les fontaines sont en hivernage à partir du mois d'octobre", and they are turned back on by
+arrondissement, usually in April; frost damages their copper pipes, notably Wallace fountains; "près d'une centaine"
+water points chosen with the city's social services stay open in winter, listed in the *guide Solidarité à Paris* [1]. Some are out of service at any time [6].
 
 **4. Artesian wells (nappe de l'Albien).** Deep wells reach the Albien aquifer; five built in 1996–2002 serve as
 **emergency water supplies** [1]. Eau de Paris lists five "puits de secours à l'Albien": Ménilmontant (50 rue Saint-
 Fargeau, 20e), Verlaine (square Paul-Verlaine, 13e), La Madone (square de la Madone, 18e), Queuille (facing 83 avenue de
-Breteuil, 15e) and Lamartine (square Lamartine, 16e) [7]. In a crisis, the authorities decide whether and how they
-distribute this water; no opened page says the public can draw from them at will.
+Breteuil, 15e) and Lamartine (square Lamartine, 16e) [7]. **Three of them carry public drinking fountains in normal
+times: place Paul-Verlaine (13e), square Lamartine (16e) and square de la Madone (18e)** [1]. Their water is iron-rich
+and passes through a system that regulates the iron "afin de rendre l'eau propre à la consommation" [1]. In a crisis,
+the authorities decide whether and how the emergency wells are used; no opened page says what happens to these
+fountains then.
 
 **5. The Seine and Marne.** Bathing is allowed only at supervised sites in summer: three in Paris since 2025 (Bras
 Marie, Bras de Grenelle, Bercy) and 26 sites in the region in 2026 (including Joinville-le-Pont, Champigny-sur-Marne,
@@ -151,14 +161,15 @@ dangereuses)" [11]. A swimmable day is not drinkable water.
 water and muddy soil and infect through skin and mucous membranes [13]. Incubation **4 to 19 days**; sudden high fever
 (usually above 39 °C), muscle, joint and abdominal pain, severe headache; it can worsen after 4–5 days and damage the
 liver, kidneys, lungs and meninges, potentially fatally (about 6 % lethality worldwide) [13]. France reported 274 cases
-in mainland France and Corsica in 2025, with 68 % of all reported cases hospitalised and 6 deaths; exposures included
-gardening and freshwater bathing [14]. No Île-de-France count was found.
+in mainland France and Corsica in 2025 (562 in all with overseas France); 68 % of the 562 were hospitalised and 6 died;
+exposures included gardening, farming and freshwater bathing [14]. No Île-de-France count was found.
 
-**6. Notices about tap water.** The ARS classes tap water as compliant, or non-compliant but drinkable (NC0, NC1),
-or **"L'eau ne doit pas être consommée" (NC2)** [15]. Some restrictions apply only to groups: nitrates 50–100 mg/L,
+**6. Notices about tap water.** For pesticides, the ARS classes tap water as compliant (C), non-compliant but
+drinkable (NC0, NC1), or **"L'eau ne doit pas être consommée" (NC2)** [15]. Some restrictions apply only to groups: nitrates 50–100 mg/L,
 pregnant women and infants; fluoride 1.5–2 mg/L, infants and children under 12 [15]. The mayor posts the ARS results at
-the mairie [15]. PFAS: the ARS found five exceedances of the 0.10 µg/L limit in Seine-et-Marne (and cases in Yvelines)
-but, as of May 2026, **no use restriction** had been ordered in the region [16]. The exact French wording of a
+the mairie [15]. PFAS: in 2024 the ARS found five situations above the 0.10 µg/L limit (sum of 20 PFAS), three in Seine-et-Marne
+(Montereau-Fault-Yonne, La Grande Paroisse, Champeaux) and two in Yvelines (Rambouillet, Achères), but **no use
+restriction** had been ordered in the region [16]. The exact French wording of a
 "faire bouillir" notice was not found (France layer §6): follow the notice your mairie, water utility or ARS issues.
 
 ## Avoid
@@ -198,7 +209,7 @@ but, as of May 2026, **no use restriction** had been ordered in the region [16].
 - Current status of the historic Grenelle, Passy and Butte-aux-Cailles artesian wells (not in the 2025 list of five
   emergency wells [7]).
 - Numeric bathing thresholds; a Seine flow threshold for closing bathing sites; official day counts for 2025.
-- Storage autonomy of suburban suppliers (SEDIF and others).
+- Storage autonomy of suburban water suppliers.
 - Leptospirosis cases in Île-de-France.
 
 ## Sources

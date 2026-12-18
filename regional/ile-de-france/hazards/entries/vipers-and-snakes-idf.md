@@ -56,6 +56,10 @@ sources:
     publisher: Association des Amis de la Forêt de Fontainebleau (AAFF)
     url: https://www.aaff.fr/wp-content/uploads/2023/12/animaux.pdf
     tier: T3
+  - title: "GBIF occurrence search, Île-de-France (GADM FRA.8_1), Vipera aspis and Vipera berus counts per département and dataset (SINP IdF/Cettia, ONF, ZNIEFF, Grosbois monitoring, citizen science); queried 2026-12-18"
+    publisher: GBIF.org
+    url: https://www.gbif.org/occurrence/search?gadm_gid=FRA.8_1
+    tier: T2
   - title: "Espèce cible de Paris : l'Orvet fragile (version mai 2017), copy hosted by the Préfecture de la Marne; opened 2026-12-18"
     publisher: Ville de Paris
     url: https://www.marne.gouv.fr/contenu/telechargement/32314/202654/file/EC_Orvet%20fragile_mai2017_V1.pdf
@@ -99,7 +103,7 @@ dead.
 ### The two vipers present in Île-de-France
 
 Both are on the Île-de-France regional red list (2023) as **"En danger" (EN)** [2]. The national action plan
-lists Île-de-France among the regions where each one occurs [1]. Both are rare and declining here [1][2].
+lists Île-de-France among the regions where each one occurs [1]. Both are classed "En danger" in the region [2].
 
 | | **Vipère aspic** (*Vipera aspis*) | **Vipère péliade** (*Vipera berus*) |
 |---|---|---|
@@ -124,6 +128,7 @@ own [1]. Do not try to use these traits on a live snake at arm's length.
   slide titled "Répartition V. berus" labelled with the **forêts domaniales de Sénart and Dourdan
   (Essonne)** [11]. The slides are mostly images; the text does not say how many animals or which sites
   hold breeding populations.
+- **GBIF occurrence records (queried 2026-12-18) [14].** *Vipera aspis*: about 2,970 Île-de-France records, almost all in Seine-et-Marne (about 1,820) and Essonne (about 1,120), a few in Yvelines (24) and Val-d'Oise (3). *Vipera berus*: about 710 records, in Essonne (277), Val-de-Marne (144), Val-d'Oise (137), Yvelines (104) and Seine-et-Marne (46), from 1976 to 2026; the datasets include the Île-de-France SINP (Cettia), ONF inventories, ZNIEFF inventories and a 2007–2013 ecological monitoring of the forêt régionale de Grosbois (94), as well as citizen-science records. Counts measure observer effort, not abundance. **The péliade is therefore confirmed in Île-de-France by the national action plan [1], the regional red list [2], the regional conservation programme [11] and these records [14].**
 - **Gaps.** No opened source gave a commune-level map for Rambouillet, the Gâtinais or the Vexin, or any
   viper record in Paris intra-muros or the inner suburbs (92, 93, 94). Absence of a record is not proof of
   absence.
@@ -182,9 +187,9 @@ steps [4][5][8]:
    coffee or alcohol [5].
 3. **Remove rings, watches, bracelets, shoes and anything tight** before the swelling starts [5][8].
 4. **Clean the bite with soap and water, then an antiseptic** [5].
-5. **Mark the edge of the swelling** with a pen and note the time [8]. Write down the **time of the bite** [5].
-6. **Remember what the snake looked like** (size, colour, head shape), or photograph it **only if you can
-   do it from a distance** [5][8]. **Do not try to catch it** [5]. Killing it is both illegal [3] and
+5. **Mark the edge of the swelling** with a pen to follow its progression [8]. Note the time of the bite (this guide's advice; the hospital will ask).
+6. **Remember what the snake looked like** (size, colour, head shape) [5], or photograph it if possible [8],
+   **only from a distance** (this guide's caution). **Do not try to catch it** [5]. Killing it is both illegal [3] and
    unnecessary.
 7. **Pain: paracetamol only.** No anti-inflammatory and no aspirin, which raises the risk of bleeding [5].
 8. **Do not leave the person alone** until medical care takes over [5].
@@ -233,7 +238,7 @@ observation even for a dry bite** and hourly checks of the swelling [4]. Moderat
 receive a specific antivenom [1]. Two have French marketing authorisation, **Viperfav** and **ViperaTab**,
 reserved for hospital use [1]. Viperfav covers *V. aspis*, *V. berus* and *V. ammodytes*; ViperaTab is
 indicated for *V. berus* [6]. A poison-centre toxicologist's opinion is recommended before giving it [6]. In
-a French poison-centre study of 297 treated patients (2017-2018), hospital stay was longer when antivenom was
+a French poison-centre study of 297 cases (2017-2018), hospital stay was longer when antivenom was
 given **more than 12 hours** after the bite; the authors say it should be given as early as possible [7].
 Antivenom is **not** a field treatment and is not available outside hospital.
 
@@ -246,7 +251,7 @@ Keep trying to reach 15 or 112 ([France layer](../../../_france/_index.md)).
 **Scale in France.** About **300 viper bites a year** are recorded in mainland France, and barely half lead to
 a moderate or severe envenomation [1]. VetAgro Sup also gives about 300 a year [8]. ARS Pays de la Loire,
 citing ANSES, reported 273 to 375 land-snake exposures a year in 2010-2016 [5]. One 2021 case report gives
-"environ 1 000 morsures par an" and a 3-10% death rate among envenomed patients [10]; it does not show its
+"1 000 cas/an" and a 3-10% death rate among envenomed patients [10]; it does not show its
 source on the visible page and contradicts the poison-centre figures above, so this entry does not use it.
 No source opened gave Île-de-France bite figures.
 
@@ -312,5 +317,6 @@ Poisoning advice and doubt about the snake: **centre antipoison de Paris, 01 40 
     Fontainebleau et des espèces inféodées à ces milieux* (undated), https://www.aaff.fr/wp-content/uploads/2023/12/animaux.pdf (T3; opened 2026-12-18 as PDF text)
 13. Ville de Paris, *Espèce cible de Paris : l'Orvet fragile*, May 2017 (cites the former 2007 protection
     arrêté, since replaced by [3]), https://www.marne.gouv.fr/contenu/telechargement/32314/202654/file/EC_Orvet%20fragile_mai2017_V1.pdf (T1; opened 2026-12-18 as PDF text)
+14. GBIF.org, occurrence search restricted to Île-de-France (GADM FRA.8_1) for *Vipera aspis* and *Vipera berus*, with counts per département, year and dataset (datasets include SINP Île-de-France / Cettia, ONF, ZNIEFF inventories, forêt régionale de Grosbois monitoring 2007–2013, and citizen-science records), https://www.gbif.org/occurrence/search?gadm_gid=FRA.8_1 (T2, aggregator of T1/T2 datasets; queried 2026-12-18)
 
 Related: [hazards index](../_index.md), [France layer: emergency numbers, centres antipoison, law](../../../_france/_index.md), [anaphylaxis and allergic reaction](../../../../substrate/06_first_aid/entries/anaphylaxis-and-allergic-reaction.md), [bleeding control and shock (tourniquets are for bleeding only)](../../../../substrate/06_first_aid/entries/bleeding-control-and-shock.md), [wound infection management](../../../../substrate/06_first_aid/entries/wound-infection-management.md), [ticks in Île-de-France](ticks-idf.md).

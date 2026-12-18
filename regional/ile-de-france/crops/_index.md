@@ -35,9 +35,10 @@ What it means: **central Paris has about half the frost nights of the outer dép
 (beans, squash) go out from mid-May, a little later on the Yvelines plateau and in Seine-et-Marne; air frost
 comes back in October outside Paris and in November in the city. Météo-France's national study of 130 plain
 stations (1951-2023) found frost somewhere in France between 14 May and 30 June in 49 of 73 years, so the
-Saints de glace (11-13 May) are not a guarantee. Winters rarely go below -10 °C (0.1 to 0.5 nights a year),
-which most cabbages, leeks and garlic should survive (this pack's inference from the cold tolerances in the entries), but the records (-15.8 to -23.9 °C) would not be survivable for
-some of them. **No Essonne (91) or Val-d'Oise (95) station sheet was opened**; Trappes is the nearest plateau
+Saints de glace (11-13 May) are not a guarantee. Nights at or below -5 °C number 1.6 to 5.5 a year and
+nights at or below -10 °C 0.1 to 0.5. Cabbage tolerances found: about -7 to -9 °C (UMD), -9 to -12 °C for a night or
+two in young plants (UNH), so most winters are within them, not all; no opened source gives a cold limit for leek or
+garlic. The records (-15.8 to -23.9 °C) are below every tolerance found. **No Essonne (91) or Val-d'Oise (95) station sheet was opened**; Trappes is the nearest plateau
 reference for western Essonne, Melun for the south-east.
 
 **The crops.**
@@ -49,17 +50,17 @@ reference for western Essonne, Melun for the south-east.
   microwaving and roasting are less effective (EFSA); a slow cooker is not enough (Health Canada). The bean weevil survives cold.
 - **Winter squash** stores for months at about 10-13 °C. The danger is **bitter squash (cucurbitacins)**: a
   hybrid from saved seed looks identical to the edible one, and cooking does not remove the toxin. Taste a
-  small raw piece and spit it out; bitter means throw it away. Buy new seed each year.
+  small raw piece of every squash, bought or grown, and spit it out; bitter means throw it away (most squash
+  in the French poison-centre series had been bought in a shop). Buy new seed each year.
 - **Cabbage, leek and garlic** carry the winter: cabbage stands in the garden through autumn frosts and keeps
   up to 5 months at 0 °C and 95 % humidity; leeks are dug from the ground all winter under mulch; garlic is
   planted in October and needs about two months of 0-10 °C cold to form bulbs.
 
-**Urban soil comes before the calendar.** In Paris and the inner suburbs, soil can hold lead (old paint in
-pre-1949 buildings, courtyards and gardens), other metals and hydrocarbons. The ARS Île-de-France reference
-value for lead in a vegetable garden is 54 mg/kg (100 mg/kg for raised beds or ornamental use), and the main
-exposure route for gardeners is swallowing soil and dust, not eating vegetables. An ARS sheet on metal-polluted
-soil lists **leek, potato and carrot among the crops to avoid** on such soil and fruit vegetables (including
-squash) as the better choice. Read the urban-soil hazard entry before growing on city ground:
+**Urban soil comes before the calendar.** In Paris and the inner suburbs, garden soil can hold lead and other
+metals; the reference values, sources and exposure routes are in the urban-soil hazard entry (this domain did not
+verify them). An ARS Pays de la Loire sheet on metal-contaminated soil (written for residents near the former La Lucette mine,
+Le Genest-Saint-Isle, June 2023) advises avoiding **leek** (with chard and celery), **carrot** and **potato** on such soil and prefers fruit
+vegetables (tomato, pepper, **squash**, cucumber). Read the urban-soil hazard entry before growing on city ground:
 `../hazards/entries/urban-garden-soil-contamination-idf.md` (HAZARD, owned by the hazards domain).
 
 **Seed saving** is where these crops differ most. Potato and garlic are clones: replant tubers or cloves, and
@@ -103,6 +104,7 @@ Sorted with the highest `hazard_severity` / `confusability_level` first.
   coloquinte) can look exactly like an edible squash (ANSES via Santé.fr). Not `deadly-lookalike-exists`: the
   French poison-centre series of 353 cases (2012-2016) had no deaths and no severe cases, 4 % moderate.
   `expert_id_required: false` because no expert can tell by eye; the discriminator is the raw taste test.
+  `field_id_not_appropriate: true` because appearance alone can never clear a squash: the taste test is required.
   `hazard_severity: moderate` (vomiting, bloody diarrhoea, dehydration that can need hospital).
 - `haricot-sec-dry-bean-idf`: `hazard_severity: moderate` (EFSA 2026: undercooked beans are a health concern
   for all age groups; symptoms usually short, children more vulnerable).
@@ -115,7 +117,7 @@ Sorted with the highest `hazard_severity` / `confusability_level` first.
   harvest rights are in `../../_france/_index.md` §7 (legal section, being written); nothing here is legal advice.
 
 **Sources.** French T1: Météo-France (climate), ANSES via Santé.fr (squash), the health ministry's
-self-consumption guide, ARS Île-de-France and Ville de Paris (soil, lead), DRAAF/Chambre régionale
+self-consumption guide, ARS Pays de la Loire (crops to avoid on metal-contaminated soil), DRAAF/Chambre régionale
 d'agriculture d'Occitanie (garlic storage). EU and foreign T1: EFSA (lectins 2026, glycoalkaloids 2020),
 Luxembourg food-safety bodies (ALVA, Division de la sécurité alimentaire), Health Canada. T2: FNAMS/ITAB
 seed-production sheets (bean, courgette, cabbage), a French poison-centre case series (Clinical Toxicology 2018),

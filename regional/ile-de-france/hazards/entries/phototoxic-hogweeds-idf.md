@@ -133,7 +133,7 @@ hazard_type: plant
 >   glossy and deeply cut [7][8][12].
 > - Any hogweed at all if your skin will see sun: common hogweed is less toxic but carries the same kind of risk for
 >   sensitive people [8], and its sap also causes dermatitis up to 48 hours later [14].
-> - A **yellow**-flowered umbel on a grooved hollow stem by a road or field edge (wild parsnip) [19].
+> - A **yellow**-flowered umbel on a stem with vertical grooves by a road or field edge (wild parsnip) [19].
 >
 > **Confusable with:**
 > - **Berce commune** (*Heracleum sphondylium*) → under 2 m, umbel 15 to 30 rays and rarely over 20 cm, rounder matte
@@ -170,7 +170,7 @@ hazard_type: plant
   années" [10].
 - **Afterwards:** brown or white marks and light-sensitive skin for **months, sometimes years** [7][8][13]. The
   sources vary: "plusieurs semaines, voire plusieurs mois" (FREDON brochure) [12]; beyond 6 months (MSA) [15];
-  several months (INSPQ) [16]; scars up to six years, usually a few months (NY DEC) [17].
+  light sensitivity for several months (INSPQ) [16]; scars up to six years, usually a few months (NY DEC) [17].
 - **Eyes.** French sources say: rinse, protect from light, see a doctor [7][12]. Cornell (USA): sap in the eyes "may
   cause temporary to permanent blindness" [18]. No opened French source mentions blindness.
 - **How often.** The MSA poster gives **358 cases recorded in France from 2009 to 2015** and calls the risk
@@ -189,7 +189,7 @@ hazard_type: plant
   banks of the Seine, Marne, Oise and smaller rivers, wasteland and road verges. A place is never a guarantee either way.
 - **Look** (French official descriptions) [7][8][12]:
   - **Height** 2 to 3 m when in flower, sometimes up to 5 m.
-  - **Stem** robust, hollow, ridged, **spotted with purple**, with rough white hairs; 4 to 10 cm thick.
+  - **Stem** robust, hollow, ridged, **spotted with purple**, with rough white hairs; 5 to 10 cm thick (ARS Auvergne-Rhône-Alpes; FREDON: up to 10 cm).
   - **Leaves** up to 1 m, deeply cut, **dark green and glossy** above; FREDON: 3 to 5 leaflets, finely toothed,
     pointed tips.
   - **Flowers** white, in huge umbels: the main umbel at least 20 cm across (ARS Normandie), about 50 cm and up to
@@ -228,7 +228,7 @@ hazard_type: plant
 - **Danger — no French source opened.** None of the French pages opened for this entry mentions parsnip. Cornell
   (USA): wild parsnip sap causes phytophotodermatitis; the furanocoumarin is in all above-ground parts; the exposed area
   stays sensitive for about 8 hours; symptoms can last up to two years [19]. Treat it as phototoxic.
-- **Look** (Cornell): flat-topped umbels of **yellow** flowers; hollow stems with vertical grooves; yellowish-green
+- **Look** (Cornell): flat-topped umbels of **yellow** flowers; stems with vertical grooves; yellowish-green
   compound leaves with 3 to 5 toothed leaflets; up to about 1.5 m (5 feet) in flower; disturbed ground, roadsides,
   abandoned fields [19].
 
@@ -251,7 +251,7 @@ with other umbellifers, and the leaf stage is the hardest to identify (see the g
 - **Do not touch your face** while working. Take off clothes and gloves **inside out**, then wash them and the tools
   [7][8][9].
 - **Do not burn the cut plants** (ARS Auvergne-Rhône-Alpes says burning plant waste is prohibited) and do not use
-  herbicides (not recommended) [7].
+  herbicides ("à proscrire") [7].
 - **Children:** never let them play with hollow umbellifer stems [8]. Keep pets out of stands: dogs carry sap on
   their fur [16].
 - **Sun is the trigger.** Sap left on the skin keeps the risk alive after you leave the plant: wash it off and keep
@@ -289,7 +289,7 @@ with other umbellifers, and the leaf stage is the hardest to identify (see the g
 - **Child exposed:** see a doctor quickly or call the **centre antipoison de Paris, 01 40 05 48 48** (ARS Normandie
   gives this number) [8][12].
 - **Any skin reaction or blisters:** see a doctor or call the centre antipoison [8][9][13].
-- **Large area, face, eyes or mucous membranes:** see a doctor [7].
+- **Large area, or a particularly vulnerable one such as the eyes:** see a doctor [7].
 - **Severe symptoms:** call **15 or 112** (FREDON plantes-risque) [13][14].
 
 ## ⚠ WHEN IT'S AN EMERGENCY
@@ -297,8 +297,8 @@ with other umbellifers, and the leaf stage is the hardest to identify (see the g
 - **Sap in the eyes:** rinse 15 minutes, then medical care the same day [7][11][12]. Possible permanent eye damage [18].
 - **Large or deep burns, blisters over a wide area, burns on the face, hands or groin:** call **15** (SAMU) or
   **112** — the [burns](../../../../substrate/06_first_aid/entries/burns.md) entry lists these as emergency triggers
-  (it says 911; in France dial 15 or 112). The French sources ask for a doctor quickly for a large burn, the face,
-  eyes or mucous membranes [7][12].
+  (it says 911; in France dial 15 or 112). The French sources ask for a doctor for a large burn or area, a vulnerable
+  area such as the eyes, or a child [7][12].
 - **Any burn or reaction in a child:** doctor without delay, or the **centre antipoison 01 40 05 48 48** [8][12].
 - **Fever, spreading redness or pus in a blistered area** days later: infection, see a doctor
   ([wound infection](../../../../substrate/06_first_aid/entries/wound-infection-management.md)).

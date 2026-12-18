@@ -32,6 +32,10 @@ sources:
     publisher: Préfet du Val-de-Marne (DRIEAT Île-de-France)
     url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-94.pdf"
     tier: T1
+  - title: "Arrêté n°2026-18757 du 11 mai 2026 (ouverture 2026-2027, Val-d'Oise), copy hosted by chasseurdefrance.com (opened 2026-12-18)"
+    publisher: Préfecture du Val-d'Oise (DDT 95)
+    url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf"
+    tier: T1
   - title: "Réglementation générale des bois de Boulogne et de Vincennes (opened 2026-12-18)"
     publisher: Ville de Paris
     url: "https://cdn.paris.fr/paris/2024/02/01/reglement_bois-nzcF.pdf"
@@ -81,10 +85,10 @@ common_names:
   - Roe deer
 scientific_name: Capreolus capreolus
 legal_status: regulated
-season_normal: "2026-2027, plan de chasse species (each animal needs a bracelet from an individual hunting plan; not legal advice). 77, 78, 91: 1 June 2026 to 28 Feb 2027, but from 1 June to 19 Sept only at affût or approche by holders of an individual plan and summer authorisation. 92, 93, 94: battue 20 Sept 2026 to 28 Feb 2027, summer stalking from 1 June on plan + authorisation. Val-d'Oise (95) not read; no arrêté for Paris (75) found."
-internal_cook_temp: "74°C at the core (this pack's single rule for wild mammals). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for venison; Penn State gives 63°C (145°F) for whole cuts, 71°C ground, 74°C stews and leftovers. No French official temperature for roe deer was found; Santé.fr says roe deer meat must be 'cuits à cœur' (hepatitis E). 74°C meets every figure."
+season_normal: "2026-2027, plan de chasse species (each animal needs a bracelet from an individual hunting plan; not legal advice). 77, 78, 91: 1 June 2026 to 28 Feb 2027, but from 1 June to 19 Sept only at affût or approche by holders of an individual plan and summer authorisation. 92, 93, 94: battue 20 Sept 2026 to 28 Feb 2027, summer stalking from 1 June on plan + authorisation. Val-d'Oise (95): 1 June 2026 to 28 Feb 2027, before the general opening only approche or affût with an individual authorisation. No arrêté for Paris (75) found."
+internal_cook_temp: "74°C at the core (this pack's single rule for wild mammals). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for venison; Penn State gives 63°C (145°F) for whole cuts, 71°C ground, 74°C stews and leftovers. No French official temperature for roe deer meat was found; Santé.fr links hepatitis E to raw or undercooked roe deer meat and says foods with raw roe deer liver must be 'cuits à cœur'. 74°C meets every figure."
 edibility_status: edible-when-prepared
-hazard_severity: moderate
+hazard_severity: high
 confusability_level: low
 preparation_required: true
 expert_id_required: false
@@ -105,11 +109,11 @@ Roe deer is a **plan de chasse** species everywhere it is hunted in Île-de-Fran
 
 | Département | Chevreuil | Conditions |
 |-------------|-----------|------------|
-| **Essonne (91)** [1] | 1 June 2026 to 28 Feb 2027 | Before 20 Sept only at approche or affût, only by holders of an individual summer-shooting plan; every animal taken counts against the plan. Declare each roe deer to the FICIF within 48 hours. Plan for 2026-2027: 1,625 to 3,485 roe deer outside parks, by unit (Dourdan 400 to 950; Milly 300 to 550; Saint-Vrain 255 to 475…) |
+| **Essonne (91)** [1] | 1 June 2026 to 28 Feb 2027 | Before 20 Sept only at approche or affût, only by holders of an individual summer-shooting plan; every animal taken counts against the plan. Declare each roe deer to the FICIF within 48 hours. Plan for 2026-2027: 1,625 to 3,485 roe deer outside parks (minimum and maximum, by management unit) |
 | **Seine-et-Marne (77)** [2] | 1 June to 19 Sept 2026 (approche or affût, individual prefectoral authorisation); 20 Sept 2026 to 28 Feb 2027 | "En toutes périodes, ces espèces sont soumises à plan de chasse obligatoire et le tir à balle ou à l'arc est obligatoire", except a few listed territories (Marne-la-Vallée, three aerodromes, Varreddes, Saint-Mery) where shot is allowed. Summer kills reported to the fédération within 48 hours |
 | **Yvelines (78)** [3] | 1 June 2026 to 28 Feb 2027 | 1 June to 19 Sept only at approche or affût, by day, with an individual plan and a prefectoral summer authorisation; daily kill sheets to the FICIF within 48 hours. Plan 2026-2027: 2,320 to 4,210 roe deer across ten units |
 | **Hauts-de-Seine (92), Seine-Saint-Denis (93), Val-de-Marne (94)** [4][5][6] | "Cerf, Chevreuil — En battue": 20 Sept 2026 to 28 Feb 2027 | From 1 June to the opening, approche or affût only, by day, by holders of a plan de chasse and a summer authorisation |
-| **Val-d'Oise (95)** | Not read in this session | Check the préfecture du Val-d'Oise |
+| **Val-d'Oise (95)** [18] | 1 June 2026 to 28 Feb 2027 | Before the general opening (20 Sept), only approche or affût, by holders of an individual anticipated-shooting authorisation (arrêté n°2026-18758, not read) |
 | **Paris (75)** | No hunting arrêté found | In the bois de Boulogne and de Vincennes, taking, chasing or killing animals and using any weapon (including slings and bows) is forbidden [7] |
 
 Essonne also limits rifle bullets on small territories (under 5 ha) in the general season, and hunting in the forêt de Sénart to Thursdays in the general season [1]. Hunting in snow is banned except for listed cases, which include "l'application du plan de chasse légal" [1][5][6].
@@ -120,7 +124,7 @@ Hunting and trapping are separate systems. This entry gives no trap or snare met
 
 ## Identification & Behavior
 
-- **Where in Île-de-France:** the official 2026-2027 plans show roe deer across the forested and farmed outer ring: thousands a year in Yvelines (2,320 to 4,210) and Essonne (1,625 to 3,485), and a compulsory plan across Seine-et-Marne [1][2][3]. The inner-suburb départements (92, 93, 94) also open a roe deer season [4][5][6].
+- **Where in Île-de-France:** the official 2026-2027 plans show roe deer across the forested and farmed outer ring: thousands a year in Yvelines (2,320 to 4,210) and Essonne (1,625 to 3,485), and a compulsory plan across Seine-et-Marne [1][2][3]. Val-d'Oise and the inner-suburb départements (92, 93, 94) also open a roe deer season [4][5][6][18].
 - **Confusable deer:** the same arrêtés cover **daim** (fallow deer) and **cerf élaphe** (red deer) under separate plans and separate bracelets [1][3]. Essonne's arrêté sets six bracelet types for red deer and states which bracelet may be used on which animal [1]. Each animal shot must carry a bracelet of the type the plan allows for it [1]. The physical traits that separate roe, fallow and red deer were **not** taken from an opened source in this session; do not shoot a deer you cannot name with certainty (general practice).
 - **Sign:** tracks, droppings, browsed shoots (general practice).
 
@@ -128,7 +132,7 @@ Hunting and trapping are separate systems. This entry gives no trap or snare met
 
 ## Harvest
 
-Use only the method the period allows: approche or affût in summer; rifle bullet or bow only in Seine-et-Marne [2]. Affût and approche of plan species are allowed from one hour before sunrise to one hour after sunset; other hunting keeps the shorter daily hours (for example 9:00 to 17:00 from 1 Nov to 15 Jan in 91, 92, 78) [1][3][4]. Safety rules in every arrêté: no shooting on or across public roads or railways, toward power lines, or toward houses within range [1]. Collective big-game hunts need fluorescent vests and temporary road signs (L. 424-15, quoted in [1]).
+Use only the method the period allows: approche or affût in summer; rifle bullet or bow only in Seine-et-Marne [2]. Affût and approche of plan species with bullet or bow are allowed from one hour before sunrise to one hour after sunset; other hunting keeps the shorter daily hours (for example 9:00 to 17:00 from 1 Nov to 15 Jan in 91, 92, 78, 95) [1][3][4][18]. Safety rules in every arrêté: no shooting on or across public roads or railways, toward power lines, or toward houses within range [1]. Collective big-game hunts need fluorescent vests and temporary road signs (L. 424-15, quoted in [1]).
 
 ---
 
@@ -162,16 +166,16 @@ Quarter and bone out: shoulders, haunches, loins, neck (general practice). Wash 
 - **Cool, then keep cold:** hold at 4°C or below for two to three days at most if you process it yourself [15]. Hide-on ageing at 0 to 3°C for 2 to 3 days [14].
 - **Fridge:** use within two or three days [15].
 - **Freezer:** wrapped game keeps 9 to 12 months for quality; do not refreeze thawed meat [15]. Freezing is storage, not cooking.
-- **Jerky:** heat strips to 71°C before drying [15]; follow a tested recipe for the drying step.
+- **Jerky:** Penn State heats strips to 71°C before drying [15]; this pack's rule is 74°C at the core first. Follow a tested recipe for the drying step.
 
 ---
 
 ## ⚠ DISEASE & PARASITE
 
-> ⚠ **HEPATITIS E — roe deer meat is named as a source in France; "sashimis de viande de chevreuil et de cerf" have caused outbreaks [8].**
+> ⚠ **HEPATITIS E — roe deer meat is named as a source in France; sashimis of roe deer and deer meat were among the foods in the main outbreaks studied [8]. Severe forms ("hépatites fulminantes") can occur in people with another liver disease and in pregnant women, and are fatal in 3 to 10% of those cases [8].**
 >
 > **What the sources say:**
-> - Santé.fr: human infection comes from "viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs"; these "doivent être cuits à cœur"; everyone who touched that meat must wash their hands [8].
+> - Santé.fr: in France human infection is "largement associée à la manipulation et à la consommation de viandes crues ou peu cuites issus du porc, du sanglier et des chevreuils et cerfs, mais aussi des lapins et des lièvres"; foods containing raw roe deer liver "doivent être cuits à cœur"; everyone who touched pork, boar, roe deer or deer meat must wash their hands [8].
 > - Santé publique France lists "viande et abats de sanglier, de cerf" among foods involved and suspects hand-to-mouth spread in hunters [9]. Incubation 2 to 8 weeks; silent in 65 to 95% of cases; can cause fever, fatigue, nausea, vomiting, abdominal pain, then jaundice [9].
 > - **Higher-risk people:** pregnant women, immunocompromised people, people with chronic liver disease [8][9].
 >
@@ -185,7 +189,7 @@ Quarter and bone out: shoulders, haunches, loins, neck (general practice). Wash 
 >
 > **What is NOT known from this session's sources:** whether chronic wasting disease (CWD, a deer prion disease) has been found in France or in roe deer. No opened page covered it; this entry makes no claim either way. As a precaution only, apply the anatomical avoidance rule (no brain, spinal cord, eyes, spleen, tonsils, lymph nodes).
 >
-> **Animal found dead or sick:** report it through the OFB **Sagir** network, which relies in each département on one contact at the fédération des chasseurs and one at the OFB departmental service (sagir@ofb.gouv.fr) [13]. In Île-de-France: the FICIF (91, 78, 92, 93, 94) or the fédération of Seine-et-Marne, and the OFB service départemental [1][2][3].
+> **Animal found dead or sick:** report it through the OFB **Sagir** network, which relies in each département on one contact at the fédération des chasseurs and one at the OFB departmental service (sagir@ofb.gouv.fr) [13]. In Île-de-France: the FICIF (91, 78, 92, 93, 94, 95) or the fédération of Seine-et-Marne, and the OFB service départemental [1][2][3].
 >
 > **Verdict:** Gloves, hand-washing, full cooking. Never raw or rare roe deer (no carpaccio, no tartare, no sashimi).
 
@@ -194,7 +198,7 @@ Quarter and bone out: shoulders, haunches, loins, neck (general practice). Wash 
 ## ⚠ MANDATORY PREPARATION
 
 **Internal cook temperature (roe deer, every cut):**
-- **74°C at the core**, measured with a thermometer at the thickest part. This pack uses one number for all wild mammals. Sources: the USDA chart as reproduced by UMaine Extension lists venison "wild or farm-raised" at 71°C (160°F) [16]; Penn State lists 63°C (145°F) for whole cuts, 71°C (160°F) for ground meat and 74°C (165°F) for stews, soups, casseroles and leftovers [15]. No French official figure for roe deer was found; Santé.fr requires roe deer meat to be "cuits à cœur" [8]. 74°C meets every figure.
+- **74°C at the core**, measured with a thermometer at the thickest part. This pack uses one number for all wild mammals. Sources: the USDA chart as reproduced by UMaine Extension lists venison "wild or farm-raised" at 71°C (160°F) [16]; Penn State lists 63°C (145°F) for whole cuts, 71°C (160°F) for ground meat and 74°C (165°F) for stews, soups, casseroles and leftovers [15]. No French official figure for roe deer meat was found; Santé.fr ties hepatitis E to raw or undercooked roe deer meat and requires foods with raw roe deer liver to be "cuits à cœur" [8]. 74°C meets every figure.
 - **Never raw or rare:** no carpaccio, tartare or sashimi [8].
 - Colour alone is not proof; use a thermometer when you have one (general practice).
 
@@ -230,3 +234,4 @@ Quarter and bone out: shoulders, haunches, loins, neck (general practice). Wash 
 15. **Proper Care and Handling of Venison from Field to Table** — Penn State Extension (U.S.; technique only). https://extension.psu.edu/proper-care-and-handling-of-venison-from-field-to-table
 16. **In the Kitchen: Safe Minimum Internal Temperatures** — University of Maine Cooperative Extension (reproduces the USDA chart). https://extension.umaine.edu/food-health/2024/03/01/internal-temperatures/
 17. **Fiche n°7 Produits de la chasse, gibier sauvage** (storage 7°C for large game) — DRAAF Auvergne-Rhône-Alpes. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf
+18. **Arrêté n°2026-18757** (Val-d'Oise, opening 2026-2027) — Préfecture du Val-d'Oise, copy at chasseurdefrance.com. https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf

@@ -33,7 +33,7 @@ one in Île-de-France). Details and sources: [`../_france/_index.md`](../_france
 | **Average last spring frost / first autumn frost** | **No official date found.** No Météo-France page publishing an average last-frost or first-frost date for any Île-de-France station was opened in this session. Use frost-day counts: Paris-Montsouris averages **20.8 days a year with a minimum at or below 0 °C**, Orly 36.2, Brétigny 44.1, Melun 46.5, Trappes 39.0 (normals 1991–2020) [1]–[5]. At Paris the frost months run from October (0.1 day) to April (0.1 day); at Trappes from October (0.6) to April (1.2), and the sheet prints 0.0 for May [1][3] |
 | **Precipitation** | 634 mm a year at Paris-Montsouris, 622 mm at Orly, 629 mm at Brétigny, 658 mm at Melun, 686 mm at Trappes (1991–2020) [1]–[5]. Rain falls in every month (7 to 12 days of ≥1 mm a month at Paris) [1]. **All surface water needs treatment** (see [`../../substrate/02_water/_index.md`](../../substrate/02_water/_index.md)); rivers here also carry urban and industrial pollution (see [`hazards/_index.md`](hazards/_index.md)) |
 | **Heat** | Records: **42.6 °C at Paris-Montsouris on 25 July 2019**, 41.9 °C at Orly and Melun, 42.0 °C at Brétigny, 40.6 °C at Trappes (2019) [1]–[5]. Paris averages 14.0 days a year at or above 30 °C [1] |
-| **Cold** | Records: −23.9 °C at Paris-Montsouris (10 December 1879), −16.8 °C at Orly (17 January 1985), −19.8 °C at Melun (1985), −15.8 °C at Trappes (17 January 1985), −20.6 °C at Brétigny (dated January 2010 on the sheet) [1]–[5] |
+| **Cold** | Records: −23.9 °C at Paris-Montsouris (10 December 1879), −16.8 °C at Orly (17 January 1985), −19.8 °C at Melun (1985), −15.8 °C at Trappes (17 January 1985), −20.6 °C at Brétigny (8 January 2010, as printed on the sheet) [1]–[5] |
 | **Elevation** | The five reference stations sit between 75 m and 167 m [1]–[5]. The region's highest and lowest points were **not confirmed** on an official page in this session (pages found disagreed); no figure is given |
 | **Land** | Outside Paris: farmland (utilised agricultural area) **48.0%** and wooded land **25.9%** of the territory (Agreste 2023, via Insee) [15]. Wooded land about **287,000 ha, a quarter of the region**, with about 100 million visits a year (Conseil régional, 2026) [18] |
 
@@ -128,8 +128,11 @@ rivers and canals [16].
 
 Other Paris figures [1]: 2.6 days a year stay at or below 0 °C all day; 1.6 nights reach −5 °C; 55.4 days reach
 25 °C. Wettest day on record: 104.2 mm (6 July 2001). Strongest gust 1981–2025: 47 m/s (about 170 km/h) on
-26 December 1999; 39.7 days a year with gusts of at least 58 km/h. The sheet gives **no snow, fog or storm-day
-counts** ("Données non disponibles").
+26 December 1999; 39.7 days a year with gusts of at least 58 km/h. The Paris sheet gives **no snow, fog or
+storm-day counts** ("Données non disponibles"). Two outer stations do: **Orly** averages 13.2 days of snow, 26.4
+days of fog and 20.5 days of thunderstorm a year (fog peaks November–January, thunder May–August); **Trappes**
+averages 14.5 days of snow a year, from October to May, most from December to March (1991–2020) [2][3]. The Melun
+and Brétigny sheets give none [4][5].
 
 ### Trappes (167 m, Yvelines plateau), normals 1991–2020 [3]
 
@@ -148,7 +151,7 @@ Trappes: 4.8 days a year below 0 °C all day, 4.8 nights at −5 °C or colder, 
 | Station | Mean min / max °C | Rain mm | Frost days | Days ≥30 °C | Record high | Record low |
 |---------|------------------|---------|-----------|-------------|-------------|------------|
 | Orly (86 m) [2] | 7.9 / 16.3 | 622.2 | 36.2 | 13.0 | 41.9 °C, 25 Jul 2019 | −16.8 °C, 17 Jan 1985 |
-| Brétigny-sur-Orge (78 m) [5] | 7.4 / 16.4 | 628.9 | 44.1 | 14.4 | 42.0 °C, 25 Jul 2019 | −20.6 °C (January 2010, as dated on the sheet) |
+| Brétigny-sur-Orge (78 m) [5] | 7.4 / 16.4 | 628.9 | 44.1 | 14.4 | 42.0 °C, 25 Jul 2019 | −20.6 °C, 8 Jan 2010 (as printed on the sheet) |
 | Melun (91 m) [4] | 7.2 / 16.1 | 657.9 | 46.5 | 12.9 | 41.9 °C, 25 Jul 2019 | −19.8 °C, 17 Jan 1985 |
 
 Orly's record daily rain is 75.4 mm on 11 June 2018 [2]; the Val-de-Marne prefecture reports 40.5 mm of it fell
@@ -229,8 +232,8 @@ rules are in [`game-animals/_index.md`](game-animals/_index.md); bites, rabies a
 - **Bats**: 20 species occur regularly; the share of threatened bat species in the region is three times the
   national share (regional red list, 2017) [33]. **Any contact with a bat** means a visit to a centre
   antirabique ([`../_france/_index.md`](../_france/_index.md) §3).
-- **Beaver** (*castor d'Europe*): back in Île-de-France after more than a century, first signs in Essonne;
-  nationally protected since 1968 [35].
+- **Beaver** (*castor d'Europe*): back in Île-de-France after more than a century; the first signs were found
+  along the Essonne by the river syndicate SIARCE (ARB conference, 2018); nationally protected since 1968 [35].
 
 **Reptiles and amphibians.** 27 species are assessed in the region; 7 (26%) are threatened and 8 near
 threatened (regional red list, December 2024) [32]. **All reptiles are strictly protected**: killing one can
@@ -251,7 +254,8 @@ in Île-de-France; the house sparrow fell 53%, the grey partridge 63%; the magpi
 specialist to rise (+27%) [34].
 
 **Invasive and introduced animals.**
-- **Coypu** (*ragondin*): 4,508 records [31]; named among invasive species by ARB [36].
+- **Coypu** (*ragondin*): 4,508 records [31]; named among invasive species by ARB, which adds that coypu and
+  muskrat carry **leptospirosis**, as native rodents do [36]. Water and banks they use are a leptospirosis risk.
 - **Yellow-legged (Asian) hornet** (*frelon à pattes jaunes / asiatique*, *Vespa velutina*): records in all
   eight départements [31].
 - **Red swamp crayfish** (*écrevisse de Louisiane*): records in seven départements, Val-d'Oise not listed [31].
@@ -289,7 +293,8 @@ lists, not abundance.
 - **Forests.** No official page giving the tree-species make-up of Île-de-France forests was opened in this
   session; no percentage is given. The atlas records beech (*hêtre*, regional status LC) in ZNIEFF zones such as
   the forests of Saint-Germain-en-Laye, Marly and Sénart, and Scots pine (*pin sylvestre*) widely, including the
-  Fontainebleau massif [31]. Fire, drought and heat are stressing these forests [20][39].
+  Fontainebleau massif [31]. Fire is a growing threat to these forests [20]; ARB says forests still act as a
+  climate refuge for wildlife, a role that more frequent extreme events may weaken [39].
 - **Invasive plants.** Japanese knotweed (*renouée du Japon*): 4,665 records, 1944–2026 [31]; "bien présente en
   contexte humide" [36]. Ragweeds (*ambroisies*, three species) and giant hogweed (*berce du Caucase*) are named
   as invasive by ARB, without an Île-de-France location in that article [36]. Giant hogweed sap burns the skin:
@@ -314,10 +319,12 @@ lists, not abundance.
   - **River flood (slow, winter).** The critical period "s'étend traditionnellement de novembre à mars"; a
     1910-type flood takes 10 to 15 days to peak in Paris (Ville de Paris) [24]. 1910: 8.62 m at the Pont
     d'Austerlitz (28 January 1910); since then 7.32 m (6 January 1924), 7.12 m (23 January 1955), 6.10 m (4 June 2016), 5.88 m
-    (29 January 2018) [23]. A 1910-type flood could affect 5 million people, cost 3 to 30 billion euros and
-    cut networks "au-delà de la zone inondée" (OECD study, 2014) [27][23]. The June 2016 flood came after
-    near-record rain on 28–31 May and flooded the Loing and small tributaries first, with groundwater rising as
-    well [28]. Heavy rain also floods streets when drains overflow (Géorisques) [29]: Orly took 40.5 mm in one
+    (29 January 2018) [23]. A 1910-type flood could affect 5 million people and cause 3 to 30 billion euros of
+    damage (OECD study, January 2014); the ministry's answer adds that cuts to energy, water, sewage, transport and
+    communication networks "propageront les effets de la crue au-delà de la zone inondée" [27]. The June 2016
+    flood followed an almost exceptional rainfall total ("cumul de pluies quasi exceptionnel") on 28–31 May, which
+    caused major floods on the Loing and the small Île-de-France tributaries, then the Seine; it brought both
+    overflow and rising groundwater [28]. Heavy rain also floods streets when drains overflow (Géorisques) [29]: Orly took 40.5 mm in one
     hour on 11 June 2018 and Saint-Maur-des-Fossés 39.5 mm in one hour on 19 June 2021 [23]. Full entry:
     [`hazards/_index.md`](hazards/_index.md).
   - **Heatwave (summer).** Records above 40 °C across the region in 2019 [1]–[5]; a city heat island of more
@@ -385,15 +392,15 @@ for collapse, seizure, trouble breathing or if they cannot be woken; do not indu
 All opened on 2026-12-18. T1 = official; T2 = recognised authority; T3 = press or practitioner.
 
 1. Météo-France, *Fiche climatologique, statistiques 1991−2020 et records, PARIS-MONTSOURIS (75), indicatif 75114001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_75114001.pdf — T1. Both pages read (page 2: sunshine, gusts; "Nombre moyen de jours avec brouillard / orage / grêle / neige: Données non disponibles").
-2. Météo-France, *Fiche climatologique 1991−2020, ORLY (91), indicatif 91027002*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_91027002.pdf — T1. Sunshine 2009−2020.
-3. Météo-France, *Fiche climatologique 1991−2020, TRAPPES (78), indicatif 78621001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78621001.pdf — T1.
-4. Météo-France, *Fiche climatologique 1991−2020, MELUN (77), indicatif 77306001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_77306001.pdf — T1. Record dates printed as year only in one table; the 17 January 1985 date comes from the record-low date row.
-5. Météo-France, *Fiche climatologique 1991−2020, BRETIGNY_SAPC (91), indicatif 91103001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_91103001.pdf — T1. Its record-low date (January 2010) is reported as printed; gust records stop on 03/01/2010; no sunshine data.
+2. Météo-France, *Fiche climatologique 1991−2020, ORLY (91), indicatif 91027002*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_91027002.pdf — T1. Sunshine 2009−2020. Page 2 gives fog, thunderstorm, hail and snow days.
+3. Météo-France, *Fiche climatologique 1991−2020, TRAPPES (78), indicatif 78621001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78621001.pdf — T1. Page 2 gives snow days (fog, thunder, hail: not available).
+4. Météo-France, *Fiche climatologique 1991−2020, MELUN (77), indicatif 77306001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_77306001.pdf — T1.
+5. Météo-France, *Fiche climatologique 1991−2020, BRETIGNY_SAPC (91), indicatif 91103001*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_91103001.pdf — T1. Record low printed as day 08, year 2010, in the January column; gust records stop on 03/01/2010 and wind statistics cover 1991–2010; no sunshine, fog or snow data.
 6. Météo-France, *Météo-France vous accompagne pour comprendre le phénomène d'îlot de chaleur urbain* (brochure, 2023). https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Brochure_ICU_web_V11.pdf — T1.
 7. Ville de Paris, « Canicule : avec cette carte, visualisez les écarts de température en un coup d'œil », mis à jour le 09/07/2025 (Apur map; Météo-France/DRIAS projections). https://www.paris.fr/pages/canicule-avec-cette-carte-visualisez-les-ecarts-de-temperature-en-un-coup-d-oeil-31838 — T1.
 8. Météo-France, « Quel climat futur en Île-de-France ? », publié le 13/05/2026, modifié le 25/11/2026. https://meteofrance.com/le-changement-climatique/quel-climat-futur/quel-climat-futur-en-ile-de-france — T1.
 9. Ville de Paris, « Paris à 50 °C, un exercice grandeur nature pour se préparer aux chaleurs extrêmes », mis à jour le 22/07/2025. https://www.paris.fr/pages/paris-50-c-un-exercice-grandeur-nature-pour-se-preparer-aux-chaleurs-extremes-24322 — T1.
-10. Inserm (Hémon, Jougla et al.), *Surmortalité liée à la canicule d'août 2003*, rapport d'étape, 25 septembre 2003. https://www.inserm.fr/wp-content/uploads/2017-11/inserm-rapportthematique-surmortalitecaniculeaout2003-rapportetape.pdf — T1. Provisional figures; the final report revised the national total.
+10. Inserm (Hémon, Jougla et al.), *Surmortalité liée à la canicule d'août 2003*, rapport d'étape, 25 septembre 2003. https://www.inserm.fr/wp-content/uploads/2017-11/inserm-rapportthematique-surmortalitecaniculeaout2003-rapportetape.pdf — T1. Provisional figures (rapport d'étape); the final report was not opened.
 11. Météo-France, « Vigilance canicule ». https://meteofrance.com/comprendre-la-vigilance/vigilance-canicule — T1.
 12. Ville de Paris, « La canicule », mis à jour le 24/06/2026. https://www.paris.fr/pages/la-canicule-5469/ — T1.
 13. Insee, *Insee Flash Île-de-France* n° 106, 18 décembre 2025 (populations de référence au 1er janvier 2023). https://www.insee.fr/fr/statistiques/8684539 — T1.
@@ -426,5 +433,5 @@ All opened on 2026-12-18. T1 = official; T2 = recognised authority; T3 = press o
 40. Arrêté du 11 mars 1991 relatif à la liste des espèces végétales protégées en région Île-de-France complétant la liste nationale (JO du 3 mai 1991), consolidated copy on AIDA (INERIS). https://aida.ineris.fr/reglementation/arrete-110391-relatif-a-liste-especes-vegetales-protegees-region-ile-france — T1 (official text, secondary host). Legifrance not opened; the count of 167 taxa was made on this copy.
 41. CBN du Bassin parisien, « Les derniers catalogues des trachéophytes sur l'ensemble du territoire du Conservatoire sont en ligne », 16/11/2026. https://cbnbp.mnhn.fr/article/les-derniers-catalogues-des-tracheophytes-sur-lensemble-du-territoire-du-conservatoire-sont — T1. Its link to the Île-de-France catalogue (https://mnhn.hal.science/mnhn-05802969v1) returned an access-denied page.
 42. Préfet de Seine-et-Marne, arrêté n° 2026/DDT/SEPR/146 relatif à l'ouverture et la clôture de la chasse, campagne 2026-2027 (copy published by the Fédération nationale des chasseurs). https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-77.pdf — T1 (official text, secondary host). Scanned images; read by OCR, pages 1–5.
-43. Préfète de l'Essonne, arrêté n° 2026-DDT-SE-202 du 18 mai 2026 portant ouverture générale et clôture de la chasse 2026-2027, with the related Essonne arrêtés (copy published by the Fédération nationale des chasseurs). https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-91.pdf — T1 (official text, secondary host). Scanned images; read by OCR. The general opening article was not legible in the scan; the hunting-hour schedule runs from 20 September 2026 to 28 February 2027.
+43. Préfète de l'Essonne, arrêté n° 2026-DDT-SE-202 du 18 mai 2026 portant ouverture générale et clôture de la chasse 2026-2027, with the related Essonne arrêtés (copy published by the Fédération nationale des chasseurs). https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-91.pdf — T1 (official text, secondary host). Scanned images; read by OCR. Article 1: general opening 20 September 2026 to 28 February 2027; hounds 15 September 2026 to 31 March 2027; vénerie sous terre closes 15 January 2027.
 44. ARB Île-de-France, « Conférence publique ARB îdF : le renard », 14 octobre 2020. https://www.arb-idf.fr/article/conference-publique-arb-idf-le-renard/ — T1.

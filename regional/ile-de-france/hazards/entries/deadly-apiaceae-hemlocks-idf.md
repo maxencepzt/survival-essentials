@@ -151,13 +151,14 @@ aide-mémoire, February 2020) [17]. Press relaying ANSES's June 2019 vigilance b
 from 2012 to 2018 and two deaths in two years [20][21]. These figures cover all plants, not only umbellifers.
 FREDON France publishes sheets on all three hemlocks from ANSES data. Its site covers plants that French rules
 class as a risk to health; for its lists, only plants rated at the highest toxicity level (3) were kept, following
-an ANSES opinion of 21 March 2019 [16]. The water-hemlock sheet says the plant is on the list of the arrêté du
-4 septembre 2020 [15].
+an ANSES opinion of 21 March 2019 [16]. Each of the three hemlock sheets says the plant is on the list of the
+arrêté du 4 septembre 2020 because it is toxic if eaten [13][14][15].
 
 **Presence in Île-de-France.** Checked on two regional references of the Conservatoire botanique national du Bassin
 parisien (CBNBP): the regional red list of 2011 [7] and the current Lobelia species sheets [1]–[6]. Lobelia prints a
-regional rarity code but does not define the letters; read them as a ranking from rare (R) to very common (CC, CCC).
-That reading is the usual French scale and is not spelled out on the opened pages.
+regional rarity code without defining it; the CBNBP 2011 catalogue defines the same classes by the number of the
+region's 533 grid squares with a record after 1990, from RRR (1–19) to CCC (443–533), with C = 265–343 and
+CC = 344–442 (see [toxic plants](toxic-plants-gardens-woods-idf.md) for the full scale and source).
 
 | Plant | Status in Île-de-France | Source |
 |-------|------------------------|--------|
@@ -173,7 +174,7 @@ That reading is the usual French scale and is not spelled out on the opened page
   person [23]. The Manuel MSD lists "grande ciguë" among plants that are very toxic and can be fatal [19].
 - **Look.** Cornell (USA): stems slightly grooved, **hairless**, hollow except at the nodes, with **purple
   blotches**; leaves compound, finely divided, glossy green above; small white flowers in umbrella-shaped clusters;
-  second-year stems 2 to 10 feet (0.6 to 3 m) tall; flowering June to August (Cornell gives no place for this
+  stems 2 to 10 feet (0.6 to 3 m) tall; flowering June to August (Cornell gives no place for this
   window, so do not read it as the Île-de-France season). Crushed, it smells of mouse urine [22]. Go Botany: 50 to
   250 cm, stem not rough between the nodes, thickened taproot, white five-petalled flowers in umbels, fruit 2 to 4 mm
   long [23]. Do not crush or sniff a plant to identify it.
@@ -221,8 +222,8 @@ That reading is the usual French scale and is not spelled out on the opened page
   de décès" [21]. The ANSES bulletin itself could not be opened (anses.fr and vigilanses.anses.fr refused the
   automated fetch), so the details rest on press relays (T3).
 - **Where.** A wetland-indicator plant (Lobelia "ZH", a France-wide designation under the 2008 arrêté) [3]. TAXREF lists it as least concern in Bretagne, Basse- and
-  Haute-Normandie, Pays de la Loire, Poitou-Charentes and Aquitaine, and "NA" (not applicable) in Centre [9]: it is
-  a plant of western France. In Île-de-France it is at best extremely rare (see table). Anyone travelling west of
+  Haute-Normandie, Pays de la Loire, Poitou-Charentes, Aquitaine and Corse, and "NA" (not applicable) in Centre and
+  Alsace [9]: on the mainland it is mainly a plant of western France. In Île-de-France it is at best extremely rare (see table). Anyone travelling west of
   the region meets it more often.
 - **Look.** No opened French source gave identification traits. Do not try to identify it: treat every umbellifer
   of ditches, ponds and river banks as this plant.
@@ -242,9 +243,8 @@ That reading is the usual French scale and is not spelled out on the opened page
 - **Œnanthe aquatique** (*Oenanthe aquatica*): rarity "C", least concern [5][7].
 - **Œnanthe fistuleuse** (*Oenanthe fistulosa*): rarity "R", **endangered (EN)** in the region, a ZNIEFF
   determinant species [6][7].
-- The 2011 red list also names other œnanthes, among them *O. peucedanifolia*, *O. lachenalii* and
-  *O. pimpinelloides*, in its threatened categories [7]. (The verifier could not read the exact category of each
-  from the PDF, so none is given here.)
+- The 2011 red list also lists *O. peucedanifolia* (CR), *O. silaifolia* (EN), *O. lachenalii* (VU) and
+  *O. pimpinelloides* (VU), and *O. fluviatilis* as regionally extinct (RE) [7].
 - **No opened source stated their toxicity.** That is missing data, not a sign they can be eaten. Several are rare
   and threatened. Do not pick or eat any of them.
 
@@ -288,11 +288,11 @@ not this file.**
 2. **All other cases, even with no symptom:** call the **centre antipoison de Paris, 01 40 05 48 48** (24/7, the
    only one in Île-de-France; see the [France layer](../../../_france/_index.md)). FREDON France: "même en l'absence
    de symptôme, prendre l'avis d'un centre antipoison" [13][14]. Do not wait: petite ciguë and water hemlock usually
-   act within the hour [14][15]; MSD gives hemlock symptoms within 15 minutes [19].
+   act within the hour [14][15]; MSD says hemlock ("ciguë", species not stated) symptoms can start within 15 minutes [19].
 3. **Do not make the person vomit.** Do not give food or drink; milk is not an antidote. Rinse the mouth
-   (centres antipoison) [18].
-4. **Keep the evidence:** the rest of the plant, the leftovers, your photos of the harvest; note the time of the meal
-   and of the first symptoms [17].
+   (centres antipoison; FREDON France also says to rinse the mouth) [13][18].
+4. **Keep the evidence:** the rest of the plant, the leftovers, your photos of the harvest [17]; note the time it was
+   eaten [18].
 5. If an animal ate it, call a veterinary poison centre [13].
 6. **There is no field treatment.** MSD: treatment depends on the plant and is given by doctors (fluids, sometimes
    stomach emptying, specific treatment) [19].
@@ -309,8 +309,8 @@ in sunlight are a different hazard, caused by hogweeds: see
   call, before symptoms:** centre antipoison de Paris **01 40 05 48 48** [13][14][17].
 - **15 or 112 at once** for convulsions, jaw clenching, trouble breathing, loss of consciousness, a very fast or
   irregular pulse, or collapse [13][17][19].
-- **Timing.** Petite ciguë and water hemlock: usually within the hour [14][15]. Hemlock (MSD): within 15 minutes
-  [19]. Œnanthe safranée can damage the kidneys and stop the heart [17]. A person who feels well after eating one
+- **Timing.** Petite ciguë and water hemlock: usually within the hour [14][15]. Hemlock (MSD, species not stated): can start within
+  15 minutes [19]. Œnanthe safranée can damage the kidneys and stop the heart [17]. A person who feels well after eating one
   of these has not passed the danger: call anyway.
 - **Death is documented in France:** the 2019 œnanthe safranée case [20] and two deaths reported in two years in
   ANSES's 2019 bulletin [20][21].

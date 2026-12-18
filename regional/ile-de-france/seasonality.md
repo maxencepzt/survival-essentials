@@ -46,9 +46,9 @@
 | Category | Spring (Mar–May) | Summer (Jun–Aug) | Autumn (Sep–Nov) | Winter (Dec–Feb) |
 |----------|------------------|------------------|------------------|------------------|
 | **Wild greens** | [Wild garlic](edible-plants/entries/ail-des-ours-allium-ursinum-idf.md): leaves from February–March, flowers April to early June; **autumn crocus leaves in the same weeks**, poisonings March to May, peak in April | No other window in the entries yet | No window in the entries yet | Wild-garlic leaves can start in February (same entry) |
-| **Berries / fruit** | None in the entries yet | See [`edible-plants/_index.md`](edible-plants/_index.md) | See [`edible-plants/_index.md`](edible-plants/_index.md) | None |
-| **Mushrooms** | See [`mushrooms/_index.md`](mushrooms/_index.md): doctrine first | See index | See index | See index |
-| **Game / hunting** (regulated) | Boar: crop-protection shooting on authorisation only, 1 April to 31 May 2027 | Boar and roe-deer stalking from 1 June on individual authorisation; boar drives from 15 August | **General season opens 20 September 2026** (77, 91 and the entries for 78, 92–94); hare to 29 November or 6 December | General season to **28 February 2027**; boar to 31 March 2027 |
+| **Berries / fruit** | None in the entries yet | See [`edible-plants/_index.md`](edible-plants/_index.md) | [Sweet chestnut](edible-plants/entries/chataigne-castanea-sativa-idf.md): nuts shed in October; **horse chestnut (toxic) drops its nuts in the same weeks** | None |
+| **Mushrooms** | See [`mushrooms/_index.md`](mushrooms/_index.md): doctrine first. **False morels (gyromitres) fruit in spring, when morels are sought** | Death cap from August | **Deadly-mushroom peak**: death-cap records peak September–October, deadly galerina October–November ([deadly mushrooms](hazards/entries/deadly-mushrooms-idf.md)) | Galerina and paxillus records into December |
+| **Game / hunting** (regulated) | Boar: crop-protection shooting on authorisation only, 1 April to 31 May 2027 | Boar and roe-deer stalking from 1 June, only with an individual authorisation or summer-shooting plan; boar drives open to all hunters from 15 August (earlier only under authorisation) | **General season opens 20 September 2026** (77, 91 and the entries for 78, 92–94); hare to 29 November or 6 December | General season to **28 February 2027**; boar to 31 March 2027 |
 | **Crops** | Potatoes in late March–April (Paris) or April (plateaus), shoots exposed to frost until about mid-May; cabbage set out late March (Paris) or April | Beans and squash sown outdoors from mid-May; garlic tops die back late June–early July | Squash harvested before heavy frost; garlic planted October to early November | Leeks dug as needed; stored potatoes, squash and garlic |
 | **Hazards that peak** | Ticks from March; pine processionary caterpillars come down in procession late March to early May; vipers active from March; autumn crocus season; Asian-hornet nests start | **Heatwave watch 1 June–15 September**; oak processionary April to July; stings peak July–August; hogweed burns; hemlocks in flower; forest-fire days | Ticks to November; **flood season starts in November**; storms | Flood season (November to March); cold and carbon monoxide (Paris cold watch 1 November–31 March); storms (26 December 1999) |
 
@@ -65,8 +65,8 @@ days to peak, so watch Vigicrues ([flooding](hazards/entries/seine-and-marne-riv
 month: mean minimum 3.2 °C in Paris, 1.9 °C at Trappes; 7.0 frost days in Paris, 10.5 at Trappes; record lows
 −16.8 °C (Orly) and −15.8 °C (Trappes) on 17 January 1985 [1][2][9]. Cold and carbon monoxide:
 [cold spells](hazards/entries/cold-spells-and-carbon-monoxide-idf.md). Hunting continues to 28 February
-(general season) [7][8]; Essonne hunting hours 9:00–18:00 from 16 January [8]. Venery underground closes
-15 January in Seine-et-Marne and Essonne [7][8]. Stored food: leeks dug from the ground as needed, stored
+(general season) [7][8]; Essonne hunting hours 9:00–18:00 from 16 January [8]. Venery underground (*vénerie sous terre*)
+closes 15 January 2027 in Essonne [8]; the Seine-et-Marne arrêté read gives no date for it [7]. Stored food: leeks dug from the ground as needed, stored
 potatoes, garlic and squash ([leek](crops/entries/poireau-leek-idf.md), [potato](crops/entries/pomme-de-terre-potato-idf.md),
 [garlic](crops/entries/ail-garlic-idf.md), [squash](crops/entries/courge-hiver-winter-squash-idf.md)). Pine
 processionary caterpillars are urticating from November–January onward depending on the source
@@ -111,13 +111,15 @@ between 14 May and 30 June somewhere on French plains in 49 of 73 years (cited i
 [potato](crops/entries/pomme-de-terre-potato-idf.md) entry). Sow beans and squash outdoors **from mid-May**
 ([dry bean](crops/entries/haricot-sec-dry-bean-idf.md), [squash](crops/entries/courge-hiver-winter-squash-idf.md)).
 Tick activity rises to the May–June peak ([ticks](hazards/entries/ticks-idf.md)). Hemlock and water-dropwort
-season starts in the summer months (see June). Late-May storms can flood the tributaries: the June 2016 Seine
-flood (6.10 m on 4 June) followed near-record rain on 28–31 May and floods on the Loing [6][10].
+season starts in the summer months (see June). Late-May rain can flood the tributaries: the June 2016 Seine
+flood (6.10 m on 4 June) followed an almost exceptional rainfall total on 28–31 May and major floods on the Loing
+and the small Île-de-France tributaries [6][10].
 
 **June**: **Heatwave watch opens 1 June** (Météo-France and Ville de Paris; to 15 September, extendable) [11][12].
 Paris averages 2.5 days at or above 30 °C in June [1]. **Boar and roe-deer stalking opens 1 June** in
-Seine-et-Marne and Essonne, only for holders of an individual prefectoral authorisation; it continues to the
-general opening [7][8]. Reservoir lakes upstream start releasing water to support the Seine's low flows [13].
+Seine-et-Marne and Essonne, only for holders of an individual prefectoral authorisation (Seine-et-Marne) or of an
+individual summer-shooting plan for roe deer and an administrative authorisation for boar (Essonne); it continues
+to the general opening [7][8]. Reservoir lakes upstream start releasing water to support the Seine's low flows [13].
 Hemlocks and hogweeds in flower (June to September) ([hemlocks](hazards/entries/deadly-apiaceae-hemlocks-idf.md),
 [hogweeds](hazards/entries/phototoxic-hogweeds-idf.md)). Oak processionary caterpillars: in Paris, first
 processions May to mid-July ([processionary](hazards/entries/processionary-caterpillars-idf.md)). Garlic tops
@@ -135,18 +137,22 @@ Ticks still active. Bites from vipers happen mostly in summer and by day
 ([vipers](hazards/entries/vipers-and-snakes-idf.md)).
 
 **August**: Heat continues (5.0 days at or above 30 °C in Paris) [1]. The August 2003 heatwave raised deaths in
-Île-de-France by 134% (Inserm's first estimate) [16]. **15 August: boar drives can start** in Seine-et-Marne;
-fox can be shot during boar drives from that date there [7]. Very large Asian-hornet nests appear in trees from
+Île-de-France by 134% (Inserm's first estimate) [16]. **15 August: boar drives open** to all hunters in Seine-et-Marne
+and Essonne (before that, drives only under prefectoral authorisation: from 15 July in Seine-et-Marne, from
+1 June in the listed "points noirs" communes of Essonne); in Seine-et-Marne fox can be shot during boar drives
+from that date [7][8]. Very large Asian-hornet nests appear in trees from
 August ([stinging insects](hazards/entries/stinging-insects-hornets-wasps-bees-idf.md)). Seine low-water
-support peaks from August [13]. Mushroom and berry windows: see [`mushrooms/_index.md`](mushrooms/_index.md)
-and [`edible-plants/_index.md`](edible-plants/_index.md); this calendar gives none until those entries do.
+support peaks from August [13]. **Deadly-mushroom season starts**: ANSES sees the death cap
+"surtout d'août à octobre" ([deadly mushrooms](hazards/entries/deadly-mushrooms-idf.md)); read the
+[mushroom doctrine](mushrooms/_index.md) before touching any fungus. No edible-mushroom or berry window is given
+here; see [`edible-plants/_index.md`](edible-plants/_index.md).
 
 **September**: Heatwave watch ends 15 September [11]. **General hunting season opens 20 September 2026** in
 Seine-et-Marne and Essonne (Essonne hours 9:00–18:00 to 31 October) [7][8], and in the Yvelines and the inner
 ring per the game entries ([roe deer](game-animals/entries/chevreuil-roe-deer-idf.md),
 [wild boar](game-animals/entries/sanglier-wild-boar-idf.md), [brown hare](game-animals/entries/lievre-europe-brown-hare-idf.md),
 [wild rabbit](game-animals/entries/lapin-de-garenne-wild-rabbit-idf.md)). Hunting with hounds opens 15 September
-in Essonne; badger (Seine-et-Marne) 15 September to 15 January [7][8]. **In the woods on a hunting day, wear
+in Seine-et-Marne and Essonne (to 31 March 2027); badger (Seine-et-Marne) 15 September to 15 January [7][8]. **In the woods on a hunting day, wear
 bright colours and stay on paths**; in the Sénart forest hunting is on Thursdays only [8]. Squash harvested
 before heavy frost (UMD: typically September or October) ([squash](crops/entries/courge-hiver-winter-squash-idf.md)).
 Fishing: carte de pêche required; opening dates were not sourced
@@ -156,19 +162,23 @@ Fishing: carte de pêche required; opening dates were not sourced
 [1][2]. Plant garlic October to early November ([garlic](crops/entries/ail-garlic-idf.md)). Autumn crocus
 flowers (mauve, in autumn, no leaves) ([toxic plants](hazards/entries/toxic-plants-gardens-woods-idf.md)).
 Vipers go into hibernation (October to March) ([vipers](hazards/entries/vipers-and-snakes-idf.md)). Seine
-low-water support continues to the end of October [13]. Hunting continues. Ticks still active.
+low-water support continues to the end of October [13]. Hunting continues. Ticks still active. **Peak month for
+deadly mushrooms**: Île-de-France death-cap records peak in October (then September), deadly galerina in
+November (then October) ([deadly mushrooms](hazards/entries/deadly-mushrooms-idf.md)). Sweet chestnuts are shed
+in October; horse-chestnut seeds (toxic) fall in the same parks and woods
+([sweet chestnut](edible-plants/entries/chataigne-castanea-sativa-idf.md)).
 
 **November**: **Flood season begins** (critical period November to March, Ville de Paris) [5]. Paris winter
 cold watch starts 1 November ([cold spells](hazards/entries/cold-spells-and-carbon-monoxide-idf.md)). 1.6 frost
-days in Paris, 3.4 at Trappes, 4.3 at Melun (garlic entry) [1][2]. Hare season ends 29 November (78, 91,
+days in Paris, 3.4 at Trappes, 4.3 at Melun [1][2][3]. Hare season ends 29 November (78, 91,
 inner ring) or 6 December (Seine-et-Marne) ([brown hare](game-animals/entries/lievre-europe-brown-hare-idf.md),
 [7]). Tick season ends with November (SpF) ([ticks](hazards/entries/ticks-idf.md)). Pine processionary
 caterpillars become urticating again (from November, depending on the source)
 ([processionary](hazards/entries/processionary-caterpillars-idf.md)). Essonne hunting hours 9:00–17:00 from
 1 November [8].
 
-**December**: Flood season (5.19 m on 5 January 2000 followed December rains; the critical period covers
-December) [5][6]. 5.4 frost days in Paris, 9.4 at Trappes; Paris record low −23.9 °C on 10 December 1879 [1][2].
+**December**: Flood season (the critical period runs November to March; 5.19 m at Austerlitz on 5 January
+2000) [5][6]. 5.4 frost days in Paris, 9.4 at Trappes; Paris record low −23.9 °C on 10 December 1879 [1][2].
 Storms: gusts of 47 m/s at Paris and 48 m/s at Orly on 26 December 1999 [1][9]. Hunting continues to
 28 February (partridge in Seine-et-Marne: grey partridge to 6 December) [7]. No wild-plant window in the
 entries; live on stored food and conserve energy
@@ -178,12 +188,14 @@ entries; live on stored food and conserve energy
 
 ## What this calendar does not cover
 
-- **Mushrooms and most wild plants**: windows will come from the entries in
+- **Edible mushrooms and most wild plants** (only the deadly-mushroom, wild-garlic and chestnut windows are
+  given): further windows will come from the entries in
   [`mushrooms/_index.md`](mushrooms/_index.md) and [`edible-plants/_index.md`](edible-plants/_index.md). A
   species with no entry is not cleared by its absence.
 - **Fishing seasons** by water category were not sourced; ask the fédération de pêche of the département.
 - **Val-d'Oise hunting arrêté** was not read; **no arrêté was found for Paris**. Check the prefecture.
-- **Snow, fog and storm-day counts**: the Météo-France sheets give none for these stations [1].
+- **Snow, fog and storm days** for Paris, Melun and Brétigny: the sheets give none. Orly averages 13.2 snow days,
+  26.4 fog days and 20.5 thunderstorm days a year; Trappes 14.5 snow days (Météo-France sheets, page 2) [2][9].
 - **Frost dates**: none published by an opened official page; use the frost-day counts above.
 - **Pollen** (ragweed and others) and **mosquito** seasons were not sourced for Île-de-France.
 
@@ -214,7 +226,7 @@ Species, crop and hazard windows not listed here come from the linked entries an
 5. Ville de Paris, « Que faire en cas de crue de la Seine à Paris ? », mis à jour le 10/03/2026. https://www.paris.fr/crue — T1.
 6. Préfecture du Val-de-Marne, *Dossier départemental des risques majeurs*, mai 2023, pp. 25–27 (copy hosted by Alfortville). https://www.alfortville.fr/IMG/pdf/dossier_departemental_des_risques_majeurs_2023.pdf — T1.
 7. Préfet de Seine-et-Marne, arrêté n° 2026/DDT/SEPR/146, ouverture et clôture de la chasse 2026-2027 (copy published by the Fédération nationale des chasseurs; scanned, read by OCR). https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-77.pdf — T1.
-8. Préfète de l'Essonne, arrêté n° 2026-DDT-SE-202 du 18 mai 2026 and related arrêtés, chasse 2026-2027 (copy published by the Fédération nationale des chasseurs; scanned, read by OCR; the general-opening article was not legible, dates taken from the hunting-hour schedule and species articles). https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-91.pdf — T1.
+8. Préfète de l'Essonne, arrêté n° 2026-DDT-SE-202 du 18 mai 2026 and related arrêtés, chasse 2026-2027 (copy published by the Fédération nationale des chasseurs; scanned, read by OCR). Article 1: general opening 20 September 2026 to 28 February 2027, hounds 15 September 2026 to 31 March 2027, vénerie sous terre closes 15 January 2027; Article 8: Sénart forest, Thursdays only. https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-91.pdf — T1.
 9. Météo-France, *Fiche climatologique 1991−2020, ORLY (91)*, édité le 06/06/2025. https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_91027002.pdf — T1.
 10. Assemblée nationale, question écrite n° 99125, réponse JO 14/03/2017 (May–June 2016 flood). https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE99125.pdf — T1.
 11. Météo-France, « Vigilance canicule ». https://meteofrance.com/comprendre-la-vigilance/vigilance-canicule — T1.

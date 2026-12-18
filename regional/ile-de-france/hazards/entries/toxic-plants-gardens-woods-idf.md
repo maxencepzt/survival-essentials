@@ -23,35 +23,35 @@ sources:
   - title: "Fiche Colchique (Colchicum autumnale), created from ANSES data (undated, site © 2021; opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France, arrêté du 4 septembre 2020 list)
     url: https://plantes-risque.info/plantes/colchique/
-    tier: T1
+    tier: T2
   - title: "Fiche If (Taxus baccata), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/if/
-    tier: T1
+    tier: T2
   - title: "Fiche Laurier-rose (Nerium oleander), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/laurier-rose/
-    tier: T1
+    tier: T2
   - title: "Fiche Digitale pourpre (Digitalis purpurea), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/digitale-pourpre/
-    tier: T1
+    tier: T2
   - title: "Fiche Datura stramoine (Datura stramonium), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/datura-stramoine/
-    tier: T1
+    tier: T2
   - title: "Fiche Belladone (Atropa belladonna), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/belladone/
-    tier: T1
+    tier: T2
   - title: "Fiche Ricin (Ricinus communis), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/ricin/
-    tier: T1
+    tier: T2
   - title: "Fiche Aconit (Aconitum), created from ANSES data (opened 2026-12-18)"
     publisher: plantes-risque.info (Fredon France)
     url: https://plantes-risque.info/plantes/aconit/
-    tier: T1
+    tier: T2
   - title: "Fiches de reconnaissance : Stramoine commune (Datura stramonium) et genre Datura en France, S. Bastin & G. Fried, ANSES-LSV, 02/2025 (opened 2026-12-18)"
     publisher: ANSES, Laboratoire de la santé des végétaux; hosted by DRIAAF Île-de-France
     url: https://driaaf.ile-de-france.agriculture.gouv.fr/IMG/pdf/note_nat__bsv_datura.pdf
@@ -140,7 +140,7 @@ hazard_type: plant
 > - **Belladone** (*Atropa belladonna*) → grapes, bilberries, blackcurrants [3] → hallucinations, coma, death [3].
 > - **Digitale** (*Digitalis* sp.) → consoude (comfrey, *Symphytum*) leaves [3] → severe slow heartbeat, low blood pressure, death [3].
 > - **Cytise / faux-ébénier** (*Laburnum anagyroides*) → robinier (acacia) flowers [3] → fast heartbeat, convulsions [3].
-> - **Datura** (*Datura stramonium*) → a garden vegetable seedling; also a contaminant of buckwheat flour and of frozen or canned beans [12] → delirium, coma, death [8][12].
+> - **Datura** (*Datura stramonium*) → no look-alike pair is named in the sources; it is a weed of vegetable plots and summer crops, and has contaminated buckwheat flour and frozen or canned beans [12] → delirium, coma, death [8][12].
 >
 > **Verdict:** Positive ID by an expert, or do not consume. These plants must never be eaten on field identification alone. Do not taste a leaf or berry to check.
 
@@ -164,7 +164,7 @@ hazard_type: plant
 | **Digitale pourpre** / *Digitalis purpurea* | Native, AR (168 squares) | All parts [7] | Consoude (comfrey) leaves [3] | Severe slow heartbeat, death [3][7] | [3][7][13][17] |
 | **Aconit napel** / *Aconitum napellus* | Native, RRR (14 squares), endangered (EN) [13] | All parts [11] | None given in sources | Slow heartbeat, arrhythmia, convulsions, coma [11][17] | [11][13][17] |
 | **Ricin** / *Ricinus communis* | Not in the wild-flora catalogue [13]; garden plant; see gap below | Seed most toxic, especially chewed; other parts too [10] | None given in sources | Bloody diarrhoea, shock, multi-organ failure [10][17] | [10][17] |
-| **Datura stramoine** / *Datura stramonium* | Naturalised, AR (151 squares) | All parts [8][12] | Garden vegetable seedlings; contaminates buckwheat flour, frozen and canned beans [12] | Delirium, coma, death [8][12] | [8][12][13][17][20] |
+| **Datura stramoine** / *Datura stramonium* | Naturalised, AR (151 squares) | All parts [8][12] | No pair named; weed of vegetable plots; has contaminated buckwheat flour, frozen and canned beans [12] | Delirium, coma, death [8][12] | [8][12][13][17][20] |
 | **Belladone** / *Atropa belladonna* | Native, RR (21 squares), endangered (EN) [13] | All parts, berries included [9] | Grapes, bilberries, blackcurrants [3] | Hallucinations, coma, death [3] | [3][9][13][17] |
 | **Muguet** / *Convallaria majalis* | Native, C (313 squares) | Not stated in the sources opened; treat all parts as toxic | Ail des ours [2] | Heart rhythm disorders [17] | [2][13][17][23] |
 | **Cytise, faux-ébénier** / *Laburnum anagyroides* | Naturalised, AC (193 squares) | Not stated in the source opened | Robinier (acacia) flowers [3] | Fast heartbeat, convulsions [3] | [3][13] (single toxicity source) |
@@ -178,7 +178,7 @@ hazard_type: plant
 - **Why it kills.** Severity depends on how many leaves were eaten, on the colchicine content (which varies a lot between plants) and on common drugs taken at the same time, such as **macrolide antibiotics and vitamin K antagonists** (anticoagulants) [1][2]. MSD describes a **delayed** gastro-enteritis, then multi-organ failure and bone-marrow suppression [17].
 - **Symptoms (ANSES).** Vomiting, diarrhoea, dizziness, hair loss, agranulocytosis (loss of white blood cells), heart rhythm disorders, cardiac arrest, coma, death [3]. The fiche adds very painful abdominal pain and heavy, persistent diarrhoea, severe dehydration, a sharp fall in blood pressure, and liver and blood-cell damage that can appear later [4].
 - **Look (spring).** Leaves stiffer and fleshy, rounded at the tip, with no stalk: they seem to come straight out of the soil. The bulb is round and dark. The mauve flowers appear only in autumn, so in spring you see leaves only [1][2][4].
-- **Ail des ours for comparison.** 15–40 cm. Shiny, oval, pointed leaves, each on its own stalk. Garlic smell when crushed. White star-shaped flowers from April to early June. Leaves from February–March. Forms carpets in damp shady woods and along streams [1]. These traits are necessary, never sufficient.
+- **Ail des ours for comparison.** 15–40 cm. Shiny, oval, pointed leaves, each on its own stalk. Garlic smell when crushed. White star-shaped flowers from April to early June. Leaves from February–March. Forms carpets in damp shady woods and along streams [1][2]. These traits are necessary, never sufficient.
 - **Where in IDF.** Native, fairly rare (AR, 171 of 533 squares) [13]. All parts are toxic [4].
 
 ### Muguet (*Convallaria majalis*)
@@ -197,7 +197,7 @@ hazard_type: plant
 ### If (*Taxus baccata*)
 
 - **Toxic parts.** All parts except the red flesh of the fruit (the aril); the seed inside is toxic when crushed or chewed [5]. Tox Info Suisse agrees: everything but the red aril contains toxins (taxanes, including taxine A and B) [14].
-- **Symptoms.** Quick-onset vomiting, abdominal cramps, diarrhoea, dizziness, dilated pupils, delirium; in severe cases convulsions, an irregular pulse (fast then slow), heart rhythm disorders, a sharp fall in blood pressure, cardiac and respiratory arrest [5]. Onset 1–5 hours after ingestion [14]. "Peut être mortelle en cas d'ingestion" [5].
+- **Symptoms.** Quick-onset vomiting, abdominal cramps, diarrhoea, dizziness, dilated pupils, delirium; in severe cases convulsions, an irregular heartbeat, a sharp fall in blood pressure, cardiac and respiratory arrest [5]. Onset 1–5 hours after ingestion; larger amounts of needles can also cause a racing heart and dangerous arrhythmias [14]. "Peut être mortelle en cas d'ingestion" [5].
 - **Who gets badly hurt.** Tox Info Suisse: serious poisonings occur mainly in adolescents and adults who swallow **needles** on purpose; no serious or fatal cases are known in small children; whole uncrushed seeds swallowed with berries are generally unproblematic [14]. Do not read this as permission: the French fiche says the seed is toxic if crushed or chewed [5].
 - **Where in IDF.** Recorded as naturalised (not native) in the wild flora, fairly common (AC, 249 squares) [13]. No official page on its planting in IDF parks was opened.
 
@@ -234,7 +234,7 @@ hazard_type: plant
 ### Belladone (*Atropa belladonna*)
 
 - **Confusion.** ANSES (summer): with grapes, bilberries and blackcurrants [3].
-- **Effect.** All parts toxic, berries included [9]. ANSES: dry mouth and eyes, visual problems, fast heartbeat, hallucinations, confusion, coma, death [3]. The fiche gives the same atropine-like picture as datura [9]; MSD lists both with hyperthermia and convulsions [17].
+- **Effect.** All parts toxic, berries included [9]. ANSES: dry mouth and eyes, visual problems, fast heartbeat, hallucinations, confusion, coma, death [3]. The fiche lists the same symptoms as the datura fiche: nausea, vomiting, dry mouth, intense thirst, flushed face, fast heartbeat, dilated pupils, blurred vision, agitation, hallucinations, disorientation, possibly coma [8][9]; MSD lists both with hyperthermia and convulsions [17].
 - **Where in IDF.** Native but very rare (RR, 21 squares) and endangered (EN) [13].
 
 ### Cytise, faux-ébénier (*Laburnum anagyroides*)
@@ -296,7 +296,7 @@ Full numbers and the substitution rule for U.S.-written core entries: [`../../..
 ## ⚠ WHEN IT'S AN EMERGENCY
 
 - **Unconscious, not breathing, convulsing, very slow or irregular pulse, collapse, or hallucinations with agitation: call 15 or 112 now** [3][18].
-- **Any suspected eating of colchique, yew, oleander, foxglove, aconite, castor seeds, datura or belladone, even without symptoms: call the centre antipoison de Paris, 01 40 05 48 48, now** [4][5][6][7][8][9][10][11][18]. If the call cannot be made, treat it as an emergency and get the person to a hospital (general practice).
+- **Any suspected eating of colchique, yew, oleander, foxglove, aconite, castor seeds, datura or belladone, even without symptoms: call the centre antipoison de Paris, 01 40 05 48 48, now** [4][5][6][7][8][9][10][11][18]. If the call cannot be made, treat it as an emergency and get the person to a hospital (common practice; not stated in an opened source).
 - **Anyone who ate "ail des ours" and then has vomiting, diarrhoea or abdominal pain:** call the centre antipoison at once [2]; this is the colchique pattern, and deaths have followed [1].
 - **Fire or toxic smoke:** call 18 (France layer: [`../../../_france/_index.md`](../../../_france/_index.md)).
 
@@ -305,14 +305,14 @@ Full numbers and the substitution rule for U.S.-written core entries: [`../../..
 1. Ordre national des pharmaciens, *Confusion entre colchique et ail des ours : des intoxications parfois mortelles*, 18/04/2024, relaying ANSES (05/04/2024), https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/confusion-entre-colchique-et-ail-des-ours-des-intoxications-parfois-mortelles (T1; opened 2026-12-18)
 2. Fredon France, plantes-risque.info, *Attention aux confusions : l'ail des ours n'est pas seul en forêt*, 10/04/2025, https://plantes-risque.info/attention-aux-confusions-lail-des-ours-nest-pas-seul-en-foret/ (T2; opened 2026-12-18)
 3. ANSES, *Aide-mémoire : Plantes toxiques et plantes comestibles, attention aux confusions !*, février 2020, hosted by the Association des centres antipoison, https://centres-antipoison.net/wp-content/uploads/2022/01/2020-02_aide_memoire-plantes_toxiques.pdf (T1; opened 2026-12-18)
-4. plantes-risque.info, fiche *Colchique*, from ANSES data, https://plantes-risque.info/plantes/colchique/ (T1; opened 2026-12-18)
-5. plantes-risque.info, fiche *If*, from ANSES data, https://plantes-risque.info/plantes/if/ (T1; opened 2026-12-18)
-6. plantes-risque.info, fiche *Laurier-rose*, from ANSES data, https://plantes-risque.info/plantes/laurier-rose/ (T1; opened 2026-12-18)
-7. plantes-risque.info, fiche *Digitale pourpre*, from ANSES data, https://plantes-risque.info/plantes/digitale-pourpre/ (T1; opened 2026-12-18)
-8. plantes-risque.info, fiche *Datura stramoine*, from ANSES data, https://plantes-risque.info/plantes/datura-stramoine/ (T1; opened 2026-12-18)
-9. plantes-risque.info, fiche *Belladone*, from ANSES data, https://plantes-risque.info/plantes/belladone/ (T1; opened 2026-12-18)
-10. plantes-risque.info, fiche *Ricin*, from ANSES data, https://plantes-risque.info/plantes/ricin/ (T1; opened 2026-12-18)
-11. plantes-risque.info, fiche *Aconit*, from ANSES data, https://plantes-risque.info/plantes/aconit/ (T1; opened 2026-12-18)
+4. plantes-risque.info, fiche *Colchique*, from ANSES data, https://plantes-risque.info/plantes/colchique/ (T2; opened 2026-12-18)
+5. plantes-risque.info, fiche *If*, from ANSES data, https://plantes-risque.info/plantes/if/ (T2; opened 2026-12-18)
+6. plantes-risque.info, fiche *Laurier-rose*, from ANSES data, https://plantes-risque.info/plantes/laurier-rose/ (T2; opened 2026-12-18)
+7. plantes-risque.info, fiche *Digitale pourpre*, from ANSES data, https://plantes-risque.info/plantes/digitale-pourpre/ (T2; opened 2026-12-18)
+8. plantes-risque.info, fiche *Datura stramoine*, from ANSES data, https://plantes-risque.info/plantes/datura-stramoine/ (T2; opened 2026-12-18)
+9. plantes-risque.info, fiche *Belladone*, from ANSES data, https://plantes-risque.info/plantes/belladone/ (T2; opened 2026-12-18)
+10. plantes-risque.info, fiche *Ricin*, from ANSES data, https://plantes-risque.info/plantes/ricin/ (T2; opened 2026-12-18)
+11. plantes-risque.info, fiche *Aconit*, from ANSES data, https://plantes-risque.info/plantes/aconit/ (T2; opened 2026-12-18)
 12. ANSES-LSV (S. Bastin & G. Fried), *Fiches de reconnaissance : Stramoine commune (Datura stramonium) et le genre Datura en France*, 02/2025, hosted by DRIAAF Île-de-France, https://driaaf.ile-de-france.agriculture.gouv.fr/IMG/pdf/note_nat__bsv_datura.pdf (T1; opened 2026-12-18)
 13. CBNBP (S. Filoche et al.), *Catalogue de la flore vasculaire d'Île-de-France (rareté, protections, menaces et statuts)*, version complète 1a, avril 2011, copy hosted by the town of Osny, https://osny.fr/sites/osny/files/document/catalogue-flore-ile-de-france.pdf (T1; opened 2026-12-18; later editions not opened)
 14. Tox Info Suisse, *Eibe (Taxus baccata)*, April 2023, https://www.toxinfo.ch/taxus_baccata_eibe (T1, foreign; opened 2026-12-18)

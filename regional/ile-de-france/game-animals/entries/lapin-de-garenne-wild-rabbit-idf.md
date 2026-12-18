@@ -36,6 +36,14 @@ sources:
     publisher: Préfet du Val-de-Marne (DRIEAT Île-de-France)
     url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-94.pdf"
     tier: T1
+  - title: "Arrêtés n°2026-18757 (ouverture 2026-2027) et n°2026-18759 (ESOD), Val-d'Oise, copy hosted by chasseurdefrance.com (opened 2026-12-18)"
+    publisher: Préfecture du Val-d'Oise (DDT 95)
+    url: "https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf"
+    tier: T1
+  - title: "Hépatite E (publié le 13/08/2026) (opened 2026-12-18)"
+    publisher: Santé.fr (Ministère de la Santé)
+    url: "https://www.sante.fr/hepatite-e"
+    tier: T1
   - title: "Le permis de chasser (opened 2026-12-18)"
     publisher: Office français de la biodiversité (OFB)
     url: "https://ofb.gouv.fr/le-permis-de-chasser"
@@ -65,8 +73,8 @@ common_names:
   - Wild rabbit, European rabbit
 scientific_name: Oryctolagus cuniculus
 legal_status: regulated
-season_normal: "2026-2027 (by arrêté; not legal advice). Hunting: 20 Sept 2026 to 28 Feb 2027 in 77, 78, 91, 92, 93, 94 (general season). Also classed ESOD in 77 (listed sites and communes), 93 and 94 for 1 July 2026 to 30 June 2027: destruction by shooting outside the season only on individual prefectoral authorisation, at set periods. Val-d'Oise (95) not read; no arrêté for Paris (75) found."
-internal_cook_temp: "74°C at the core (this pack's rule for small game). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for rabbit; Santé publique France says 'cuire à cœur' for game. No French official figure for rabbit was found. 74°C meets both."
+season_normal: "2026-2027 (by arrêté; not legal advice). Hunting: 20 Sept 2026 to 28 Feb 2027 in 77, 78, 91, 92, 93, 94, 95 (general season). Also classed ESOD in 77 and 95 (listed sites and communes), 93 and 94 for 1 July 2026 to 30 June 2027: destruction by shooting outside the season only on individual prefectoral authorisation, at set periods. No arrêté for Paris (75) found."
+internal_cook_temp: "74°C at the core (this pack's rule for small game). The USDA chart reproduced by UMaine Extension gives 71°C (160°F) for rabbit; Santé publique France says 'cuire à cœur' for game; Santé.fr names raw or undercooked rabbit meat as a hepatitis E source. No French official figure for rabbit was found. 74°C meets both."
 edibility_status: edible-when-prepared
 hazard_severity: high
 confusability_level: low
@@ -90,14 +98,14 @@ The wild rabbit is game in Île-de-France for the whole general season, and in s
 | Département | Hunting season | Pest-species (ESOD) shooting outside the season |
 |-------------|----------------|-------------------------------------------------|
 | **Essonne (91)** [2] | General season 20 Sept 2026 to 28 Feb 2027 (no specific rabbit period in the arrêté) | Not read for 91 |
-| **Seine-et-Marne (77)** [3] | General season 20 Sept 2026 to 28 Feb 2027. Rabbit may be hunted from one hour before sunrise to one hour after sunset | ESOD 1 July 2026 to 30 June 2027 on crops, orchards, airports, railways, roads, waterways and 193 listed communes. Destruction on authorisation, 15 Aug to the opening and from the closure to 31 March |
+| **Seine-et-Marne (77)** [3] | General season 20 Sept 2026 to 28 Feb 2027. Rabbit may be hunted from one hour before sunrise to one hour after sunset | ESOD 1 July 2026 to 30 June 2027 on crops, orchards and forestry plantations, airport, railway, motorway, waterway and main-road land, RTE sites ("où la régulation à tir est interdite", in the arrêté's words), and 193 listed communes. Destruction by shooting on individual authorisation, 15 Aug to the opening and from the closure to 31 March |
 | **Yvelines (78)** [4] | 20 Sept 2026 to 28 Feb 2027 | Not read for 78 |
-| **Hauts-de-Seine (92)** [5] | 20 Sept 2026 to 28 Feb 2027 | The 92 ESOD arrêté read in this session names boar; rabbit not confirmed |
+| **Hauts-de-Seine (92)** [5] | 20 Sept 2026 to 28 Feb 2027 | Not ESOD: the 92 ESOD arrêté (n°DRIEAT-2026-0377) lists boar only |
 | **Seine-Saint-Denis (93), Val-de-Marne (94)** [6][7] | 20 Sept 2026 to 28 Feb 2027 | ESOD 1 July 2026 to 30 June 2027 (sanglier, lapin de garenne, pigeon ramier). Val-de-Marne: rabbit destruction 15 Aug 2026 to the opening and 1 to 31 March 2027, "sur autorisation préfectorale individuelle avec bilan", "sur les cultures sensibles et à leur proximité" |
-| **Val-d'Oise (95)** | Not read in this session | — |
+| **Val-d'Oise (95)** [14] | General season 20 Sept 2026 to 28 Feb 2027 (no specific rabbit period in the arrêté) | ESOD 1 July 2026 to 30 June 2027 only on airport, railway, motorway, waterway, main-road and RTE land and in 22 listed communes (Gonesse, Roissy-en-France, Saint-Ouen-l'Aumône, Villiers-le-Bel…). Destruction on individual authorisation, 15 Aug to the opening and from the closure to 31 March 2027, in and near exposed crops and on that land and those communes (read the arrêté's table for which place goes with which period) |
 | **Paris (75)** | No hunting arrêté found | Bois de Boulogne and Vincennes: taking or killing animals forbidden (see the boar entry) |
 
-**Snow:** rabbit is on the list of animals that may still be hunted in snow in 91, 77, 92, 93 and 94 [2][3][5][6][7].
+**Snow:** rabbit is on the list of animals that may still be hunted in snow in 91, 77, 78, 92, 93 and 94 [2][3][4][5][6][7]; in 95 the snow exception covers ESOD species, which includes rabbit only where it is ESOD [14].
 
 Hunting and trapping are separate systems. This entry gives no trap or snare method.
 
@@ -105,7 +113,7 @@ Hunting and trapping are separate systems. This entry gives no trap or snare met
 
 ## Identification & Behavior
 
-- **Where in Île-de-France:** the prefects class it as a pest because of damage to farm crops and to "infrastructures routières, fluviales et ferroviaires" in the inner suburbs (93, 94) and on a long list of sites and communes in Seine-et-Marne [3][6][7]. Expect it along railway and road embankments, field edges and waste ground.
+- **Where in Île-de-France:** the prefects class it as a pest because of damage to farm crops and to "infrastructures routières, fluviales et ferroviaires" in the inner suburbs (93, 94) and on lists of sites and communes in Seine-et-Marne and Val-d'Oise [3][6][7][14]. Expect it along railway and road embankments, field edges and waste ground.
 - **Rabbit or hare?** Different law (hare: short season, bracelets in 78 and 91). Physical traits were not taken from an opened French source in this session. Do not shoot what you cannot name (general practice).
 - **Domestic and escaped rabbits** are not game (general practice).
 
@@ -121,9 +129,9 @@ Only in the open period or under an ESOD authorisation, with a validated permit,
 
 1. **Waterproof gloves on before you touch the rabbit** ("gants étanches", Santé publique France advice to hunters against tularaemia) [1]. Penn State says plastic gloves for rabbits because of tularaemia [11].
 2. **Protect your eyes and any cut**; wash any wound with soap and water [1].
-3. **Dress and cool as soon as possible**; skin in the field, wrap and put in a cooler [11].
-4. **Rinse in cold, clean water** to remove hair and blood [11].
-5. **Cool to 4°C or below** (French collection-centre standard for small game [13]; Penn State 40°F [11]).
+3. **Clean the knife often, gloves still on**, and wash hands and forearms carefully afterwards [1].
+4. **Dress it as soon as possible** after the kill [11]. Penn State's rabbit method: hang by one hind leg, remove head, feet and skin, then the intestines, stomach and lungs, and **rinse the carcass in cold water** to remove hair and blood [11].
+5. **Cool to 4°C or below** (French collection-centre standard for small game [13]; Penn State: refrigerate below 40°F, 5°C [11]).
 
 ---
 
@@ -140,8 +148,10 @@ Only in the open period or under an ESOD authorisation, with a validated permit,
 > - Gloves were worn for all handling [1].
 >
 > **Do NOT eat or handle the animal if ANY of these is true:**
-> - It was found dead or acted sick [1].
+> - It was found dead, or looked weak or sick ("animaux apparemment faibles ou malades") [1].
 > - The organs smell bad or show abnormal discharge (general practice, see [11]).
+>
+> **Hepatitis E:** Santé.fr names rabbits and hares among the sources of infection in France ("viandes crues ou peu cuites … mais aussi des lapins et des lièvres") [15]. Severe forms occur in people with another liver disease and in pregnant women [15]. Wash hands after handling; cook through; this guide's rule: do not eat the liver.
 >
 > **Not covered (gaps):** myxomatosis and rabbit haemorrhagic disease (VHD) are diseases of rabbits often seen in the wild; no official French page on them, or on whether they matter for people who eat rabbit, could be opened in this session. This entry states nothing about them. Treat any rabbit with swollen eyes or head, or found dead, as **do not eat, do not handle**.
 >
@@ -163,7 +173,8 @@ Only in the open period or under an ESOD authorisation, with a validated permit,
 
 **Never eat:**
 - A rabbit found dead, or with swollen eyes or head, or that acted sick [1].
-- Undercooked rabbit [1].
+- Undercooked rabbit [1][15].
+- The liver (this guide's rule, hepatitis E) [15].
 - A carcass with bad-smelling organs or abnormal discharge (general practice, see [11]).
 
 ---
@@ -183,3 +194,5 @@ Only in the open period or under an ESOD authorisation, with a validated permit,
 11. **Proper Field Dressing and Handling of Wild Game and Fish** — Penn State Extension (U.S.; technique only). https://extension.psu.edu/proper-field-dressing-and-handling-of-wild-game-and-fish
 12. **In the Kitchen: Safe Minimum Internal Temperatures** — University of Maine Cooperative Extension. https://extension.umaine.edu/food-health/2024/03/01/internal-temperatures/
 13. **Fiche n°7 Produits de la chasse, gibier sauvage** (small game 4°C) — DRAAF Auvergne-Rhône-Alpes. https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/reglementation_sanitaire_chasse_F7_cle8f1331.pdf
+14. **Arrêtés n°2026-18757 and 2026-18759** (Val-d'Oise: opening; ESOD) — Préfecture du Val-d'Oise, copy at chasseurdefrance.com. https://www.chasseurdefrance.com/wp-content/uploads/2026/06/FDC-95.pdf
+15. **Hépatite E** (13/08/2026) — Santé.fr. https://www.sante.fr/hepatite-e

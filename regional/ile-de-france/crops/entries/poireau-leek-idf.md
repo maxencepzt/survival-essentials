@@ -57,7 +57,7 @@ review_status: draft
 
 The leek is a vegetable you can leave in the ground and dig in midwinter. UMD: leeks are hardy and can withstand heavy frosts; long-term, they are "best overwintered in the garden and dug as necessary", hilled up and covered with a heavy layer of straw or leaves [1]. That makes it one of the few fresh foods available in an Île-de-France garden from late autumn to the end of winter, without a cellar.
 
-It is low in calories (no opened source gave a figure). Its survival value is fresh food in the hungry gap, not bulk energy.
+No opened source gave a calorie figure for leek, so do not count on it for energy. Its survival value is fresh food through the winter.
 
 **Confidence is low** for this entry: the only crop-specific opened sources are a U.S. extension page and a calendar from another French region. No French technical sheet on leeks could be opened (the chambres d'agriculture sites were in maintenance when tried).
 
