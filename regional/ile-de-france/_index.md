@@ -349,13 +349,13 @@ lists, not abundance.
 | **France country layer** | [`../_france/_index.md`](../_france/_index.md) | Emergency numbers (15/18/17/112), centre antipoison de Paris (01 40 05 48 48), rabies, ticks, FR-Alert and sirens, the 72-hour kit, foraging, hunting and fishing law. **Read first** |
 | **Food decision hub** | [`food_hub.md`](food_hub.md) | "What can I eat here, and what could kill me?" Season-indexed; routes through the matrices, the mushroom doctrine and hazards first |
 | **Seasonality calendar** | [`seasonality.md`](seasonality.md) | Month-by-month overview of foraging, hunting, growing and hazard windows (orienting overview, **not** an ID source) |
-| **Edible plants (TBD)** | [`edible-plants/_index.md`](edible-plants/_index.md) | WILD-EDIBLE-PLANT entries. **Look-alike matrix leads the index**; regional protected species flagged |
-| **Mushrooms (TBD)** | [`mushrooms/_index.md`](mushrooms/_index.md) | MUSHROOM entries. **9-point doctrine (French point 9) and deadly-look-alike matrix lead the index** |
-| **Game animals (TBD)** | [`game-animals/_index.md`](game-animals/_index.md) | GAME-ANIMAL entries. **Disease, look-alike and legal surface leads** (permis de chasser, prefectoral season arrêtés) |
-| **Crops (TBD)** | [`crops/_index.md`](crops/_index.md) | CROP entries for the Paris-basin climate |
-| **Hazards (TBD)** | [`hazards/_index.md`](hazards/_index.md) | HAZARD entries: floods, heat, cold and carbon monoxide, toxic plants, urban water and pollution, and others |
+| **Edible plants (8)** | [`edible-plants/_index.md`](edible-plants/_index.md) | WILD-EDIBLE-PLANT entries. **Look-alike matrix leads the index**; regional protected species flagged |
+| **Mushrooms (7)** | [`mushrooms/_index.md`](mushrooms/_index.md) | MUSHROOM entries. **9-point doctrine (French point 9) and deadly-look-alike matrix lead the index** |
+| **Game animals (5)** | [`game-animals/_index.md`](game-animals/_index.md) | GAME-ANIMAL entries. **Disease, look-alike and legal surface leads** (permis de chasser, prefectoral season arrêtés) |
+| **Crops (6)** | [`crops/_index.md`](crops/_index.md) | CROP entries for the Paris-basin climate |
+| **Hazards (17)** | [`hazards/_index.md`](hazards/_index.md) | HAZARD entries: floods, heat, cold and carbon monoxide, toxic plants, urban water and pollution, and others |
 
-**Total: TBD entries.**
+**Total: 43 entries**, all `review_status: draft` (checked by AI agents against opened sources, not yet a second round, and never read by a human).
 
 An absent entry is missing data, not a green light.
 
