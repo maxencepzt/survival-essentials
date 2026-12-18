@@ -49,6 +49,7 @@ hunting and fishing law. Every French pack links to it instead of repeating it. 
 | **Mid-Atlantic / Appalachian** | **active** | USDA 7a reference (region about 5b to 8a) | Baltimore, MD | [`mid-atlantic-appalachian/_index.md`](mid-atlantic-appalachian/_index.md) |
 | **Northeast / New England** | **active** | USDA 5b at the reference point (region about 4b to 6b) | Concord, NH | [`northeast-new-england/_index.md`](northeast-new-england/_index.md) |
 | **Île-de-France (France)** | **active** | n/a (no USDA zone; Météo-France normals) | Paris-Montsouris | [`ile-de-france/_index.md`](ile-de-france/_index.md) |
+| **Auvergne** | **active** | n/a — France has no official USDA zone (Météo-France 1991-2020 normals, altitude bands) | Clermont-Ferrand | [`auvergne/_index.md`](auvergne/_index.md) |
 
 Coverage: **Mid-Atlantic / Appalachian** is about Virginia, Maryland, West Virginia, Pennsylvania, Delaware, New Jersey and the southern Appalachians; **Northeast / New England** is New Hampshire, Vermont, Maine, Massachusetts, Connecticut, Rhode Island and upstate and eastern New York. **Île-de-France** is Paris and its seven départements (77, 78, 91, 92, 93, 94, 95). Elsewhere, no pack applies yet: use the universal survey and substrate, and never assume a pack's seasons or look-alikes hold outside its range.
 
