@@ -15,17 +15,20 @@ repo when the network is gone.
 
 > **Do not use this repository alone to identify, eat or treat anything.** Positive identification
 > by an expert, or do not consume. If someone may have been poisoned, call Poison Control at
-> **1-800-222-1222** or **911**.
+> **1-800-222-1222** or **911**. **In France:** centre antipoison (Paris 01 40 05 48 48), **15** or **112**;
+> see [`regional/_france/_index.md`](regional/_france/_index.md).
 
-**What's inside (pass 2, 2026-10):** 11 survey guides and **116 structured substrate entries**: 67
-universal entries across 11 domains, and 49 regional entries in two regions (Mid-Atlantic /
-Appalachian, 34; Northeast / New England, 15). Jump straight in:
+**What's inside (pass 2, 2026-10):** 11 survey guides and **159 structured substrate entries**: 67
+universal entries across 11 domains, and 92 regional entries in three regions (Mid-Atlantic /
+Appalachian, 34; Northeast / New England, 15; Île-de-France, France, 43, with a France country layer). Jump straight in:
 [`AGENTS.md`](AGENTS.md) (how an AI traverses it) ·
 [`regional/mid-atlantic-appalachian/food_hub.md`](regional/mid-atlantic-appalachian/food_hub.md)
 and [`regional/northeast-new-england/food_hub.md`](regional/northeast-new-england/food_hub.md)
+and [`regional/ile-de-france/food_hub.md`](regional/ile-de-france/food_hub.md)
 ("what can I eat here, and what could kill me?") ·
 [`regional/mid-atlantic-appalachian/mushrooms/_index.md`](regional/mid-atlantic-appalachian/mushrooms/_index.md)
 and [`regional/northeast-new-england/mushrooms/_index.md`](regional/northeast-new-england/mushrooms/_index.md)
+and [`regional/ile-de-france/mushrooms/_index.md`](regional/ile-de-france/mushrooms/_index.md)
 (mushroom doctrine and deadly-look-alike matrix).
 
 > **Verification status: no human has read this yet.** Every entry is marked `agent-verified`. That

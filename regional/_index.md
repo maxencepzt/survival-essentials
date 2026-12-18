@@ -48,8 +48,9 @@ hunting and fishing law. Every French pack links to it instead of repeating it. 
 |-------|--------|------|-----------------|------|
 | **Mid-Atlantic / Appalachian** | **active** | USDA 7a reference (region about 5b to 8a) | Baltimore, MD | [`mid-atlantic-appalachian/_index.md`](mid-atlantic-appalachian/_index.md) |
 | **Northeast / New England** | **active** | USDA 5b at the reference point (region about 4b to 6b) | Concord, NH | [`northeast-new-england/_index.md`](northeast-new-england/_index.md) |
+| **Île-de-France (France)** | **active** | n/a (no USDA zone; Météo-France normals) | Paris-Montsouris | [`ile-de-france/_index.md`](ile-de-france/_index.md) |
 
-Coverage: **Mid-Atlantic / Appalachian** is about Virginia, Maryland, West Virginia, Pennsylvania, Delaware, New Jersey and the southern Appalachians; **Northeast / New England** is New Hampshire, Vermont, Maine, Massachusetts, Connecticut, Rhode Island and upstate and eastern New York. Elsewhere, no pack applies yet: use the universal survey and substrate, and never assume a pack's seasons or look-alikes hold outside its range.
+Coverage: **Mid-Atlantic / Appalachian** is about Virginia, Maryland, West Virginia, Pennsylvania, Delaware, New Jersey and the southern Appalachians; **Northeast / New England** is New Hampshire, Vermont, Maine, Massachusetts, Connecticut, Rhode Island and upstate and eastern New York. **Île-de-France** is Paris and its seven départements (77, 78, 91, 92, 93, 94, 95). Elsewhere, no pack applies yet: use the universal survey and substrate, and never assume a pack's seasons or look-alikes hold outside its range.
 
 **Mid-Atlantic / Appalachian is Victor's biome and the first pack built.** It is a temperate
 deciduous forest in USDA zone 7a. Enter it through its biome profile
@@ -64,10 +65,19 @@ Connecticut, Rhode Island and upstate and eastern New York, referenced to Concor
 its decision hub ([`northeast-new-england/food_hub.md`](northeast-new-england/food_hub.md)). Amatoxin, rabies
 and snake entries are not yet written for it; its hub points to the Mid-Atlantic entries for general facts.
 
+**Île-de-France is the first French pack**: Paris and the seven surrounding départements, a temperate oceanic
+plain with a dense city at its centre, referenced to Météo-France normals at Paris-Montsouris and four suburban
+stations. It is written in English with French names and French sources, and it relies on the France country
+layer ([`_france/_index.md`](_france/_index.md)) for emergency numbers, centres antipoison and law: never give a
+U.S. number or agency there. Beside the biology it covers city survival (Seine floods, heat island, cold and
+carbon monoxide, the Paris non-potable water network, pollution, industrial risks, outages, garden-soil lead).
+Enter through its biome profile ([`ile-de-france/_index.md`](ile-de-france/_index.md)) or its food hub
+([`ile-de-france/food_hub.md`](ile-de-france/food_hub.md)). All 43 entries are `draft`.
+
 **Entry counts.** Mid-Atlantic / Appalachian: **34 entries** (edible plants 8, mushrooms 8, game animals 5,
 crops 7, hazards 6). Northeast / New England: **15 entries** (edible plants 3, mushrooms 3, hazards 3, game
-animals 3, crops 3). Regional total: **49 entries**. Universal core in [`../substrate/`](../substrate/_index.md):
-**67 entries**. Grand total: **116 entries**.
+animals 3, crops 3). Île-de-France: **43 entries** (edible plants 8, mushrooms 7, game animals 5, crops 6, hazards 17). Regional total:
+**92 entries**. Universal core in [`../substrate/`](../substrate/_index.md): **67 entries**. Grand total: **159 entries**.
 
 ## Future biomes (later passes)
 
