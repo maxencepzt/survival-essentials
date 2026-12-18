@@ -211,7 +211,7 @@ Quarter and bone out: shoulders, haunches, loins, neck (general practice). Wash 
 - Meat from a carcass with bad-smelling organs, greenish discharge, black blood or clots [14][15].
 - Meat that smells sour or off (do not taste it to check).
 
-**Never serve** raw or undercooked roe deer to anyone, and keep it away from pregnant women, immunocompromised people and people with liver disease unless fully cooked [8][9].
+**Never serve** raw or undercooked roe deer to anyone. For pregnant women, immunocompromised people and people with liver disease, Santé publique France advises against boar and deer (cerf) meat and offal "même cuits" [9]; this pack applies the same rule to roe deer: do not serve it to them at all.
 
 ---
 

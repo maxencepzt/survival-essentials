@@ -133,6 +133,9 @@ forest soils are not the subject here; for the sewage-spreading plains see below
 - An Ineris review of urban-garden studies lists traffic (with distance from roads as a proxy for air quality),
   compost quality, burning waste in the garden and historical soil pollution as the pathways that affect crops;
   metals are the pollutants most often measured [13].
+- **Roads:** the JAFARR study (29 family gardens across Île-de-France, Paris excluded) found soil lead and zinc
+  falling with distance from the road, especially over the **first 30 m**. Ineris recommends siting urban gardens
+  **more than 30 m from a road**, especially a busy one [13].
 
 **Lead in the body (saturnisme).**
 - Lead has no known role in the body. Its presence always means contamination [7].
@@ -163,8 +166,10 @@ simple method no longer applies. **Do not garden in the ground there** without a
   - **CASIAS** (Carte des Anciens Sites Industriels et Activités de Services, formerly BASIAS): former industrial and
     service sites that may have released polluting substances into soil and groundwater [11]. No opened page said
     whether being listed in CASIAS proves pollution; treat a listing as a reason to check, not as proof.
-  - **Ex-BASOL**, now "Information de l'administration concernant une pollution suspectée ou avérée": sites where
-    the State knows of suspected or proven pollution [11][10].
+  - **Ex-BASOL**, now "Information de l'administration concernant une pollution suspectée ou avérée": polluted or
+    potentially polluted sites and soils that call for preventive or remedial action by the authorities [11][10].
+    In the ARS decision tree, a site in BASOL or SIS, or with a former industrial or service site from CASIAS or the
+    archives, ends the simplified method [1].
   - **SIS** (Secteurs d'Information sur les Sols): land where "la connaissance de la pollution des sols justifie"
     soil studies and management measures, especially when the use changes. The State draws them up from what it
     knows and publishes them after consulting town halls and informing owners [12]. Géorisques lets you search SIS by
@@ -192,21 +197,33 @@ simple method no longer applies. **Do not garden in the ground there** without a
   history study too if you lack the skills (service LEVE) [1].
 
 **Reading results: the guide's "valeurs repères" (lead), exactly as defined [1].**
-- **VRP (culture potagère), lead: 54 mg/kg.** Taken from the regional reference of the CIRE Île-de-France (Santé
-  publique France, 2005), built from several thousand farm and forest soil samples. The guide uses the **95th
-  percentile** of Île-de-France measurements, so this is a **background marker, not a health threshold**. In the
-  ARS's words, the values "ne doivent pas être interprétées comme des seuils sanitaires mais uniquement comme des
-  repères". Exceeding a VRP **does not automatically forbid gardening**. It means calling a bureau d'études to check
-  whether the site is compatible. The ARS plaines d'épandage page likewise refers to Île-de-France "valeurs-repères"
-  [4].
-- **VRO (culture ornementale), lead: 100 mg/kg**, taken from the HCSP's June 2014 opinion on lead. A cell classed
-  "ornamental" may be used for ornamental planting in the ground, **or for vegetables only in above-ground containers
-  filled with controlled soil**. It is not a limit for vegetables grown in the ground.
+- **What they are.** In the ARS's words, the values "ne doivent pas être interprétées comme des seuils sanitaires
+  mais uniquement comme des repères dont le respect permet d'éviter une surexposition des usagers pour les pratiques
+  considérées". They "ne peuvent en aucun cas être considérées comme des seuils réglementaires". So: **below** them,
+  the guide's uses carry no risk of over-exposure as far as is known; **above** them is **not** proof of a health
+  risk, but it is the signal to stop and change the use or call in a specialist (bureau d'études) [1].
+- **VRP (culture potagère), lead: 54 mg/kg.** Defined as the maximum concentration "pour cultiver un jardin potager
+  en pleine terre sans étude approfondie". Taken from the CIRE Île-de-France regional reference (Santé publique
+  France, 2005), built from several thousand farm and forest soil samples; it is the **95th percentile** of those
+  measurements (95 % of them are lower). Above a VRP, the guide's default is to **grow vegetables in above-ground
+  containers or make the plot ornamental**. Higher levels "n'interdisent pas nécessairement la pratique de jardinage",
+  but keeping an in-ground vegetable plot then requires a compatibility study by a bureau d'études. The ARS plaines
+  d'épandage page likewise refers to Île-de-France "valeurs-repères" [4].
+- **VRO (culture ornementale), lead: 100 mg/kg**, taken from the HCSP's June 2014 opinion on lead. Between VRP and
+  VRO a cell is "ornementale": ornamental planting in the ground with recreational space, **or vegetables only in
+  above-ground containers filled with controlled imported soil**. It is not a limit for vegetables grown in the
+  ground.
+- **Above the VRO** (any substance) the cell is **"exclue"**: no garden of any kind until an in-depth study under the
+  national polluted-sites method shows the soil is compatible. If most cells are excluded, the guide recommends
+  abandoning the garden project on that site [1].
 - **Children's play areas** (children under 7), following the HCSP opinion of 1 February 2021: take composite
   surface samples (at least 5 sub-samples per 100 m², layer **0–3 cm**). **The mean lead level must be below
   100 mg/kg** [1].
-- The guide's VRP/VRO values for the other substances (As, Cd, Hg, Cr, Cu, Zn, Ni, PAH, hydrocarbons) are in its
-  table on page 30. Use the original; they are not copied here.
+- The guide's full table (page 30, values set in July 2021), in mg/kg, VRP / VRO: arsenic 13 / 25; lead 54 / 100;
+  cadmium 0.5 / 2; mercury 0.3 / 0.5; chromium 65 / 128; copper 28 / 67; zinc 88 / 195; nickel 31 / 67; sum of the
+  16 PAH 1.5 / 10; benzo(a)pyrene 0.15 / 1; hydrocarbons C10–C40 50 / 100. The HCSP was working on soil thresholds
+  for arsenic, cadmium and mercury that may replace these [1]. (Read from a text extraction of the PDF; the column
+  order was cross-checked against the guide's source notes. Check the original before relying on a value.)
 - **300 mg/kg** of lead in soil is the "seuil d'alerte" in Santé publique France's review of screening requests [9].
 - These values are for Île-de-France urban and peri-urban soils and for the garden uses in the guide only. They may
   be replaced by national values [1].
@@ -219,7 +236,8 @@ simple method no longer applies. **Do not garden in the ground there** without a
   - Containers **with a bottom**, preferably raised, to isolate the crop from contaminated soil.
   - **No recovered materials** such as treated or painted planks, old drums or old gutters. Use untreated materials;
     for wood, class 4 timber, preferably naturally rot-resistant or treated naturally (e.g. oléothermie).
-  - Fill with **controlled imported soil** (terre végétale). Know where it comes from and what it contains [1].
+  - Fill with **controlled imported soil** (terre végétale). Its quality in metals and organic pollutants is "très
+    variable"; the guide asks for a supplier specification that the soil itself meets the **VRP** values [1].
     The ARS let Bagneaux residents keep growing vegetables in above-ground containers **with bought potting
     compost** ("terreau du commerce") [3].
   - **Do not use technosols** (soils built from recycled urban materials) for growing food in collective gardens until
@@ -232,12 +250,20 @@ simple method no longer applies. **Do not garden in the ground there** without a
 
 ### 4. If you must grow in doubtful ground anyway: choose what you plant
 
-- **Favour fruit vegetables**, which accumulate fewer metals: **tomatoes, peppers, squash, cucumbers** [5].
+- **Favour crops that accumulate few metals**, e.g. the fruit vegetables **tomatoes, peppers, squash, cucumbers**
+  (Pays de la Loire sheet [5]; but see the Ineris caveats below on tomato and aubergine).
 - **Avoid** leafy vegetables (**chard, celery, leek**), root vegetables (**carrot**) and tubers (**potato**) [5].
 - The ARS Île-de-France presentation names **lettuce, radish, carrot and leek** as the vegetables most sensitive to
   soil lead. Transfer varies between species and varieties [2].
-- The Pays de la Loire sheet [5] was written for a former mine site in Mayenne, not for Île-de-France. Its vegetable
-  lists are general plant behaviour and agree with the ARS IdF slide [2].
+- The Pays de la Loire sheet [5] was written for a former mine site in Mayenne, not for Île-de-France.
+- The Ineris review [13] reports the REPJAR study (1,566 vegetable samples from gardens near the former Metaleurop
+  smelter, Pas-de-Calais, not Île-de-France). **Low accumulators** of lead and cadmium: cucumber, gherkin, cabbages,
+  squash/courgette, green and butter beans, sorrel; fruit was more often compliant than vegetables. **Accumulators**:
+  onion, leek, beetroot, carrot, **aubergine**, chicory, turnip, spinach, garlic, celery (root and stalk), and the
+  herbs chervil, thyme, dill, mint, sage and parsley. Ineris also reports that **tomato accumulates more metals on
+  contaminated soil** than on lightly contaminated soil, and that lettuce is among the vegetables that take up the
+  most As, Cd, Cu and Zn [13]. So "fruit vegetable" is not a guarantee, and the authors say crop compliance is hard
+  to predict from soil Cd and Pb alone [13].
 - **Caveat from the ARS Île-de-France guide:** for **new** collective gardens, relying on low-accumulator crops or on
   keeping children out is "déconseillée", because such measures rarely last. Changing the use (containers,
   ornamental) is usually easier and cheaper than trying to clean the soil [1]. A contaminated soil, even
@@ -267,9 +293,12 @@ simple method no longer applies. **Do not garden in the ground there** without a
 ### Survival-context reading (this guide's synthesis of [1]–[6], not an official text)
 
 In a long crisis with no lab, you cannot test soil. In order of preference:
-1. Grow in **containers with a bottom, raised off the ground, filled with bought compost or soil of known origin**.
-2. If you must use the ground, choose land with **no industrial, roadside, fill or dumping history** and none of the
-   signs listed above, and plant **fruit vegetables**, not leaves or roots.
+1. Grow in **containers with a bottom, raised off the ground, filled with bought potting compost** (what the ARS
+   allowed at Bagneaux [3]) or soil of known, controlled origin. "Terre végétale" of unknown origin is not clean by
+   default [1].
+2. If you must use the ground, choose land with **no industrial, fill or dumping history**, **more than 30 m from a
+   road** [13], and none of the signs listed above. Plant low accumulators (cucumber, courgette/squash, beans,
+   cabbage, fruit), not leaves, roots, onions, leeks or herbs [5][13].
 3. Wash hands and produce every time, peel roots, keep small children and pregnant women off the soil.
 
 The **sewage-spreading plains** and **Bagneaux-sur-Loing** are known contaminated areas: do not eat in-ground
@@ -313,11 +342,12 @@ See [France country layer](../../../_france/_index.md) for emergency numbers and
 - The **HCSP 2014** and **HCSP 2021** opinions on lead were not opened directly. Their thresholds are cited here
   only as relayed by the ARS Île-de-France [1][2] and Santé publique France [9].
 - The VRP/VRO table of [1] was read from a text extraction of the PDF. Lead values 54 (VRP) and 100 (VRO) are
-  consistent with the guide's text (CIRE 95th percentile; HCSP). Check the other substances in the original.
+  consistent with the guide's text (CIRE 95th percentile; HCSP), and each value's source note matches the guide's
+  list of references. Check the original before relying on any other value.
 - No opened page said whether the plaines d'épandage crop bans (early 2000s) are still in force in 2026, or how many
   SIS/CASIAS sites exist in Paris.
-- No Île-de-France-specific list of high- vs low-accumulating vegetables beyond [2]. The fuller list comes from a
-  Pays de la Loire sheet [5].
+- No Île-de-France-specific list of high- vs low-accumulating vegetables beyond [2]. The fuller lists come from a
+  Pays de la Loire sheet [5] and from the Pas-de-Calais REPJAR study reported by Ineris [13].
 - Whether Assurance Maladie fully covers lead screening was not confirmed on an opened page.
 
 ## Sources
@@ -334,7 +364,7 @@ See [France country layer](../../../_france/_index.md) for emergency numbers and
 10. Géorisques, *Secteurs d'information sur les sols*, https://www.georisques.gouv.fr/articles-risques/pollutions-sols-sis-anciens-sites-industriels/secteurs-information-sols (T1; opened)
 11. BRGM / data.gouv.fr, *Information de l'administration concernant une pollution suspectée ou avérée (ex-BASOL)*, updated 05/04/2023, https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol (T1; opened)
 12. BRGM / data.gouv.fr, *Secteurs d'Information sur les Sols (SIS)*, updated 05/04/2023, https://www.data.gouv.fr/datasets/66602812be9c808ce59fc8f6 (T1; opened)
-13. Ineris, *Synthèse des travaux existants sur les transferts de polluants et les pratiques de jardinage en milieu urbain*, report 178183 v1.0, 11/01/2022, https://www.ineris.fr/sites/ineris.fr/files/contribution/Documents/Rapport-Ineris-177949-2720471-PRSE3-2.1-Jardins%20urbains%20v1.pdf (T1; opened, only the synthesis pages were extractable: the main recommendation themes are garden location, accumulation potential of plant groups, preparing produce before eating, and layouts that limit transfer)
+13. Ineris, *Synthèse des travaux existants sur les transferts de polluants et les pratiques de jardinage en milieu urbain*, report 178183 v1.0, 11/01/2022, https://www.ineris.fr/sites/ineris.fr/files/contribution/Documents/Rapport-Ineris-177949-2720471-PRSE3-2.1-Jardins%20urbains%20v1.pdf (T1; opened, text extracted from the PDF)
 14. Ville de Paris, *Les jardins partagés*, updated 19/11/2025, https://www.paris.fr/pages/les-jardins-partages-203 (T1; opened)
 
 Related: [hazards index](../_index.md), [crops index](../../crops/_index.md),

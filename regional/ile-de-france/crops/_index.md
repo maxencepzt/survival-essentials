@@ -114,7 +114,7 @@ Sorted with the highest `hazard_severity` / `confusability_level` first.
 - Cabbage, leek and garlic need no mandatory preparation and carry no look-alike. **On contaminated soil**, leek
   and potato are among the crops an ARS sheet advises against; see the urban-soil hazard entry.
 - `legal_status: n/a` for all: these are garden crops on land you own, rent or are allowed to use. Land and
-  harvest rights are in `../../_france/_index.md` §7 (legal section, being written); nothing here is legal advice.
+  harvest rights are in `../../_france/_index.md` §7; nothing here is legal advice.
 
 **Sources.** French T1: Météo-France (climate), ANSES via Santé.fr (squash), the health ministry's
 self-consumption guide, ARS Pays de la Loire (crops to avoid on metal-contaminated soil), DRAAF/Chambre régionale
@@ -135,5 +135,5 @@ be opened (sites in maintenance or 404 on 2026-12-18): this is the pack's larges
       carries a look-alike section.
 - [ ] No U.S. emergency number or agency is given as an action (France layer numbers only).
 - [ ] The urban-soil hazard entry exists at `../hazards/entries/urban-garden-soil-contamination-idf.md`
-      (pending placement by the hazards domain).
+      ([`urban-garden-soil-contamination-idf`](../hazards/entries/urban-garden-soil-contamination-idf.md)).
 - [ ] Frost figures match the biome profile `../_index.md` once it exists (three Météo-France stations, 1991-2020).
