@@ -121,6 +121,39 @@ Facts behind it:
   migrans, which appears 3 to 30 days after the bite) or if general symptoms appear [16].
 - Region packs add local tick and disease data in their own `hazards/`.
 
+### Game meat and wild animals
+- **Trichinella in wild boar:** a laboratory test is mandatory for hunt meals, association meals and supply to
+  local retail, and "fortement recommandée" for private household use; untested meat must be "cuite à cœur (au
+  minimum : 71°C à cœur en tout point)"; domestic freezing does not make it safe to eat raw (DGAL instruction
+  2024-609, 06/11/2024) [48]. Salting and smoking do not inactivate the larvae; 74 °C for 5 minutes does
+  (DRAAF Auvergne-Rhône-Alpes fiche, 2012, cited in the region packs). Region packs use 74 °C at the core.
+- **Hepatitis E:** meat and offal of wild boar and deer are implicated; hunters can be infected through their
+  hands [49]. Pregnant women, immunocompromised people and people with chronic liver disease are advised to
+  avoid these products (region game entries give the source).
+- **Tularaemia:** hares are frequently implicated; hunters should wear "gants étanches", never handle animals
+  found dead, and cook game through; incubation 1 to 25 days [50].
+- **An animal found dead:** do not eat or handle it bare-handed; report it to the **Sagir** wildlife-disease
+  network (OFB and the fédération des chasseurs of each département; sagir@ofb.gouv.fr) [51].
+- **River fish and PCB:** eel "à consommer de façon exceptionnelle"; strongly bioaccumulating fish (barbeau,
+  brème, carpe, gardon, silure) at most once every two months for women of child-bearing age, pregnant or
+  breastfeeding women, children under 3 and girls, twice a month for others; prefectoral bans apply in some
+  rivers (interministerial letter of 19/04/2016, read in the region packs). Region packs list the local bans.
+
+### Leptospirosis (rivers, canals, floodwater, rats)
+- Incubation 4 to 19 days; fever over 39 °C; tell the doctor about any contact with river or flood water.
+  Mandatory notification since 17 August 2023 [52].
+
+### Heat
+- **Canicule Info Service: 0 800 06 66 66**, free, every day 9:00–19:00 [53]. Météo-France orange canicule
+  vigilance corresponds to at least 3 days and 3 nights of intense heat (region heat entries give the source).
+
+### Iodine tablets (nuclear accident)
+- Take stable iodine **only when the préfet orders it** (through the media); ideally a few hours before the
+  release passes, at the latest 8 hours after; it protects only the thyroid [54].
+- Dose (65 mg potassium iodide tablets): **2 tablets** from age 12, pregnant women included; **1** for ages
+  3–12; **½** for 1 month to 3 years; **¼** for newborns. Breastfeeding women are advised to stop breastfeeding
+  [54]. Around nuclear plants the planning zone is 20 km; outside it the préfet sets up distribution sites [54].
+
 ---
 
 ## 4. Alerts: how France warns you
@@ -211,8 +244,10 @@ names a U.S. agency, use §6.
 | NOAA Weather Radio, Wireless Emergency Alerts | No confirmed equivalent radio. Use FR-Alert, sirens, Radio France/"ici", Météo-France vigilance (the Météo-France app can notify orange and red) | [18][22][24][26] |
 | State extension office | No equivalent. For biology: Conservatoires botaniques nationaux, INPN; for crops: chambres d'agriculture | — (orientation; cite the body itself in entries) |
 
-**Not confirmed:** the exact French wording and procedure of a boil-water notice ("faire bouillir"). Follow
-the notice your mairie, water utility or ARS issues; the universal boil method is in
+**Tap-water results.** ARS Île-de-France publishes each tap-water result in classes C / NC0 / NC1 / NC2;
+**NC2 means "L'eau ne doit pas être consommée"** (do not drink it) [55]. **Not confirmed:** the exact French
+wording and procedure of a boil-water notice ("faire bouillir"). Follow the notice your mairie, water utility
+or ARS issues; the universal boil method is in
 [`../../substrate/02_water/`](../../substrate/02_water/_index.md).
 
 ---
@@ -387,6 +422,14 @@ All opened on 2026-12-18.
 45. Ville de Paris, Réglementation générale des jardins et bois (8 juin 2010) — https://cdn.paris.fr/paris/2025/03/17/annexe-2-reglementation-generale-jardins-et-bois-rp4G.pdf — T1
 46. Service Public, « Carte de pêche », vérifié le 27/11/2026 — https://www.service-public.gouv.fr/particuliers/vosdroits/F2117 — T1
 47. Cour de cassation material (EUFJE 2010) on Cass. crim. 1 June 2010 n° 09-87.159 — https://eufje.org/images/docConf/bru2010/pres14%20bru2010.pdf — T1
+48. Ministère de l'Agriculture (DGAL/SDSSA), instruction technique 2024-609, 06/11/2024 — https://info.agriculture.gouv.fr/boagri/instruction-2024-609/telechargement — T1
+49. Santé publique France, « Hépatite E : la maladie », 24/07/2025 — https://www.santepubliquefrance.fr/hepatite-e/la-maladie — T1
+50. Santé publique France, « Tularémie : la maladie » — https://www.santepubliquefrance.fr/tularemie/la-maladie — T1
+51. OFB, « Le réseau Sagir » — https://ofb.gouv.fr/le-reseau-sagir — T1
+52. Santé publique France, « Leptospirose : la maladie », 06/02/2026 — https://www.santepubliquefrance.fr/leptospirose/la-maladie — T1
+53. sante.fr, « Fortes chaleurs et canicule : se protéger et protéger ses proches », 22/06/2026 — https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches — T1
+54. IRSN/ASNR, fiche « Iode stable », septembre 2024 — https://recherche-expertise.asnr.fr/sites/default/files/2024-09/fiche-iode-stable_092024.pdf — T1
+55. ARS Île-de-France, « Alimentation en eau potable : l'information sur la qualité de l'eau du robinet », 18/12/2025 — https://www.iledefrance.ars.sante.fr/alimentation-en-eau-potable-linformation-sur-la-qualite-de-leau-du-robinet — T1
 
 ---
 
