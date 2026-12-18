@@ -98,6 +98,20 @@ Facts behind it:
   Onset after more than 6 hours points to a more serious, possibly fatal poisoning. *This timeline comes from
   the Quebec poison centre (INSPQ, 2010) [12], because no French official page on it could be opened (anses.fr
   blocked automated access). Treat it as orientation only; the action is the same: call now.*
+- **French clinical source for the same pattern (ARS Normandie, 2016) [56]:** phalloid syndrome has a
+  symptom-free latency of 6 to 24 h (median 12 h), then 12 to 24 h of severe gastro-enteritis, then a
+  **clinical remission of 12 to 24 h while the liver keeps failing**, then hepatitis from day 2 to 4. Its rule:
+  first digestive signs **more than 6 hours** after the meal = potentially serious, needs hospital. One deadly
+  exception to that rule: the **sudorian (muscarinic) syndrome** of white *Clitocybe* and *Inocybe* starts within
+  minutes to 2 h (sweating, drooling, slow pulse, collapse); it caused 31.8 % of French mushroom deaths
+  2010–2017 (Santé publique France, relayed in the Île-de-France hazard entry). An early onset is not a reason to
+  relax. The orellanine (kidney) syndrome can start **3 to 20 days** after the meal, sometimes with no digestive
+  phase at all.
+- **ANSES cooking and storage rule (toxicovigilance report 2025-VIG-0015, Annex 4) [57]:** never eat wild
+  mushrooms raw; cook **20 to 30 minutes in a pan or 15 minutes in boiling water, throwing the water away**;
+  keep at most 4 °C and eat within 2 days; no more than 150 to 200 g per adult per week. Cooking does not make a
+  poisonous species edible. Same report, July–December 2024: 1,363 people called a centre, 41 severe cases,
+  3 deaths; over 75 % of poisoning meals had been cooked under 20 minutes.
 
 ---
 
@@ -435,6 +449,8 @@ All opened on 2026-12-18.
 53. sante.fr, « Fortes chaleurs et canicule : se protéger et protéger ses proches », 22/06/2026 — https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches — T1
 54. IRSN/ASNR, fiche « Iode stable », septembre 2024 — https://recherche-expertise.asnr.fr/sites/default/files/2024-09/fiche-iode-stable_092024.pdf — T1
 55. ARS Île-de-France, « Alimentation en eau potable : l'information sur la qualité de l'eau du robinet », 18/12/2025 — https://www.iledefrance.ars.sante.fr/alimentation-en-eau-potable-linformation-sur-la-qualite-de-leau-du-robinet — T1
+56. ARS Normandie, *Prise en charge des intoxications par les champignons en Normandie*, janvier 2016 — https://www.normandie.ars.sante.fr/media/18812/download
+57. ANSES, rapport de toxicovigilance n° 2025-VIG-0015 (intoxications par les champignons, juillet–décembre 2024), read through web.archive.org because anses.fr blocks automated access — https://www.anses.fr/system/files/Toxicovigilance-2025-VIG-0015-RA.pdf
 
 ---
 
