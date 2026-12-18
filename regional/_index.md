@@ -77,8 +77,9 @@ Enter through its biome profile ([`ile-de-france/_index.md`](ile-de-france/_inde
 
 **Entry counts.** Mid-Atlantic / Appalachian: **34 entries** (edible plants 8, mushrooms 8, game animals 5,
 crops 7, hazards 6). Northeast / New England: **15 entries** (edible plants 3, mushrooms 3, hazards 3, game
-animals 3, crops 3). Île-de-France: **43 entries** (edible plants 8, mushrooms 7, game animals 5, crops 6, hazards 17). Regional total:
-**92 entries**. Universal core in [`../substrate/`](../substrate/_index.md): **67 entries**. Grand total: **159 entries**.
+animals 3, crops 3). Île-de-France: **43 entries** (edible plants 8, mushrooms 7, game animals 5, crops 6, hazards 17). Auvergne: **26 entries** (edible plants 5,
+mushrooms 3, game animals 5, crops 5, hazards 8). Regional total: **118 entries**. Universal core in
+[`../substrate/`](../substrate/_index.md): **67 entries**. Grand total: **185 entries**.
 
 ## Future biomes (later passes)
 

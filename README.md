@@ -18,9 +18,9 @@ repo when the network is gone.
 > **1-800-222-1222** or **911**. **In France:** centre antipoison (Paris 01 40 05 48 48), **15** or **112**;
 > see [`regional/_france/_index.md`](regional/_france/_index.md).
 
-**What's inside (pass 2, 2026-10):** 11 survey guides and **159 structured substrate entries**: 67
-universal entries across 11 domains, and 92 regional entries in three regions (Mid-Atlantic /
-Appalachian, 34; Northeast / New England, 15; Île-de-France, France, 43, with a France country layer). Jump straight in:
+**What's inside (pass 2, 2026-10):** 11 survey guides and **185 structured substrate entries**: 67
+universal entries across 11 domains, and 118 regional entries in four regions (Mid-Atlantic /
+Appalachian, 34; Northeast / New England, 15; Île-de-France, France, 43; Auvergne, France, 26; with a France country layer). Jump straight in:
 [`AGENTS.md`](AGENTS.md) (how an AI traverses it) ·
 [`regional/mid-atlantic-appalachian/food_hub.md`](regional/mid-atlantic-appalachian/food_hub.md)
 and [`regional/northeast-new-england/food_hub.md`](regional/northeast-new-england/food_hub.md)

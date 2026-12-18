@@ -44,9 +44,11 @@ blocks per `../SCHEMAS.md`), never left to prose.
 column above). Regional biology is counted separately: 34 entries are written in
 [`../regional/mid-atlantic-appalachian/`](../regional/_index.md) (edible-plants 8, mushrooms 8,
 game-animals 5, crops 7, hazards 6) and 15 in [`../regional/northeast-new-england/`](../regional/_index.md)
-(edible-plants 3, mushrooms 3, game-animals 3, crops 3, hazards 3), and 43 in
+(edible-plants 3, mushrooms 3, game-animals 3, crops 3, hazards 3), 43 in
 [`../regional/ile-de-france/`](../regional/_index.md) (edible-plants 8, mushrooms 7, game-animals 5, crops 6,
-hazards 17), for 92 regional entries. **Repo total: 159 written entries** (67 universal + 92 regional).
+hazards 17), and 26 in [`../regional/auvergne/`](../regional/_index.md) (edible-plants 5, mushrooms 3,
+game-animals 5, crops 5, hazards 8), for 118 regional entries. **Repo total: 185 written entries**
+(67 universal + 118 regional).
 
 ---
 
