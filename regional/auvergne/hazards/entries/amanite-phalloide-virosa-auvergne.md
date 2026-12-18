@@ -40,6 +40,10 @@ sources:
     publisher: Service-Public.fr (DILA)
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
     tier: T1
+  - title: "Prise en charge des intoxications par les champignons en Normandie — Fiche 1 : Syndrome phalloïdien"
+    publisher: ARS Normandie (édition janvier 2016)
+    url: https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf
+    tier: T1
 edibility_status: deadly-toxic
 hazard_severity: lethal
 confusability_level: deadly-lookalike-exists
@@ -121,7 +125,7 @@ The SFMU summary for *Amanita phalloides* is: **"volve blanche + anneau blanc + 
 - **Separate species** in a wicker basket, crate or cardboard box; never use plastic bags, which speed decay and mixing [5].
 - **Do not pick near polluted sites** (roadsides, industrial areas, landfills, pastures) [5].
 - **Tell someone where you are going** [5].
-- **Cooking does not replace identification.** Have the harvest checked before consuming [5]. Cooking does not neutralize amatoxins [NON SOURCÉ — to verify].
+- **Cooking does not replace identification.** Have the harvest checked before consuming [5]. The toxins responsible for the phalloid syndrome are thermostable, so cooking does not neutralize them [9].
 
 ## If Exposed / Bitten / Stung
 
@@ -153,5 +157,6 @@ The SFMU summary for *Amanita phalloides* is: **"volve blanche + anneau blanc + 
 6. Biodiv'AURA Atlas — SINP Auvergne-Rhône-Alpes. *Amanite phalloïde — Amanita phalloides (Vaill. ex Fr.) Link, 1833.* https://atlas.biodiversite-auvergne-rhone-alpes.fr/espece/39106 (T1; opened 2026-12-18)
 7. Biodiv'AURA Atlas — SINP Auvergne-Rhône-Alpes. *Amanite vireuse — Amanita virosa Bertill., 1866.* https://atlas.biodiversite-auvergne-rhone-alpes.fr/espece/39179 (T1; opened 2026-12-18)
 8. Service-Public.fr (DILA). *Quels sont les numéros en cas d'urgence ?* https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 (T1; opened 2026-12-18)
+9. ARS Normandie. *Prise en charge des intoxications par les champignons en Normandie — Fiche 1 : Syndrome phalloïdien.* Janvier 2016. https://www.normandie.ars.sante.fr/system/files/2018-10/ARS-champignons-A4-Final-Internet%202017.pdf (T1; opened 2026-12-18)
 
 Related: [hazards index](../_index.md), [mushroom doctrine and deadly-look-alike matrix](../../mushrooms/_index.md), [France layer](../../../_france/_index.md).
