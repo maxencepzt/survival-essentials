@@ -35,6 +35,13 @@ consumption/ID query resolves:
 
 ---
 
+## Country layers (read before any pack outside the United States)
+
+The universal core and the two U.S. packs name U.S. numbers and agencies (911, Poison Control, FEMA, CDC, EPA,
+NOAA). For anyone in **France**, read [`_france/_index.md`](_france/_index.md) first: French emergency numbers,
+centres antipoison, alerts (FR-Alert, sirens, vigilance), the official 72-hour kit, and national foraging,
+hunting and fishing law. Every French pack links to it instead of repeating it. It holds no species.
+
 ## Active regions
 
 | Biome | Status | Zone | Reference point | Pack |
